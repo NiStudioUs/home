@@ -323,7 +323,7 @@ class _AppGallery extends StatelessWidget {
           child: Row(
             children: app.screenshots.map((s) => Padding(
               padding: const EdgeInsets.only(right: 20),
-              child: _GalleryShot(url: s.url),
+              child: _GalleryShot(url: s.url, landscape: s.landscape),
             )).toList(),
           ),
         ),
@@ -334,16 +334,24 @@ class _AppGallery extends StatelessWidget {
 
 class _GalleryShot extends StatelessWidget {
   final String url;
-  const _GalleryShot({required this.url});
+  final bool landscape;
+  const _GalleryShot({required this.url, this.landscape = false});
 
   @override
   Widget build(BuildContext context) {
     final tokens = NiTokens.of(context);
     final innerRadius = BorderRadius.circular(NiTokens.rGallery - 5);
 
+    // Portrait phone screenshots keep the original tall card; a landscape
+    // (e.g. Android TV) screenshot keeps the same card height but widens to
+    // a 16:9 box instead of being squeezed into the portrait one, which
+    // used to crop it down to a sliver of the actual frame.
+    const height = 570.0;
+    final width = landscape ? height * 16 / 9 : 270.0;
+
     return Container(
-      width: 270,
-      height: 570,
+      width: width,
+      height: height,
       decoration: BoxDecoration(
         color: tokens.surface,
         borderRadius: BorderRadius.circular(NiTokens.rGallery),
@@ -352,8 +360,8 @@ class _GalleryShot extends StatelessWidget {
       ),
       child: buildImage(
         url.isNotEmpty ? url : 'assets/placeholders/screenshot.webp',
-        width: 270,
-        height: 570,
+        width: width,
+        height: height,
         fit: BoxFit.cover,
         borderRadius: innerRadius,
       ),
@@ -777,21 +785,28 @@ class _FeatureDeepDive extends StatelessWidget {
     );
     final firstSectionWithImage = feature.sections.cast<FeatureSection?>().firstWhere((s) => s != null && s.images.isNotEmpty, orElse: () => null);
     String imageUrl = firstSectionWithImage != null ? firstSectionWithImage.images.first.url : '';
+    bool imageLandscape = firstSectionWithImage != null ? firstSectionWithImage.images.first.landscape : false;
     if (imageUrl.isEmpty && app.descriptionImages.isNotEmpty) {
-      imageUrl = app.descriptionImages[index % app.descriptionImages.length].url;
+      final fallback = app.descriptionImages[index % app.descriptionImages.length];
+      imageUrl = fallback.url;
+      imageLandscape = fallback.landscape;
     } else if (imageUrl.isEmpty && app.screenshots.isNotEmpty) {
-      imageUrl = app.screenshots[index % app.screenshots.length].url;
+      final fallback = app.screenshots[index % app.screenshots.length];
+      imageUrl = fallback.url;
+      imageLandscape = fallback.landscape;
     }
 
+    // A landscape (e.g. Android TV) image gets an explicit 16:9 box instead
+    // of inheriting the ambient Row/Column height, which previously let it
+    // get stretched to whatever tall portrait-sized space the layout gave
+    // it.
+    final media = imageUrl.isNotEmpty
+        ? buildImage(imageUrl, fit: BoxFit.cover, width: double.infinity, borderRadius: BorderRadius.circular(24))
+        : null;
     final mediaCol = ClipRRect(
       borderRadius: BorderRadius.circular(24),
       child: imageUrl.isNotEmpty
-          ? buildImage(
-              imageUrl,
-              fit: BoxFit.cover,
-              width: double.infinity,
-              borderRadius: BorderRadius.circular(24),
-            )
+          ? (imageLandscape ? AspectRatio(aspectRatio: 16 / 9, child: media) : media!)
           : Container(
               width: double.infinity,
               height: 300,
