@@ -354,7 +354,13 @@ class FeatureImage {
   final String url;
   final String caption;
 
-  const FeatureImage({required this.url, this.caption = ''});
+  /// True for a landscape source (e.g. an Android TV screenshot) so the UI
+  /// can lay it out in a wide box instead of the portrait box sized for
+  /// phone screenshots. Defaults to false since most existing screenshots
+  /// are phone portrait shots.
+  final bool landscape;
+
+  const FeatureImage({required this.url, this.caption = '', this.landscape = false});
 
   factory FeatureImage.fromJson(dynamic json) {
     if (json is String) {
@@ -363,6 +369,7 @@ class FeatureImage {
       return FeatureImage(
         url: json['url'] as String? ?? '',
         caption: json['caption'] as String? ?? '',
+        landscape: json['landscape'] as bool? ?? false,
       );
     }
     return const FeatureImage(url: '');
