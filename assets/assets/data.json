@@ -3007,9 +3007,57 @@
           "sections": [
             {
               "title": "Castle Home for the big screen",
-              "content": "A dedicated landscape layout with a dock, live system stats, and a bookshelf-style App Drawer — leather-bound spines with D-pad-driven reorder mode, in place of a plain grid.",
+              "content": "A dedicated landscape layout with a dock, live system stats, and a grouped App Drawer, navigable end to end with a D-pad.",
               "imageRenderer": "default",
-              "images": []
+              "images": [
+                "assets/images/edgewise-launcher/playstore_screen-11-tv-home.webp",
+                "assets/images/edgewise-launcher/playstore_screen-12-tv-app-drawer.webp"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Immich Photo Streaming",
+          "subtitle": "Your own photo server as a living wallpaper",
+          "sections": [
+            {
+              "title": "Point it at your server, pick what to stream",
+              "content": "Connect to a self-hosted Immich server (plain IP or HTTPS, with an ordered failover list of addresses) via API key or email/password, then stream an album, favorites, or a hand-picked selection as the Home wallpaper. A configurable offline cache keeps recent photos on disk so the slideshow keeps running without a connection; Edgewise cycles through the entire source in cache-sized blocks rather than looping just the first page.",
+              "imageRenderer": "default",
+              "images": [
+                "assets/images/edgewise-launcher/playstore_screen-13-tv-immich-setup.webp",
+                "assets/images/edgewise-launcher/playstore_screen-15-mobile-immich-setup.webp"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Light & Dark Theming",
+          "subtitle": "Light, Dark, or follow the system",
+          "sections": [
+            {
+              "title": "Applies across the whole launcher",
+              "content": "Settings, dialogs, the App Drawer's standalone screens, and every sheet follow your chosen appearance — not just a toggle that half-applies. Theme color can also be derived from your wallpaper (Material You) or kept static.",
+              "imageRenderer": "default",
+              "images": [
+                "assets/images/edgewise-launcher/playstore_screen-16-mobile-theme-light.webp",
+                "assets/images/edgewise-launcher/playstore_screen-19-tv-theme-light.webp"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Icon Shapes & Shortcuts",
+          "subtitle": "Shape every icon, remap every input",
+          "sections": [
+            {
+              "title": "Ten icon shapes on phone, TV kept simple",
+              "content": "Phone and tablet choose from ten icon shapes — circle, squircle, teardrop, hexagon, and more. TV deliberately limits this to circle or rectangle, the two shapes that read clearly from a couch. Swipe gestures and the TV remote's shortcut button can each be bound to any installed app, and any app can be pinned straight to the dock from its context menu.",
+              "imageRenderer": "default",
+              "images": [
+                "assets/images/edgewise-launcher/playstore_screen-17-mobile-icon-shape.webp",
+                "assets/images/edgewise-launcher/playstore_screen-20-tv-icon-shape-shortcuts.webp"
+              ]
             }
           ]
         },
@@ -3035,7 +3083,9 @@
               "title": "Point it at any installed app",
               "content": "TV remotes often ship a dedicated shortcut button hard-wired to a single OEM app. Edgewise intercepts it and lets you point it at any app you have installed instead, with a guided \"press any button\" flow to learn your remote's exact key.",
               "imageRenderer": "default",
-              "images": []
+              "images": [
+                "assets/images/edgewise-launcher/playstore_screen-21-tv-remote-remap.webp"
+              ]
             }
           ]
         },
@@ -3122,6 +3172,50 @@
         {
           "url": "assets/images/edgewise-launcher/playstore_screen-10-mobile-hidden-apps-pin.webp",
           "caption": "Hidden apps, create a PIN"
+        },
+        {
+          "url": "assets/images/edgewise-launcher/playstore_screen-11-tv-home.webp",
+          "caption": "TV Home, Castle Home layout"
+        },
+        {
+          "url": "assets/images/edgewise-launcher/playstore_screen-12-tv-app-drawer.webp",
+          "caption": "TV App Drawer, grouped by app"
+        },
+        {
+          "url": "assets/images/edgewise-launcher/playstore_screen-13-tv-immich-setup.webp",
+          "caption": "TV, connecting to a self-hosted Immich server"
+        },
+        {
+          "url": "assets/images/edgewise-launcher/playstore_screen-14-tv-onboarding-complete.webp",
+          "caption": "TV first-run setup, complete"
+        },
+        {
+          "url": "assets/images/edgewise-launcher/playstore_screen-15-mobile-immich-setup.webp",
+          "caption": "Mobile, connecting to a self-hosted Immich server"
+        },
+        {
+          "url": "assets/images/edgewise-launcher/playstore_screen-16-mobile-theme-light.webp",
+          "caption": "Light theme, applied across settings"
+        },
+        {
+          "url": "assets/images/edgewise-launcher/playstore_screen-17-mobile-icon-shape.webp",
+          "caption": "Ten icon shapes to choose from"
+        },
+        {
+          "url": "assets/images/edgewise-launcher/playstore_screen-18-mobile-shortcuts.webp",
+          "caption": "Swipe gestures bound to any app"
+        },
+        {
+          "url": "assets/images/edgewise-launcher/playstore_screen-19-tv-theme-light.webp",
+          "caption": "Light theme on TV"
+        },
+        {
+          "url": "assets/images/edgewise-launcher/playstore_screen-20-tv-icon-shape-shortcuts.webp",
+          "caption": "TV icon shape, kept to circle or rectangle"
+        },
+        {
+          "url": "assets/images/edgewise-launcher/playstore_screen-21-tv-remote-remap.webp",
+          "caption": "Remapping the remote's shortcut button"
         }
       ],
       "links": [
