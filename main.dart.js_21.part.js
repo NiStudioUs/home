@@ -18,7 +18,7 @@ D.th.prototype={
 E(d){var x,w,v=null,u=y.a,t=y.m,s=t.a(A.z(d).c.h(0,A.N(u)))
 s.toString
 x=y.h
-w=A.M(new A.H(B.KN,new D.anb(d,s),x),x.i("a3.E"))
+w=A.M(new A.G(B.KN,new D.anb(d,s),x),x.i("a3.E"))
 return A.fP(v,s.a,new A.fg(C.bA,v,v,new A.bJ(C.a8,new A.ae(F.hv,E.amE(E.agv(v,A.aj(A.a([A.Z("Story",v,v,A.aA(d,A.bR(d,27.2,3,38.4),C.u,v,1.12,-0.02),v),C.P,A.Z("The journey so far.",v,v,A.aT(d,A.bR(d,16.8,1.6,19.52),t.a(A.z(d).c.h(0,A.N(u))).r,1.65,C.m),v)],y.u),C.p,C.h,C.i),w)),v),v),v))}}
 var z=a.updateTypes(["ew(ar<i,@>)"])
 D.anb.prototype={
@@ -55,7 +55,7 @@ $S:715};(function inheritance(){var x=a.inherit,w=a.inheritMany
 x(D.th,A.a1)
 w(A.fj,[D.anb,D.ana])})()
 A.ls(b.typeUniverse,JSON.parse('{"th":{"a1":[],"e":[]}}'))
-var y={v:A.a_("av<i,@>"),j:A.a_("cT"),x:A.a_("o<i>"),u:A.a_("o<e>"),i:A.a_("K<@>"),h:A.a_("H<ar<i,@>,ew>"),a:A.a_("d_"),m:A.a_("d_?")};(function constants(){var x=a.makeConstList
+var y={v:A.a_("av<i,@>"),j:A.a_("cT"),x:A.a_("o<i>"),u:A.a_("o<e>"),i:A.a_("K<@>"),h:A.a_("G<ar<i,@>,ew>"),a:A.a_("d_"),m:A.a_("d_?")};(function constants(){var x=a.makeConstList
 B.cH={year:0,company:1,project:2,description:3,tags:4}
 B.MA=x(["Retail Banking","Automation Web & API"],y.x)
 B.OC=new A.av(B.cH,["2017","First Steps","Retail Banking","I started out on the ground floor of enterprise retail banking, diving deep into the messy reality of legacy systems. I quickly learned that reliable software isn't just about writing code\u2014it's about rigorous validation and understanding the complex business rules behind every transaction.",B.MA],y.v)
@@ -74,4 +74,4 @@ B.OF=new A.av(B.cH,["January 2026","Experimentation","Gen AI Projects","Curious 
 B.Lm=x(["BLoC","Drift","Local Processing"],y.x)
 B.OA=new A.av(B.cH,["2026","Mobile Product","SMS Stack","For my latest mobile product, I wanted to tackle heavy on-device data processing. I engineered a robust Flutter app utilizing Drift/SQLite, pushing the boundaries of what a modern mobile processor can handle locally without compromising user privacy or battery life.",B.Lm],y.v)
 B.KN=x([B.OC,B.OB,B.OD,B.Oz,B.OE,B.Oy,B.OF,B.OA],A.a_("o<ar<i,@>>"))})()};
-(a=>{a["4N2kFg42fEoIG46PA+tissuDhIk="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["ugqUpA/xqJ8VWdh5UUQ0dNkWDyE="]=a.current})($__dart_deferred_initializers__);

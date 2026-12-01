@@ -50,19 +50,19 @@ n=m.a(A.z(d).c.h(0,A.N(n)))
 n=A.B(n.r,n.f,0.82)
 n.toString
 m=y.p
-n=A.bg(A.a([w,B.iS,A.bK(A.aj(A.a([t,B.c8,s,B.P,A.Z("Versatile Software Engineer and QE Platform Leader with 9+ years of experience engineering high-performance automation platforms, banking systems, and cross-platform Flutter applications. Proven track record of driving developer velocity, architecting secure CI/CD and release pipelines, and leading GenAI tooling adoption across engineering teams. Unique expertise combining deep fintech domain knowledge with production-ready full-stack and mobile development.",p,p,A.aT(d,16,n,1.65,B.m),p),B.be,A.bg(A.a([new I.j8("View Experience",!0,new C.ahN(d),!0,p),B.c7,new I.j8("Explore Projects",!1,new C.ahO(d),!0,p)],m),B.y,p,B.h,B.i,p)],m),B.p,B.h,B.i),1,p)],m),B.p,p,B.h,B.i,p)
-s=A.bg(A.a([new C.u0("9+","Years Experience",p),B.c7,new C.u0(""+new A.H(H.la,new C.ahP(),y.M).fP(0).a,"Companies",p),B.c7,new C.u0("8","Apps Built",p),B.c7,new C.u0(""+new A.aS(E.l7,new C.ahQ(),y.r).gF(0),"Apps Live",p)],m),B.y,p,B.h,B.i,p)
+n=A.bg(A.a([w,B.iS,A.bK(A.aj(A.a([t,B.c8,s,B.P,A.Z("Versatile Software Engineer and QE Platform Leader with 9+ years of experience engineering high-performance automation platforms, banking systems, and cross-platform Flutter applications. Proven track record of driving developer velocity, architecting secure CI/CD and release pipelines, and leading GenAI tooling adoption across engineering teams. Unique expertise combining deep fintech domain knowledge with production-ready full-stack and mobile development.",p,p,A.aT(d,16,n,1.65,B.m),p),B.be,A.bg(A.a([new I.j9("View Experience",!0,new C.ahN(d),!0,p),B.c7,new I.j9("Explore Projects",!1,new C.ahO(d),!0,p)],m),B.y,p,B.h,B.i,p)],m),B.p,B.h,B.i),1,p)],m),B.p,p,B.h,B.i,p)
+s=A.bg(A.a([new C.u0("9+","Years Experience",p),B.c7,new C.u0(""+new A.G(H.la,new C.ahP(),y.M).fP(0).a,"Companies",p),B.c7,new C.u0("8","Apps Built",p),B.c7,new C.u0(""+new A.aS(E.l7,new C.ahQ(),y.r).gF(0),"Apps Live",p)],m),B.y,p,B.h,B.i,p)
 t=A.Z("Core Tech Stack",p,p,A.aA(d,A.bR(d,27.2,3,38.4),B.u,p,1.12,-0.02),p)
 w=A.a([],m)
 x=A.ej(K.pG,0,A.jy(4,o,x),y.N)
-r=x.$ti.i("H<a3.E,e>")
-x=A.M(new A.H(x,new C.ahR(d),r),r.i("a3.E"))
+r=x.$ti.i("G<a3.E,e>")
+x=A.M(new A.G(x,new C.ahR(d),r),r.i("a3.E"))
 r=x.length
 q=0
 for(;q<x.length;x.length===r||(0,A.t)(x),++q)w.push(x[q])
 n=A.a([n,B.cN,s,B.cN,t,B.be,F.me(A.aj(w,B.p,B.h,B.i),p,p),B.P,new A.fg(B.cS,p,p,A.F4(D.a_t,new C.ahS(d),p),p),B.cN,A.Z("Featured Projects",p,p,A.aA(d,A.bR(d,27.2,3,38.4),B.u,p,1.12,-0.02),p),B.be,G.aGh(D.UY,new C.ahT(v),v.length,B.ic,!0),B.P,new A.fg(B.cS,p,p,A.F4(D.a_v,new C.ahU(d),p),p),B.cN,A.Z("Recent Experience",p,p,A.aA(d,A.bR(d,27.2,3,38.4),B.u,p,1.12,-0.02),p),B.be],m)
-m=A.R(u).i("H<1,ae>")
-m=A.M(new A.H(u,new C.ahV(d,l),m),m.i("a3.E"))
+m=A.R(u).i("G<1,ae>")
+m=A.M(new A.G(u,new C.ahV(d,l),m),m.i("a3.E"))
 B.b.I(n,m)
 n.push(B.P)
 n.push(new A.fg(B.cS,p,p,A.F4(D.a_w,new C.ahW(d),p),p))
@@ -88,13 +88,13 @@ u=A.bg(A.a([w,A.au(q,A.Z(t,q,q,s.bL(J.no(J.a3_(x.h(0,p)),"live")?E.cF:m.f),q),B.
 v=A.Z(x.h(0,"description"),3,B.aH,A.aT(d,16,q,1.65,B.m),q)
 o=A.bg(A.a([A.Z("Version:",q,q,A.aA(d,11.84,B.u,n.a(A.z(d).c.h(0,A.N(o))).w,1,0.14),q),B.bT,A.Z(x.h(0,"version"),q,q,A.aT(d,16,n.a(A.z(d).c.h(0,A.N(o))).r,1.65,B.m),q)],r),B.y,q,B.h,B.i,q)
 n=J.uj(y.a.a(x.h(0,"tags")),3)
-s=n.$ti.i("H<a3.E,cT>")
-n=A.M(new A.H(n,new C.ay7(m,d),s),s.i("a3.E"))
+s=n.$ti.i("G<a3.E,cT>")
+n=A.M(new A.G(n,new C.ay7(m,d),s),s.i("a3.E"))
 o=A.a([u,B.iT,v,B.P,o,B.ei,A.fW(B.v,n,B.aX,4,4)],r)
 n=x.h(0,"demoUrl")
 if(!(J.dI(n==null?"":n)&&!J.d(x.h(0,"demoUrl"),"None"))){n=x.h(0,"liveUrl")
 n=J.dI(n==null?"":n)&&!J.d(x.h(0,"liveUrl"),"None")}else n=!0
-if(n)B.b.I(o,A.a([B.P,new I.j8("Live Demo",!0,new C.ay8(this),!0,q)],r))
+if(n)B.b.I(o,A.a([B.P,new I.j9("Live Demo",!0,new C.ay8(this),!0,q)],r))
 return F.me(A.aj(o,B.p,B.h,B.i),q,q)}}
 var z=a.updateTypes(["ys(P,l)","rs(P,l)"])
 C.ahN.prototype={
@@ -110,7 +110,7 @@ C.ahQ.prototype={
 $1(d){return J.no(d.h(0,"status"),"Live")},
 $S:711}
 C.ahR.prototype={
-$1(d){var x=null,w=J.aN(d),v=this.a,u=A.dU(A.Z(w.h(d,"name"),x,x,A.aT(v,16,x,1.65,B.m).Hv(B.a7),x),x,200)
+$1(d){var x=null,w=J.aN(d),v=this.a,u=A.dT(A.Z(w.h(d,"name"),x,x,A.aT(v,16,x,1.65,B.m).Hv(B.a7),x),x,200)
 w=J.a2Z(y.a.a(w.h(d,"skills")),", ")
 return new A.ae(B.oy,A.bg(A.a([u,A.bK(A.Z(A.eG(w,"<br>",""),x,x,A.aT(v,16,y.O.a(A.z(v).c.h(0,A.N(y.Y))).r,1.65,B.m),x),1,x)],y.p),B.p,x,B.h,B.i,x),x)},
 $S:712}
@@ -180,7 +180,7 @@ x(A.fj,[C.ahP,C.ahQ,C.ahR,C.ahV,C.ahM,C.ay7])
 x(A.ny,[C.ahT,C.ahX])})()
 A.ls(b.typeUniverse,JSON.parse('{"ys":{"a1":[],"e":[]},"rM":{"a1":[],"e":[]},"u0":{"a1":[],"e":[]}}'))
 var y=(function rtii(){var x=A.a_
-return{w:x("av<i,i>"),p:x("o<e>"),a:x("K<i>"),N:x("ar<i,w>"),P:x("ar<i,@>"),M:x("H<ar<i,@>,@>"),Y:x("d_"),r:x("aS<ar<i,@>>"),l:x("e"),S:x("l"),O:x("d_?"),H:x("~")}})();(function constants(){var x=a.makeConstList
+return{w:x("av<i,i>"),p:x("o<e>"),a:x("K<i>"),N:x("ar<i,w>"),P:x("ar<i,@>"),M:x("G<ar<i,@>,@>"),Y:x("d_"),r:x("aS<ar<i,@>>"),l:x("e"),S:x("l"),O:x("d_?"),H:x("~")}})();(function constants(){var x=a.makeConstList
 D.H_=new A.a8(0,40,0,80)
 D.e4={title:0,date:1,description:2,organization:3}
 D.Oi=new A.av(D.e4,['"Evident Value" Contributor',"2025",'Recognised as a cross-squad contributor demonstrating "evident value" with transferrable skills across away teams.',"Product Owner, Allica Bank"],y.w)
@@ -195,4 +195,4 @@ D.UY=new G.Ex(3,16,16,0.8)
 D.a_t=new A.fS("View Full Stack \u2192",null,null,null,null,null,null,null)
 D.a_v=new A.fS("View All Projects \u2192",null,null,null,null,null,null,null)
 D.a_w=new A.fS("Read Full History \u2192",null,null,null,null,null,null,null)})()};
-(a=>{a["BLT1l/EJAVpUku4LrMT6M1v5Kdg="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["wUzqpt/P5UfIAVWIf3efbV8N344="]=a.current})($__dart_deferred_initializers__);
