@@ -1,3 +1,8 @@
+/// The app id treated as "featured" in the home page hero and apps list.
+/// Single source of truth so the spotlight card, floating-phone preview,
+/// and the apps-list sort/badge all agree on which app is featured.
+const featuredAppId = 'edgewise-launcher';
+
 class DataModel {
   final Developer developer;
   final List<AppModel> apps;

@@ -66,7 +66,12 @@ class _LeftColumn extends StatelessWidget {
     final tokens = NiTokens.of(context);
     final dataModel = Provider.of<DataModel>(context);
     final appsCount = dataModel.apps.length;
-    final featuredApp = dataModel.apps.isNotEmpty ? dataModel.apps.first : null;
+    AppModel? featuredApp;
+    try {
+      featuredApp = dataModel.apps.firstWhere((a) => a.id == featuredAppId);
+    } catch (_) {
+      if (dataModel.apps.isNotEmpty) featuredApp = dataModel.apps.first;
+    }
     
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
@@ -193,11 +198,11 @@ class _RightColumn extends StatelessWidget {
     final dataModel = Provider.of<DataModel>(context);
     AppModel? featuredApp;
     try {
-      featuredApp = dataModel.apps.firstWhere((a) => a.id == 'scribble-notes');
+      featuredApp = dataModel.apps.firstWhere((a) => a.id == featuredAppId);
     } catch (_) {
       if (dataModel.apps.isNotEmpty) featuredApp = dataModel.apps.first;
     }
-    
+
     final shots = featuredApp?.screenshots.take(3).toList() ?? [];
     final isMobile = NiTokens.isMobile(context);
     
