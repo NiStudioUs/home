@@ -304,8 +304,16 @@ class _AppGallery extends StatelessWidget {
   final AppModel app;
   const _AppGallery({required this.app});
 
+  // Mobile screens scroll the full-size gallery one-handed; capping the
+  // count keeps that scroll short instead of dragging through every shot
+  // (desktop has room to show them all at a glance instead).
+  static const int _mobileShotLimit = 8;
+
   @override
   Widget build(BuildContext context) {
+    final isMobile = NiTokens.isMobile(context);
+    final shots = isMobile ? app.screenshots.take(_mobileShotLimit).toList() : app.screenshots;
+
     return SizedBox(
       width: double.infinity,
       child: ScrollConfiguration(
@@ -321,7 +329,7 @@ class _AppGallery extends StatelessWidget {
           scrollDirection: Axis.horizontal,
           padding: const EdgeInsets.symmetric(horizontal: NiTokens.gutter),
           child: Row(
-            children: app.screenshots.map((s) => Padding(
+            children: shots.map((s) => Padding(
               padding: const EdgeInsets.only(right: 20),
               child: _GalleryShot(url: s.url, landscape: s.landscape),
             )).toList(),

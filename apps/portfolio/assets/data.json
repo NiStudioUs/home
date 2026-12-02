@@ -3244,6 +3244,10 @@
       ],
       "screenshots": [
         {
+          "url": "assets/images/edgewise-launcher/promo-tour.gif",
+          "caption": "A quick tour of the app"
+        },
+        {
           "url": "assets/images/edgewise-launcher/playstore_screen-mobile-00-set-default-launcher.webp",
           "caption": "Set Edgewise as your default launcher"
         },
