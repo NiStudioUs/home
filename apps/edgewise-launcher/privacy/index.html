@@ -516,6 +516,226 @@
       <h1>Privacy Policy: Edgewise Launcher</h1>
       <p><strong>Published by:</strong> Ni Studio Us</p>
       
+      <h2>Interpretation and Definitions</h2>
+      
+        <h3>Interpretation</h3>
+        <p>Words with an initial capital letter have the meaning defined in this</p>
+<p>section, regardless of whether they appear in singular or plural.</p>
+      
+        <h3>Definitions</h3>
+        <p>For the purposes of this Privacy Policy:</p>
+<ul>
+<li><strong>Application</strong> means the software program Edgewise Launcher, provided by</li>
+</ul>
+<p>  the Company, downloaded by You on any electronic device.</p>
+<ul>
+<li><strong>Company</strong> (&quot;the Company&quot;, &quot;We&quot;, &quot;Us&quot;, &quot;Our&quot;) refers to Ni Studio Us.</li>
+<li><strong>Device</strong> means any device that can access the Service, such as a phone,</li>
+</ul>
+<p>  tablet, or Android TV.</p>
+<ul>
+<li><strong>Personal Data</strong> is any information that relates to an identified or</li>
+</ul>
+<p>  identifiable individual.</p>
+<ul>
+<li><strong>Service</strong> refers to the Application.</li>
+<li><strong>Your Immich Server</strong> means a self-hosted [Immich](https://immich.app/)</li>
+</ul>
+<p>  instance that You personally set up, configure, and control — see §4.</p>
+<ul>
+<li><strong>You</strong> means the individual using the Service.</li>
+</ul>
+      
+    
+      <h2>Summary — what this app does and does not do</h2>
+      
+        <h3>Summary — what this app does and does not do</h3>
+        <p>Edgewise Launcher replaces Your Home screen and app drawer. It is built to</p>
+<p>run entirely on Your Device, with one optional exception You control:</p>
+<ul>
+<li><strong>No account, no sign-in with Us.</strong> The app never asks You to create an</li>
+</ul>
+<p>  account or sign in with Google, Apple, or any identity provider operated</p>
+<p>  by Us or on Our behalf.</p>
+<ul>
+<li><strong>No data sent to Our servers.</strong> We do not operate any backend, and the</li>
+</ul>
+<p>  app does not upload Your wallpapers, settings, app list, or usage to any</p>
+<p>  server We run — because there isn&#039;t one.</p>
+<ul>
+<li><strong>No analytics, advertising, or crash-reporting SDKs.</strong> The app does not</li>
+</ul>
+<p>  embed Firebase, Google Analytics, any ad network, or any third-party</p>
+<p>  analytics/crash SDK. We do not track Your usage of the app.</p>
+<ul>
+<li><strong>One optional network feature:</strong> if You choose to connect the app to</li>
+</ul>
+<p>  Your own Immich server for a photo-stream wallpaper (§4), the app talks</p>
+<p>  directly to the address You entered — a server You run, not one We</p>
+<p>  operate or can see into.</p>
+      
+    
+      <h2>Data We Collect</h2>
+      
+        <h3>Data You provide directly</h3>
+        <p>Your display name, chosen wallpaper scene or photo, theme, icon shape,</p>
+<p>drawer groups, pinned shortcuts, and every other setting You configure stay</p>
+<p>in the app&#039;s local storage on Your Device. We (Ni Studio Us) never receive a</p>
+<p>copy of any of it.</p>
+      
+        <h3>Photos You add as wallpaper</h3>
+        <p>A photo You pick as a Home or lock screen wallpaper (including a slideshow</p>
+<p>of several photos) is copied into the app&#039;s own private storage on Your</p>
+<p>Device so it can be displayed and, for the depth effect, processed into a</p>
+<p>foreground cutout entirely on-device. That copy never leaves Your Device and</p>
+<p>is deleted when You remove it as a wallpaper or uninstall the app.</p>
+      
+        <h3>Data collected automatically</h3>
+        <p>We do not operate any analytics or telemetry pipeline, so We do not</p>
+<p>automatically collect usage data, device identifiers, or diagnostic logs</p>
+<p>about how You use the app.</p>
+      
+        <h3>Permissions the app requests, and why</h3>
+        <p>| Permission | Purpose |</p>
+<p>|---|---|</p>
+<p>| <strong>Internet / Network State</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>) | Used only if You turn on Immich photo streaming (§4), to reach the server address You entered, and to check whether a connection is available before trying. |</p>
+<p>| <strong>Set Wallpaper</strong> (<code>SET_WALLPAPER</code>) | To apply Your chosen scene, photo, or color as the system wallpaper. |</p>
+<p>| <strong>Usage Access</strong> (<code>PACKAGE_USAGE_STATS</code>) | Optional, granted separately in Android Settings (never at install time). Powers the optional Recent Apps sheet, which reads recently-used app names from Your Device to list them — this list is read on-device and never leaves it. |</p>
+<p>| <strong>Biometric</strong> (<code>USE_BIOMETRIC</code>) | Used only if You turn on a biometric lock for Hidden Apps. Authentication is performed entirely by Your Device&#039;s own OS; the app never receives or stores Your fingerprint, face data, or any other biometric data. |</p>
+<p>| <strong>Bind App Widget</strong> (<code>BIND_APPWIDGET</code>) | Lets You place standard Android home-screen widgets on Edgewise&#039;s Home screen, the same as any other launcher. |</p>
+<p>| <strong>Expand Status Bar</strong> | Lets the status bar/notification shade open the normal way from Edgewise&#039;s Home screen, the same as any other launcher. |</p>
+<p>| <strong>Query installed apps</strong> | As Your Device&#039;s launcher, the app reads the list of installed apps and their icons so it can display Your App Drawer, dock, and Home screen — the core purpose of a launcher app. This list is read on-device and never leaves it. |</p>
+      
+    
+      <h2>Third-Party / Self-Hosted Service: Immich Photo Streaming</h2>
+      
+        <h3>Third-Party / Self-Hosted Service: Immich Photo Streaming</h3>
+        <p>Edgewise Launcher has an optional feature to stream photos from</p>
+<p>[Immich](https://immich.app/), an open-source, self-hosted photo server, as</p>
+<p>a living Home-screen wallpaper.</p>
+<ul>
+<li><strong>You control the server.</strong> You type in the address of a server You (or</li>
+</ul>
+<p>  someone You trust) run — a local IP, a local hostname, or a remote HTTPS</p>
+<p>  address — and sign in with an API key or Your own email/password for that</p>
+<p>  server. We do not operate, host, or have any access to this server or the</p>
+<p>  photos on it.</p>
+<ul>
+<li><strong>The app talks directly to that address.</strong> Photo requests go straight</li>
+</ul>
+<p>  from Your Device to the server address You configured; nothing passes</p>
+<p>  through, or is logged by, any server We operate.</p>
+<ul>
+<li><strong>Offline cache.</strong> To keep the slideshow running without a live</li>
+</ul>
+<p>  connection, a configurable number of recently-shown photos (You choose</p>
+<p>  the limit) are cached in the app&#039;s private storage on Your Device. This</p>
+<p>  cache is deleted when You turn the feature off, change source, or</p>
+<p>  uninstall the app.</p>
+<ul>
+<li><strong>This feature is off by default</strong> and only sends any data once You enter</li>
+</ul>
+<p>  a server address and sign in.</p>
+<ul>
+<li>Because Your Immich Server is not operated by Us, its own privacy and</li>
+</ul>
+<p>  security practices are governed by however You (or whoever administers</p>
+<p>  it) have configured it, not by this policy.</p>
+      
+    
+      <h2>Sharing of Data</h2>
+      
+        <h3>Sharing of Data</h3>
+        <p>We do not sell Your data. We do not share Your Personal Data with</p>
+<p>advertisers, data brokers, or any other third party. The only outside</p>
+<p>connection the app ever makes is the one described in §4, directly to a</p>
+<p>server You chose to configure — never to a server We operate.</p>
+      
+    
+      <h2>Data Retention and Your Right to Delete</h2>
+      
+        <h3>Data Retention and Your Right to Delete</h3>
+        <p>Because everything is stored only on Your Device (or on a server You</p>
+<p>control, for Immich):</p>
+<ul>
+<li><strong>Uninstalling the app</strong> permanently deletes Your local settings,</li>
+</ul>
+<p>  wallpapers, drawer groups, and any Immich offline cache — there is</p>
+<p>  nothing left on any server We operate for Us to delete, because We never</p>
+<p>  held a copy.</p>
+<ul>
+<li>You can also disconnect Immich, remove a wallpaper, or reset drawer</li>
+</ul>
+<p>  groups at any time from within the app itself.</p>
+<ul>
+<li>If You ever contact Us directly (e.g. by email, for support), any</li>
+</ul>
+<p>  Personal Data You share that way (such as Your email address) is</p>
+<p>  retained only as long as needed to resolve Your request, and You may ask</p>
+<p>  Us to delete it at any time by contacting Us at the address in §9.</p>
+      
+    
+      <h2>Security</h2>
+      
+        <h3>What We do</h3>
+        <p>We use reasonable, industry-standard practices appropriate to a largely</p>
+<p>on-device application: Your data is stored in Your Device&#039;s app-private</p>
+<p>storage (not accessible to other apps without root access), and network</p>
+<p>traffic to an Immich server You configure uses HTTPS when You enter an</p>
+<p>HTTPS address.</p>
+      
+        <h3>What We cannot guarantee, and are not responsible for</h3>
+        <p>**No method of storage or transmission is 100% secure, and security of Your</p>
+<p>Device — and of any server You choose to connect this app to — is Your</p>
+<p>responsibility, not Ours.** In particular:</p>
+<ul>
+<li>We are not responsible for the security of Your Device, Your Device&#039;s</li>
+</ul>
+<p>  operating system, or any other software installed on Your Device. If Your</p>
+<p>  Device is lost, stolen, rooted, infected with malware, or otherwise</p>
+<p>  compromised by a third party, any local data stored by this app may be</p>
+<p>  exposed — that risk sits with You and Your Device, not with Us.</p>
+<ul>
+<li>We are not responsible for the security, availability, or configuration</li>
+</ul>
+<p>  of any Immich server You connect this app to, since We do not operate,</p>
+<p>  administer, or have access to it. If You enable &quot;trust self-signed /</p>
+<p>  local HTTPS certs&quot; for a local or reverse-proxied server, You are</p>
+<p>  accepting the security trade-offs of that configuration Yourself.</p>
+<ul>
+<li>To the maximum extent permitted by law, We disclaim all liability for any</li>
+</ul>
+<p>  loss, damage, or unauthorized access arising from circumstances outside</p>
+<p>  Our direct control, including Device-level compromise and the security</p>
+<p>  practices of a self-hosted server You chose to connect.</p>
+      
+    
+      <h2>Children&#039;s Privacy</h2>
+      
+        <h3>Children&#039;s Privacy</h3>
+        <p>Our Service does not knowingly collect Personal Data from anyone under the</p>
+<p>age of 13. Since the app requires no account with Us and sends Us no data</p>
+<p>by default, We have no practical way to knowingly collect such data in the</p>
+<p>first place. If You believe a child has provided Us Personal Data directly</p>
+<p>(e.g. via a support email), contact Us and We will delete it.</p>
+      
+    
+      <h2>Changes to this Privacy Policy</h2>
+      
+        <h3>Changes to this Privacy Policy</h3>
+        <p>We may update this Privacy Policy from time to time. Material changes will</p>
+<p>be reflected by an updated &quot;Last updated&quot; date at the top of this document.</p>
+<p>Continued use of the Service after a change becomes effective constitutes</p>
+<p>acceptance of the revised policy.</p>
+      
+    
+      <h2>Contact Us</h2>
+      
+        <h3>Contact Us</h3>
+        <p>Questions about this Privacy Policy can be sent to:</p>
+<p><strong>ni.studio.us@outlook.com</strong></p>
+      
+    
       <hr />
       <p><a href="https://nistudious.github.io/home/apps/edgewise-launcher">Back to Edgewise Launcher</a> · <a href="https://nistudious.github.io/home/">Home</a></p>
     

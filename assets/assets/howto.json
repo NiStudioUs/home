@@ -237,6 +237,79 @@
           ]
         }
       ]
+    },
+    {
+      "id": "edgewise-launcher",
+      "title": "Edgewise Launcher",
+      "features": [
+        {
+          "id": "immich-photo-streaming",
+          "title": "Immich Photo Streaming: Finding Your URL & Setup",
+          "intro": "Edgewise can stream photos from your own self-hosted Immich server as a living Home-screen wallpaper. Nothing goes through a server we operate — the app talks directly to the address you enter below. Here's where to find that address and how to connect.",
+          "topics": [
+            {
+              "id": "find-your-server-address",
+              "title": "Find your Immich server's address",
+              "steps": [
+                "You need the address your phone or TV can actually reach your Immich server at — this is the same address you'd type into a browser to open Immich's own web app.",
+                "**On the same Wi-Fi as the server:** use its local IP and port, e.g. `192.168.1.10:2283` (2283 is Immich's default port). Find the server's IP from your router's device list, or from the machine running Immich (`ip addr` on Linux, or check your NAS/Docker host's network settings).",
+                "**Over the internet, or through a reverse proxy:** use the HTTPS address you access Immich at normally, e.g. `https://immich.yourdomain.com`.",
+                "**Self-signed certificate, or a local reverse proxy without a public CA cert:** turn on **Trust self-signed / local HTTPS certs** in Edgewise, otherwise the connection will fail with a certificate error.",
+                "**More than one way to reach it** (e.g. a local IP at home, a public HTTPS address away from home): add each one as a separate entry in Edgewise's **Immich Servers (Ordered Failover)** list. Edgewise tries them top to bottom and uses the first one that answers, so put the fastest/most-reliable one first."
+              ],
+              "images": [
+                {
+                  "url": "assets/images/edgewise-launcher/howto-01-immich-server-form.webp",
+                  "caption": "Immich Servers (Ordered Failover) — add a local IP, a hostname, or an HTTPS address"
+                }
+              ],
+              "references": [
+                "sign-in",
+                "choose-a-source"
+              ]
+            },
+            {
+              "id": "sign-in",
+              "title": "Sign in: API key or email/password",
+              "steps": [
+                "Once your server address is saved, choose how to authenticate.",
+                "**API Key** (recommended): in Immich's web app, go to **Account Settings → API Keys**, create a new key, and paste it into Edgewise's **Immich API Key** field. This doesn't need your password stored on the device and can be revoked from Immich at any time without changing your password.",
+                "**Email & Password:** switch to this tab if you'd rather sign in the normal way. Edgewise exchanges it for a session with your server the same way the Immich app or web client does — your password is sent directly to the server address you configured, never to us.",
+                "Tap **Sign In & Browse** to connect and move on to picking what to stream."
+              ],
+              "images": [
+                {
+                  "url": "assets/images/edgewise-launcher/howto-01-immich-server-form.webp",
+                  "caption": "API Key or Email & Password — your choice"
+                }
+              ],
+              "references": [
+                "find-your-server-address",
+                "choose-a-source"
+              ]
+            },
+            {
+              "id": "choose-a-source",
+              "title": "Choose what to stream",
+              "steps": [
+                "After signing in, pick what Edgewise should pull from: your **Favorites**, a specific **Album** (or several), or a hand-picked **Selection** of individual photos browsed from your library.",
+                "Set an **offline cache limit** (3, 5, 10, 20, or 30 photos) — Edgewise downloads this many photos ahead of time and keeps them on-device, so the slideshow keeps running even if the connection drops. Once shown, Edgewise moves on to the next block from your source rather than looping just the first few photos.",
+                "You can change the source, swap the server, or turn streaming off entirely at any time from **Launcher Config → Wallpaper → Immich photo stream** — nothing is deleted from your Immich library either way."
+              ],
+              "images": [
+                {
+                  "url": "assets/images/edgewise-launcher/howto-02-immich-tv-setup.webp",
+                  "caption": "The same setup flow on Android TV, D-pad navigable end to end"
+                }
+              ],
+              "references": [
+                "find-your-server-address",
+                "sign-in"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

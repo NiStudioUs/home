@@ -2979,7 +2979,7 @@
       "id": "edgewise-launcher",
       "name": "Edgewise Launcher",
       "shortDescription": "A castle-themed Android & Android TV launcher — depth-effect wallpapers, a bookshelf app drawer, and full D-pad navigation.",
-      "fullDescription": "Edgewise Launcher replaces your Home screen and app drawer on both phone and Android TV with a cohesive, castle-themed experience. Pick from curated scenes or your own photo, and turn on a depth effect that cuts the wallpaper's foreground out in front of the clock for a parallax look — adjustable by hand for any wallpaper. The App Drawer renders as a leather-bound bookshelf on TV, with full D-pad navigation throughout: Home, the drawer, and Launcher Config all respond to a remote the same way they respond to touch. On TV, the remote's dedicated shortcut button can be remapped to any installed app instead of the stock launcher it ships pointed at.",
+      "fullDescription": "Edgewise Launcher replaces your Home screen and app drawer on both phone and Android TV with a cohesive, castle-themed experience. Pick from curated scenes or your own photo, and turn on a depth effect that cuts the wallpaper's foreground out in front of the clock for a parallax look. The App Drawer renders as a leather-bound bookshelf on TV, with full D-pad navigation throughout: Home, the drawer, and Launcher Config all respond to a remote the same way they respond to touch. On TV, the remote's dedicated shortcut button can be remapped to any installed app instead of the stock launcher it ships pointed at.",
       "iconUrl": "assets/images/edgewise-launcher/icon.webp",
       "status": "In development",
       "statusColor": "amber",
@@ -2988,15 +2988,105 @@
       "descriptionImages": [],
       "features": [
         {
+          "title": "See It in Action",
+          "subtitle": "A quick tour, and every clock style",
+          "sections": [
+            {
+              "title": "App tour",
+              "content": "Home, recent apps, the App Drawer and its layouts, Launcher Config, icon shapes, gestures, and wallpapers — scenes, solid colours and gradients.",
+              "imageRenderer": "default",
+              "images": [
+                "assets/images/edgewise-launcher/promo-tour.gif"
+              ]
+            },
+            {
+              "title": "Clock styles",
+              "content": "Glass, Serif, Analog, Stacked, Flip, Orbit, Pulse and Terminal — and the clock can sit at the top left, clear of the wallpaper.",
+              "imageRenderer": "default",
+              "images": [
+                "assets/images/edgewise-launcher/promo-clock-styles.gif"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Onboarding",
+          "subtitle": "Guided first-run setup",
+          "sections": [
+            {
+              "title": "Pick your look before you land on Home",
+              "content": "A short first-run flow: your name and greeting language, a wallpaper scene, how the Home dock works, and the App Drawer layout (on TV, the dock icon style too). Continue stays disabled until you've actually made a choice, so the first Home screen you see is the one you picked.",
+              "imageRenderer": "default",
+              "images": [
+                "assets/images/edgewise-launcher/playstore_screen-mobile-01-onboarding-name.webp",
+                "assets/images/edgewise-launcher/playstore_screen-mobile-02-onboarding-scene.webp",
+                "assets/images/edgewise-launcher/playstore_screen-mobile-03-onboarding-dock.webp",
+                "assets/images/edgewise-launcher/playstore_screen-mobile-04-onboarding-drawer-layout.webp",
+                "assets/images/edgewise-launcher/playstore_screen-mobile-05-onboarding-all-set.webp"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "App Drawer & Groups",
+          "subtitle": "Suggested folders, your way",
+          "sections": [
+            {
+              "title": "Grouped automatically, edited by you",
+              "content": "Edgewise suggests folders from your installed apps — pick which ones to keep and the rest stay ungrouped. Choose All Apps, Apps & Groups, or Groups Only, and long-press any app to open it, pin it to the dock, add it to Home, or hide it.",
+              "imageRenderer": "default",
+              "images": [
+                "assets/images/edgewise-launcher/playstore_screen-mobile-08-drawer-suggested-groups.webp",
+                "assets/images/edgewise-launcher/playstore_screen-mobile-09-drawer-groups.webp",
+                "assets/images/edgewise-launcher/playstore_screen-mobile-10-drawer-open-group.webp",
+                "assets/images/edgewise-launcher/playstore_screen-mobile-11-app-menu.webp"
+              ]
+            }
+          ]
+        },
+        {
           "title": "Depth-Effect Wallpapers",
           "subtitle": "Parallax for any scene or photo",
           "sections": [
             {
-              "title": "Adjustable foreground cutout",
-              "content": "Built-in scenes ship with a hand-authored foreground cutout; a custom photo gets one generated on-device. Either way, an \"Adjust position\" screen lets you nudge and zoom the cutout by hand — pinch and drag on phone, D-pad on TV — to line it up exactly.",
+              "title": "Foreground cutout in front of the clock",
+              "content": "Built-in scenes ship with a hand-authored foreground cutout; a custom photo gets one generated on-device. The clock sits behind the subject, so the wallpaper reads as a layered scene rather than a flat image.",
               "imageRenderer": "default",
               "images": [
-                "assets/images/edgewise-launcher/playstore_screen-6-mobile-wallpaper-depth-adjust.webp"
+                {
+                  "url": "assets/images/edgewise-launcher/playstore_screen-tv-01-home.webp",
+                  "landscape": true
+                },
+                "assets/images/edgewise-launcher/playstore_screen-mobile-06-home.webp"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Wallpaper Scenes, Colors & Gradients",
+          "subtitle": "Not just one wallpaper type",
+          "sections": [
+            {
+              "title": "Curated scenes, flat colors, or soft gradients",
+              "content": "Pick a built-in scene (with its own depth cutout), a flat color, or a curated gradient with matching Material 3 colors — switch any time from Launcher Config, applied instantly on Home.",
+              "imageRenderer": "default",
+              "images": [
+                "assets/images/edgewise-launcher/playstore_screen-mobile-13-wallpaper.webp"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Your Own Photo",
+          "subtitle": "Frame any photo as your wallpaper",
+          "sections": [
+            {
+              "title": "Pick, then frame it",
+              "content": "Choose a photo, then pinch and drag to frame it exactly, with a live preview of the clock style on top.",
+              "imageRenderer": "default",
+              "images": [
+                "assets/images/edgewise-launcher/playstore_screen-mobile-14-custom-photo-select.webp",
+                "assets/images/edgewise-launcher/playstore_screen-mobile-15-custom-photo-editor.webp"
               ]
             }
           ]
@@ -3010,8 +3100,14 @@
               "content": "A dedicated landscape layout with a dock, live system stats, and a grouped App Drawer, navigable end to end with a D-pad.",
               "imageRenderer": "default",
               "images": [
-                "assets/images/edgewise-launcher/playstore_screen-11-tv-home.webp",
-                "assets/images/edgewise-launcher/playstore_screen-12-tv-app-drawer.webp"
+                {
+                  "url": "assets/images/edgewise-launcher/playstore_screen-tv-01-home.webp",
+                  "landscape": true
+                },
+                {
+                  "url": "assets/images/edgewise-launcher/playstore_screen-tv-02-app-drawer.webp",
+                  "landscape": true
+                }
               ]
             }
           ]
@@ -3022,11 +3118,14 @@
           "sections": [
             {
               "title": "Point it at your server, pick what to stream",
-              "content": "Connect to a self-hosted Immich server (plain IP or HTTPS, with an ordered failover list of addresses) via API key or email/password, then stream an album, favorites, or a hand-picked selection as the Home wallpaper. A configurable offline cache keeps recent photos on disk so the slideshow keeps running without a connection; Edgewise cycles through the entire source in cache-sized blocks rather than looping just the first page.",
+              "content": "Connect to a self-hosted Immich server (plain IP or HTTPS, with an ordered failover list of addresses) via API key or email/password, then stream an album, favorites, or a hand-picked selection as the Home wallpaper. A configurable offline cache keeps recent photos on disk so the slideshow keeps running without a connection; Edgewise cycles through the entire source in cache-sized blocks rather than looping just the first page. A full step-by-step setup guide — finding your server's address, API key vs. email/password, and choosing a source — is on the [How To page](/apps/edgewise-launcher/how-to).",
               "imageRenderer": "default",
               "images": [
-                "assets/images/edgewise-launcher/playstore_screen-13-tv-immich-setup.webp",
-                "assets/images/edgewise-launcher/playstore_screen-15-mobile-immich-setup.webp"
+                {
+                  "url": "assets/images/edgewise-launcher/playstore_screen-tv-03-immich-setup.webp",
+                  "landscape": true
+                },
+                "assets/images/edgewise-launcher/playstore_screen-mobile-16-immich-setup.webp"
               ]
             }
           ]
@@ -3040,8 +3139,11 @@
               "content": "Settings, dialogs, the App Drawer's standalone screens, and every sheet follow your chosen appearance — not just a toggle that half-applies. Theme color can also be derived from your wallpaper (Material You) or kept static.",
               "imageRenderer": "default",
               "images": [
-                "assets/images/edgewise-launcher/playstore_screen-16-mobile-theme-light.webp",
-                "assets/images/edgewise-launcher/playstore_screen-19-tv-theme-light.webp"
+                "assets/images/edgewise-launcher/playstore_screen-mobile-17-theme-light.webp",
+                {
+                  "url": "assets/images/edgewise-launcher/playstore_screen-tv-05-theme-light.webp",
+                  "landscape": true
+                }
               ]
             }
           ]
@@ -3055,8 +3157,27 @@
               "content": "Phone and tablet choose from ten icon shapes — circle, squircle, teardrop, hexagon, and more. TV deliberately limits this to circle or rectangle, the two shapes that read clearly from a couch. Swipe gestures and the TV remote's shortcut button can each be bound to any installed app, and any app can be pinned straight to the dock from its context menu.",
               "imageRenderer": "default",
               "images": [
-                "assets/images/edgewise-launcher/playstore_screen-17-mobile-icon-shape.webp",
-                "assets/images/edgewise-launcher/playstore_screen-20-tv-icon-shape-shortcuts.webp"
+                "assets/images/edgewise-launcher/playstore_screen-mobile-18-icon-shape.webp",
+                {
+                  "url": "assets/images/edgewise-launcher/playstore_screen-tv-06-icon-shape-shortcuts.webp",
+                  "landscape": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Hidden Apps",
+          "subtitle": "Keep a few apps out of the drawer entirely",
+          "sections": [
+            {
+              "title": "Locked behind a PIN or your device's biometrics",
+              "content": "Hide any app from the App Drawer and Home, then choose how to unlock access to it again: a PIN you set inside Edgewise, or your device's own fingerprint/face unlock — Edgewise never sees or stores biometric data itself, your device's OS handles that part.",
+              "imageRenderer": "default",
+              "images": [
+                "assets/images/edgewise-launcher/playstore_screen-mobile-19-hidden-apps-setup.webp",
+                "assets/images/edgewise-launcher/playstore_screen-mobile-20-hidden-apps-lock.webp",
+                "assets/images/edgewise-launcher/playstore_screen-mobile-21-hidden-apps-pin.webp"
               ]
             }
           ]
@@ -3070,7 +3191,7 @@
               "content": "Settings are grouped by topic — Wallpaper, Clock, Dock, App Drawer, Remote, Display — each opening full-screen. The same navigation works identically with touch or a D-pad remote, including the TV's live preview alongside it.",
               "imageRenderer": "default",
               "images": [
-                "assets/images/edgewise-launcher/playstore_screen-1-mobile-settings-index.webp"
+                "assets/images/edgewise-launcher/playstore_screen-mobile-12-launcher-config.webp"
               ]
             }
           ]
@@ -3084,21 +3205,10 @@
               "content": "TV remotes often ship a dedicated shortcut button hard-wired to a single OEM app. Edgewise intercepts it and lets you point it at any app you have installed instead, with a guided \"press any button\" flow to learn your remote's exact key.",
               "imageRenderer": "default",
               "images": [
-                "assets/images/edgewise-launcher/playstore_screen-21-tv-remote-remap.webp"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Onboarding",
-          "subtitle": "Guided first-run setup",
-          "sections": [
-            {
-              "title": "Pick your look before you land on Home",
-              "content": "A short first-run flow for a name, wallpaper scene, and (on TV) dock icon style — Continue stays disabled until you've actually made a choice, so the first Home screen you see is the one you picked.",
-              "imageRenderer": "default",
-              "images": [
-                "assets/images/edgewise-launcher/playstore_screen-3-mobile-home-quickapps.webp"
+                {
+                  "url": "assets/images/edgewise-launcher/playstore_screen-tv-07-remote-remap.webp",
+                  "landscape": true
+                }
               ]
             }
           ]
@@ -3134,87 +3244,126 @@
       ],
       "screenshots": [
         {
-          "url": "assets/images/edgewise-launcher/playstore_screen-1-mobile-settings-index.webp",
-          "caption": "Customisation, grouped by topic"
+          "url": "assets/images/edgewise-launcher/playstore_screen-mobile-00-set-default-launcher.webp",
+          "caption": "Set Edgewise as your default launcher"
         },
         {
-          "url": "assets/images/edgewise-launcher/playstore_screen-2-mobile-app-drawer.webp",
-          "caption": "App Drawer, search and grid"
+          "url": "assets/images/edgewise-launcher/playstore_screen-mobile-01-onboarding-name.webp",
+          "caption": "First run: your name and greeting language"
         },
         {
-          "url": "assets/images/edgewise-launcher/playstore_screen-3-mobile-home-quickapps.webp",
-          "caption": "Home, with the quick-apps sheet"
+          "url": "assets/images/edgewise-launcher/playstore_screen-mobile-02-onboarding-scene.webp",
+          "caption": "First run: pick a scene for Home"
         },
         {
-          "url": "assets/images/edgewise-launcher/playstore_screen-4-mobile-wallpaper-scenes.webp",
-          "caption": "Wallpaper scenes, with depth toggle"
+          "url": "assets/images/edgewise-launcher/playstore_screen-mobile-03-onboarding-dock.webp",
+          "caption": "First run: how the Home dock works"
         },
         {
-          "url": "assets/images/edgewise-launcher/playstore_screen-5-mobile-wallpaper-colors.webp",
-          "caption": "Flat-colour wallpapers"
+          "url": "assets/images/edgewise-launcher/playstore_screen-mobile-04-onboarding-drawer-layout.webp",
+          "caption": "First run: choose an App Drawer layout"
         },
         {
-          "url": "assets/images/edgewise-launcher/playstore_screen-6-mobile-wallpaper-depth-adjust.webp",
-          "caption": "Depth effect, adjustable by hand"
+          "url": "assets/images/edgewise-launcher/playstore_screen-mobile-05-onboarding-all-set.webp",
+          "caption": "First run: all set"
         },
         {
-          "url": "assets/images/edgewise-launcher/playstore_screen-7-mobile-wallpaper-custom-photo.webp",
+          "url": "assets/images/edgewise-launcher/playstore_screen-mobile-06-home.webp",
+          "caption": "Home, with the clock and dock"
+        },
+        {
+          "url": "assets/images/edgewise-launcher/playstore_screen-mobile-07-recent-apps.webp",
+          "caption": "Recent apps, one swipe up"
+        },
+        {
+          "url": "assets/images/edgewise-launcher/playstore_screen-mobile-08-drawer-suggested-groups.webp",
+          "caption": "Suggested app groups"
+        },
+        {
+          "url": "assets/images/edgewise-launcher/playstore_screen-mobile-09-drawer-groups.webp",
+          "caption": "App Drawer with folders"
+        },
+        {
+          "url": "assets/images/edgewise-launcher/playstore_screen-mobile-10-drawer-open-group.webp",
+          "caption": "An open folder"
+        },
+        {
+          "url": "assets/images/edgewise-launcher/playstore_screen-mobile-11-app-menu.webp",
+          "caption": "App menu: pin, hide, add to Home"
+        },
+        {
+          "url": "assets/images/edgewise-launcher/playstore_screen-mobile-12-launcher-config.webp",
+          "caption": "Launcher Config, grouped by topic"
+        },
+        {
+          "url": "assets/images/edgewise-launcher/playstore_screen-mobile-13-wallpaper.webp",
+          "caption": "Wallpaper scenes, colours and gradients"
+        },
+        {
+          "url": "assets/images/edgewise-launcher/playstore_screen-mobile-14-custom-photo-select.webp",
+          "caption": "Using your own photo"
+        },
+        {
+          "url": "assets/images/edgewise-launcher/playstore_screen-mobile-15-custom-photo-editor.webp",
           "caption": "Framing a custom wallpaper photo"
         },
         {
-          "url": "assets/images/edgewise-launcher/playstore_screen-8-mobile-hidden-apps-lock.webp",
-          "caption": "Hidden apps, unlock prompt"
+          "url": "assets/images/edgewise-launcher/playstore_screen-mobile-16-immich-setup.webp",
+          "caption": "Connecting to a self-hosted Immich server"
         },
         {
-          "url": "assets/images/edgewise-launcher/playstore_screen-9-mobile-hidden-apps-setup.webp",
+          "url": "assets/images/edgewise-launcher/playstore_screen-mobile-17-theme-light.webp",
+          "caption": "Light theme"
+        },
+        {
+          "url": "assets/images/edgewise-launcher/playstore_screen-mobile-18-icon-shape.webp",
+          "caption": "Icon shapes"
+        },
+        {
+          "url": "assets/images/edgewise-launcher/playstore_screen-mobile-19-hidden-apps-setup.webp",
           "caption": "Hidden apps, choose an unlock method"
         },
         {
-          "url": "assets/images/edgewise-launcher/playstore_screen-10-mobile-hidden-apps-pin.webp",
+          "url": "assets/images/edgewise-launcher/playstore_screen-mobile-20-hidden-apps-lock.webp",
+          "caption": "Hidden apps, unlock prompt"
+        },
+        {
+          "url": "assets/images/edgewise-launcher/playstore_screen-mobile-21-hidden-apps-pin.webp",
           "caption": "Hidden apps, create a PIN"
         },
         {
-          "url": "assets/images/edgewise-launcher/playstore_screen-11-tv-home.webp",
+          "url": "assets/images/edgewise-launcher/playstore_screen-tv-01-home.webp",
+          "landscape": true,
           "caption": "TV Home, Castle Home layout"
         },
         {
-          "url": "assets/images/edgewise-launcher/playstore_screen-12-tv-app-drawer.webp",
+          "url": "assets/images/edgewise-launcher/playstore_screen-tv-02-app-drawer.webp",
+          "landscape": true,
           "caption": "TV App Drawer, grouped by app"
         },
         {
-          "url": "assets/images/edgewise-launcher/playstore_screen-13-tv-immich-setup.webp",
+          "url": "assets/images/edgewise-launcher/playstore_screen-tv-03-immich-setup.webp",
+          "landscape": true,
           "caption": "TV, connecting to a self-hosted Immich server"
         },
         {
-          "url": "assets/images/edgewise-launcher/playstore_screen-14-tv-onboarding-complete.webp",
+          "url": "assets/images/edgewise-launcher/playstore_screen-tv-04-onboarding-complete.webp",
+          "landscape": true,
           "caption": "TV first-run setup, complete"
         },
         {
-          "url": "assets/images/edgewise-launcher/playstore_screen-15-mobile-immich-setup.webp",
-          "caption": "Mobile, connecting to a self-hosted Immich server"
-        },
-        {
-          "url": "assets/images/edgewise-launcher/playstore_screen-16-mobile-theme-light.webp",
-          "caption": "Light theme, applied across settings"
-        },
-        {
-          "url": "assets/images/edgewise-launcher/playstore_screen-17-mobile-icon-shape.webp",
-          "caption": "Ten icon shapes to choose from"
-        },
-        {
-          "url": "assets/images/edgewise-launcher/playstore_screen-18-mobile-shortcuts.webp",
-          "caption": "Swipe gestures bound to any app"
-        },
-        {
-          "url": "assets/images/edgewise-launcher/playstore_screen-19-tv-theme-light.webp",
+          "url": "assets/images/edgewise-launcher/playstore_screen-tv-05-theme-light.webp",
+          "landscape": true,
           "caption": "Light theme on TV"
         },
         {
-          "url": "assets/images/edgewise-launcher/playstore_screen-20-tv-icon-shape-shortcuts.webp",
+          "url": "assets/images/edgewise-launcher/playstore_screen-tv-06-icon-shape-shortcuts.webp",
+          "landscape": true,
           "caption": "TV icon shape, kept to circle or rectangle"
         },
         {
-          "url": "assets/images/edgewise-launcher/playstore_screen-21-tv-remote-remap.webp",
+          "url": "assets/images/edgewise-launcher/playstore_screen-tv-07-remote-remap.webp",
+          "landscape": true,
           "caption": "Remapping the remote's shortcut button"
         }
       ],
@@ -3226,8 +3375,159 @@
       ],
       "privacyPolicy": {
         "url": "",
-        "lastUpdatedUtc": "",
-        "features": []
+        "lastUpdatedUtc": "2026-12-02T00:00:00Z",
+        "features": [
+          {
+            "title": "Interpretation and Definitions",
+            "subtitle": "Understanding the terms used in this policy",
+            "sections": [
+              {
+                "title": "Interpretation",
+                "content": "Words with an initial capital letter have the meaning defined in this\nsection, regardless of whether they appear in singular or plural.",
+                "imageRenderer": "default",
+                "images": []
+              },
+              {
+                "title": "Definitions",
+                "content": "For the purposes of this Privacy Policy:\n\n- **Application** means the software program Edgewise Launcher, provided by\n  the Company, downloaded by You on any electronic device.\n- **Company** (\"the Company\", \"We\", \"Us\", \"Our\") refers to Ni Studio Us.\n- **Device** means any device that can access the Service, such as a phone,\n  tablet, or Android TV.\n- **Personal Data** is any information that relates to an identified or\n  identifiable individual.\n- **Service** refers to the Application.\n- **Your Immich Server** means a self-hosted [Immich](https://immich.app/)\n  instance that You personally set up, configure, and control — see §4.\n- **You** means the individual using the Service.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Summary — what this app does and does not do",
+            "subtitle": "No account with Us, no analytics, no ads",
+            "sections": [
+              {
+                "title": "Summary — what this app does and does not do",
+                "content": "Edgewise Launcher replaces Your Home screen and app drawer. It is built to\nrun entirely on Your Device, with one optional exception You control:\n\n- **No account, no sign-in with Us.** The app never asks You to create an\n  account or sign in with Google, Apple, or any identity provider operated\n  by Us or on Our behalf.\n- **No data sent to Our servers.** We do not operate any backend, and the\n  app does not upload Your wallpapers, settings, app list, or usage to any\n  server We run — because there isn't one.\n- **No analytics, advertising, or crash-reporting SDKs.** The app does not\n  embed Firebase, Google Analytics, any ad network, or any third-party\n  analytics/crash SDK. We do not track Your usage of the app.\n- **One optional network feature:** if You choose to connect the app to\n  Your own Immich server for a photo-stream wallpaper (§4), the app talks\n  directly to the address You entered — a server You run, not one We\n  operate or can see into.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Data We Collect",
+            "subtitle": "What's collected, and the permissions behind it",
+            "sections": [
+              {
+                "title": "Data You provide directly",
+                "content": "Your display name, chosen wallpaper scene or photo, theme, icon shape,\ndrawer groups, pinned shortcuts, and every other setting You configure stay\nin the app's local storage on Your Device. We (Ni Studio Us) never receive a\ncopy of any of it.",
+                "imageRenderer": "default",
+                "images": []
+              },
+              {
+                "title": "Photos You add as wallpaper",
+                "content": "A photo You pick as a Home or lock screen wallpaper (including a slideshow\nof several photos) is copied into the app's own private storage on Your\nDevice so it can be displayed and, for the depth effect, processed into a\nforeground cutout entirely on-device. That copy never leaves Your Device and\nis deleted when You remove it as a wallpaper or uninstall the app.",
+                "imageRenderer": "default",
+                "images": []
+              },
+              {
+                "title": "Data collected automatically",
+                "content": "We do not operate any analytics or telemetry pipeline, so We do not\nautomatically collect usage data, device identifiers, or diagnostic logs\nabout how You use the app.",
+                "imageRenderer": "default",
+                "images": []
+              },
+              {
+                "title": "Permissions the app requests, and why",
+                "content": "| Permission | Purpose |\n|---|---|\n| **Internet / Network State** (`INTERNET`, `ACCESS_NETWORK_STATE`) | Used only if You turn on Immich photo streaming (§4), to reach the server address You entered, and to check whether a connection is available before trying. |\n| **Set Wallpaper** (`SET_WALLPAPER`) | To apply Your chosen scene, photo, or color as the system wallpaper. |\n| **Usage Access** (`PACKAGE_USAGE_STATS`) | Optional, granted separately in Android Settings (never at install time). Powers the optional Recent Apps sheet, which reads recently-used app names from Your Device to list them — this list is read on-device and never leaves it. |\n| **Biometric** (`USE_BIOMETRIC`) | Used only if You turn on a biometric lock for Hidden Apps. Authentication is performed entirely by Your Device's own OS; the app never receives or stores Your fingerprint, face data, or any other biometric data. |\n| **Bind App Widget** (`BIND_APPWIDGET`) | Lets You place standard Android home-screen widgets on Edgewise's Home screen, the same as any other launcher. |\n| **Expand Status Bar** | Lets the status bar/notification shade open the normal way from Edgewise's Home screen, the same as any other launcher. |\n| **Query installed apps** | As Your Device's launcher, the app reads the list of installed apps and their icons so it can display Your App Drawer, dock, and Home screen — the core purpose of a launcher app. This list is read on-device and never leaves it. |",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Third-Party / Self-Hosted Service: Immich Photo Streaming",
+            "subtitle": "A server You choose to run, not one We operate",
+            "sections": [
+              {
+                "title": "Third-Party / Self-Hosted Service: Immich Photo Streaming",
+                "content": "Edgewise Launcher has an optional feature to stream photos from\n[Immich](https://immich.app/), an open-source, self-hosted photo server, as\na living Home-screen wallpaper.\n\n- **You control the server.** You type in the address of a server You (or\n  someone You trust) run — a local IP, a local hostname, or a remote HTTPS\n  address — and sign in with an API key or Your own email/password for that\n  server. We do not operate, host, or have any access to this server or the\n  photos on it.\n- **The app talks directly to that address.** Photo requests go straight\n  from Your Device to the server address You configured; nothing passes\n  through, or is logged by, any server We operate.\n- **Offline cache.** To keep the slideshow running without a live\n  connection, a configurable number of recently-shown photos (You choose\n  the limit) are cached in the app's private storage on Your Device. This\n  cache is deleted when You turn the feature off, change source, or\n  uninstall the app.\n- **This feature is off by default** and only sends any data once You enter\n  a server address and sign in.\n- Because Your Immich Server is not operated by Us, its own privacy and\n  security practices are governed by however You (or whoever administers\n  it) have configured it, not by this policy.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Sharing of Data",
+            "subtitle": "Who else sees your data",
+            "sections": [
+              {
+                "title": "Sharing of Data",
+                "content": "We do not sell Your data. We do not share Your Personal Data with\nadvertisers, data brokers, or any other third party. The only outside\nconnection the app ever makes is the one described in §4, directly to a\nserver You chose to configure — never to a server We operate.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Data Retention and Your Right to Delete",
+            "subtitle": "Your data, your device, your control",
+            "sections": [
+              {
+                "title": "Data Retention and Your Right to Delete",
+                "content": "Because everything is stored only on Your Device (or on a server You\ncontrol, for Immich):\n\n- **Uninstalling the app** permanently deletes Your local settings,\n  wallpapers, drawer groups, and any Immich offline cache — there is\n  nothing left on any server We operate for Us to delete, because We never\n  held a copy.\n- You can also disconnect Immich, remove a wallpaper, or reset drawer\n  groups at any time from within the app itself.\n- If You ever contact Us directly (e.g. by email, for support), any\n  Personal Data You share that way (such as Your email address) is\n  retained only as long as needed to resolve Your request, and You may ask\n  Us to delete it at any time by contacting Us at the address in §9.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Security",
+            "subtitle": "What's protected, and what isn't on us",
+            "sections": [
+              {
+                "title": "What We do",
+                "content": "We use reasonable, industry-standard practices appropriate to a largely\non-device application: Your data is stored in Your Device's app-private\nstorage (not accessible to other apps without root access), and network\ntraffic to an Immich server You configure uses HTTPS when You enter an\nHTTPS address.",
+                "imageRenderer": "default",
+                "images": []
+              },
+              {
+                "title": "What We cannot guarantee, and are not responsible for",
+                "content": "**No method of storage or transmission is 100% secure, and security of Your\nDevice — and of any server You choose to connect this app to — is Your\nresponsibility, not Ours.** In particular:\n\n- We are not responsible for the security of Your Device, Your Device's\n  operating system, or any other software installed on Your Device. If Your\n  Device is lost, stolen, rooted, infected with malware, or otherwise\n  compromised by a third party, any local data stored by this app may be\n  exposed — that risk sits with You and Your Device, not with Us.\n- We are not responsible for the security, availability, or configuration\n  of any Immich server You connect this app to, since We do not operate,\n  administer, or have access to it. If You enable \"trust self-signed /\n  local HTTPS certs\" for a local or reverse-proxied server, You are\n  accepting the security trade-offs of that configuration Yourself.\n- To the maximum extent permitted by law, We disclaim all liability for any\n  loss, damage, or unauthorized access arising from circumstances outside\n  Our direct control, including Device-level compromise and the security\n  practices of a self-hosted server You chose to connect.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Children's Privacy",
+            "subtitle": "This Service is not directed at children under 13",
+            "sections": [
+              {
+                "title": "Children's Privacy",
+                "content": "Our Service does not knowingly collect Personal Data from anyone under the\nage of 13. Since the app requires no account with Us and sends Us no data\nby default, We have no practical way to knowingly collect such data in the\nfirst place. If You believe a child has provided Us Personal Data directly\n(e.g. via a support email), contact Us and We will delete it.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Changes to this Privacy Policy",
+            "subtitle": "How updates are communicated",
+            "sections": [
+              {
+                "title": "Changes to this Privacy Policy",
+                "content": "We may update this Privacy Policy from time to time. Material changes will\nbe reflected by an updated \"Last updated\" date at the top of this document.\nContinued use of the Service after a change becomes effective constitutes\nacceptance of the revised policy.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Contact Us",
+            "subtitle": "Questions about this policy",
+            "sections": [
+              {
+                "title": "Contact Us",
+                "content": "Questions about this Privacy Policy can be sent to:\n**ni.studio.us@outlook.com**",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          }
+        ]
       },
       "termsAndConditions": {
         "url": "",
