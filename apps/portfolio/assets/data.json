@@ -3118,7 +3118,7 @@
           "sections": [
             {
               "title": "Point it at your server, pick what to stream",
-              "content": "Connect to a self-hosted Immich server (plain IP or HTTPS, with an ordered failover list of addresses) via API key or email/password, then stream an album, favorites, or a hand-picked selection as the Home wallpaper. A configurable offline cache keeps recent photos on disk so the slideshow keeps running without a connection; Edgewise cycles through the entire source in cache-sized blocks rather than looping just the first page. A full step-by-step setup guide — finding your server's address, API key vs. email/password, and choosing a source — is on the [How To page](/apps/edgewise-launcher/how-to).",
+              "content": "Connect to a self-hosted Immich server (plain IP or HTTPS, with an ordered failover list of addresses) via API key or email/password, then stream an album, favorites, or a hand-picked selection as the Home wallpaper. A configurable offline cache keeps recent photos on disk so the slideshow keeps running without a connection; Edgewise cycles through the entire source in cache-sized blocks rather than looping just the first page. A full step-by-step setup guide — finding your server's address, API key vs. email/password, and choosing a source — is on the [How To page](/home/apps/edgewise-launcher/how-to).",
               "imageRenderer": "default",
               "images": [
                 {
