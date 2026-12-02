@@ -37,7 +37,7 @@ t=A.bh(20)
 s=A.c0(n.e,1)
 p=A.Z("Sort Order",q,q,A.aA(d,11.84,B.u,o.a(A.z(d).c.h(0,A.N(p))).w,1,0.14),q)
 o=r.d
-return A.fP(q,n.a,new A.fg(B.bA,q,q,new A.bJ(B.a8,new A.ae(G.hv,D.amE(D.agv(A.au(q,A.aj(A.a([p,B.P,A.bg(A.a([new F.j9("Desc",!o,new C.aAS(r),!1,q),B.dn,new F.j9("Asc",o,new C.aAT(r),!1,q)],w),B.y,q,B.h,B.i,q)],w),B.p,B.h,B.i),B.n,q,q,new A.al(n.d,q,s,t,q,q,q,B.t),q,q,q,q,B.ko,q,q,1/0),u,v)),q),q),q))}}
+return A.fP(q,n.a,new A.fg(B.bA,q,q,new A.bJ(B.a8,new A.ae(G.hv,D.amE(D.agv(A.au(q,A.aj(A.a([p,B.P,A.bg(A.a([new F.ja("Desc",!o,new C.aAS(r),!1,q),B.dn,new F.ja("Asc",o,new C.aAT(r),!1,q)],w),B.y,q,B.h,B.i,q)],w),B.p,B.h,B.i),B.n,q,q,new A.al(n.d,q,s,t,q,q,q,B.t),q,q,q,q,B.ko,q,q,1/0),u,v)),q),q),q))}}
 var z=a.updateTypes(["ew(ar<i,@>)"])
 C.aAR.prototype={
 $1(d){var x,w,v,u,t,s,r,q,p,o=null,n=A.b0(d.h(0,"startDate")),m=A.b0(d.h(0,"endDate")),l=A.b0(d.h(0,"title")),k=A.b0(d.h(0,"company")),j=A.b0(d.h(0,"client")),i=y.B,h=i.a(d.h(0,"bullets")),g=i.a(d.h(0,"tags")),f=A.aG("\\d{4}",!0,!1,!1).ec(n),e=A.aG("\\d{4}",!0,!1,!1).ec(m)
@@ -94,4 +94,4 @@ w(A.fj,[C.aAR,C.aAP,C.aAQ])
 w(A.jI,[C.aAS,C.aAO,C.aAT,C.aAN])})()
 A.ls(b.typeUniverse,JSON.parse('{"oR":{"Y":[],"e":[]},"a0m":{"a2":["oR"]}}'))
 var y={j:A.a_("cT"),u:A.a_("o<e>"),B:A.a_("K<i>"),y:A.a_("ar<i,@>"),a:A.a_("d_"),l:A.a_("e"),m:A.a_("d_?")}};
-(a=>{a["lYGagBsggatRx8DH+lLyNQvKfVE="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["mrHtVFofg4o/kcpt0E8fmjOuIqo="]=a.current})($__dart_deferred_initializers__);

@@ -40,8 +40,8 @@ E(d){var x,w,v,u,t,s,r,q,p=null,o="count",n=y.Y,m=y.O,l=m.a(A.z(d).c.h(0,A.N(n))
 l.toString
 x=y.S
 w=y.P
-v=A.ej(E.l7,0,A.jy(3,o,x),w).cZ(0)
-u=A.ej(H.la,0,A.jy(2,o,x),w).cZ(0)
+v=A.e5(E.l7,0,A.iI(3,o,x),w).cS(0)
+u=A.e5(H.la,0,A.iI(2,o,x),w).cS(0)
 w=A.c0(l.e,1)
 w=A.au(B.E,A.Z("KS",p,p,A.aA(d,A.bR(d,38.4,5.4,68.8),B.a7,p,1.12,-0.02),p),B.n,p,p,new A.al(l.c,p,w,p,p,p,p,B.bB),p,100,p,p,p,p,p,100)
 t=A.Z("> Karthik Subramanian_",p,p,A.aA(d,A.bR(d,38.4,5.4,68.8),B.a7,p,1.12,-0.02),p)
@@ -50,11 +50,11 @@ n=m.a(A.z(d).c.h(0,A.N(n)))
 n=A.B(n.r,n.f,0.82)
 n.toString
 m=y.p
-n=A.bg(A.a([w,B.iS,A.bK(A.aj(A.a([t,B.c8,s,B.P,A.Z("Versatile Software Engineer and QE Platform Leader with 9+ years of experience engineering high-performance automation platforms, banking systems, and cross-platform Flutter applications. Proven track record of driving developer velocity, architecting secure CI/CD and release pipelines, and leading GenAI tooling adoption across engineering teams. Unique expertise combining deep fintech domain knowledge with production-ready full-stack and mobile development.",p,p,A.aT(d,16,n,1.65,B.m),p),B.be,A.bg(A.a([new I.j9("View Experience",!0,new C.ahN(d),!0,p),B.c7,new I.j9("Explore Projects",!1,new C.ahO(d),!0,p)],m),B.y,p,B.h,B.i,p)],m),B.p,B.h,B.i),1,p)],m),B.p,p,B.h,B.i,p)
+n=A.bg(A.a([w,B.iS,A.bK(A.aj(A.a([t,B.c8,s,B.P,A.Z("Versatile Software Engineer and QE Platform Leader with 9+ years of experience engineering high-performance automation platforms, banking systems, and cross-platform Flutter applications. Proven track record of driving developer velocity, architecting secure CI/CD and release pipelines, and leading GenAI tooling adoption across engineering teams. Unique expertise combining deep fintech domain knowledge with production-ready full-stack and mobile development.",p,p,A.aT(d,16,n,1.65,B.m),p),B.be,A.bg(A.a([new I.ja("View Experience",!0,new C.ahN(d),!0,p),B.c7,new I.ja("Explore Projects",!1,new C.ahO(d),!0,p)],m),B.y,p,B.h,B.i,p)],m),B.p,B.h,B.i),1,p)],m),B.p,p,B.h,B.i,p)
 s=A.bg(A.a([new C.u0("9+","Years Experience",p),B.c7,new C.u0(""+new A.G(H.la,new C.ahP(),y.M).fP(0).a,"Companies",p),B.c7,new C.u0("8","Apps Built",p),B.c7,new C.u0(""+new A.aS(E.l7,new C.ahQ(),y.r).gF(0),"Apps Live",p)],m),B.y,p,B.h,B.i,p)
 t=A.Z("Core Tech Stack",p,p,A.aA(d,A.bR(d,27.2,3,38.4),B.u,p,1.12,-0.02),p)
 w=A.a([],m)
-x=A.ej(K.pG,0,A.jy(4,o,x),y.N)
+x=A.e5(K.pG,0,A.iI(4,o,x),y.N)
 r=x.$ti.i("G<a3.E,e>")
 x=A.M(new A.G(x,new C.ahR(d),r),r.i("a3.E"))
 r=x.length
@@ -94,7 +94,7 @@ o=A.a([u,B.iT,v,B.P,o,B.ei,A.fW(B.v,n,B.aX,4,4)],r)
 n=x.h(0,"demoUrl")
 if(!(J.dI(n==null?"":n)&&!J.d(x.h(0,"demoUrl"),"None"))){n=x.h(0,"liveUrl")
 n=J.dI(n==null?"":n)&&!J.d(x.h(0,"liveUrl"),"None")}else n=!0
-if(n)B.b.I(o,A.a([B.P,new I.j9("Live Demo",!0,new C.ay8(this),!0,q)],r))
+if(n)B.b.I(o,A.a([B.P,new I.ja("Live Demo",!0,new C.ay8(this),!0,q)],r))
 return F.me(A.aj(o,B.p,B.h,B.i),q,q)}}
 var z=a.updateTypes(["ys(P,l)","rs(P,l)"])
 C.ahN.prototype={
@@ -195,4 +195,4 @@ D.UY=new G.Ex(3,16,16,0.8)
 D.a_t=new A.fS("View Full Stack \u2192",null,null,null,null,null,null,null)
 D.a_v=new A.fS("View All Projects \u2192",null,null,null,null,null,null,null)
 D.a_w=new A.fS("Read Full History \u2192",null,null,null,null,null,null,null)})()};
-(a=>{a["wUzqpt/P5UfIAVWIf3efbV8N344="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["zBaNwEBmAZYQCfVYUYB/9GRoscU="]=a.current})($__dart_deferred_initializers__);
