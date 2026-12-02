@@ -17,8 +17,8 @@ class HomeApps extends StatelessWidget {
     // Sort apps: featured app first, then the rest
     final apps = List<AppModel>.from(dataModel.apps);
     apps.sort((a, b) {
-      if (a.id == featuredAppId) return -1;
-      if (b.id == featuredAppId) return 1;
+      if (a.id == 'scribble-notes') return -1;
+      if (b.id == 'scribble-notes') return 1;
       return 0;
     });
 
@@ -134,7 +134,7 @@ class _AppCopyColumn extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final tokens = NiTokens.of(context);
-    final isFeatured = app.id == featuredAppId;
+    final isFeatured = app.id == 'scribble-notes';
     
     // Truncate fullDescription to 227 characters at word boundary
     String desc = app.fullDescription;
