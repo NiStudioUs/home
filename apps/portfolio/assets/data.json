@@ -3546,6 +3546,1418 @@
         "ML Kit",
         "Launcher"
       ]
+    },
+    {
+      "id": "money-purse",
+      "name": "Money Purse",
+      "shortDescription": "A local-first money tracker: wallets, statement import and verification, budgets, reports, insights, savings goals, debts, loans, expense splitting and investments today; sync and sharing planned. In development.",
+      "fullDescription": "Money Purse is being built as one wallet-first place to track spending, import and verify bank statements, plan budgets, see your own spending, earning and saving patterns, manage debts and loans, split expenses, follow savings and investments, and share chosen records with people you trust. It is in early development: wallets, manual entry, categories, file import, statement verification, budgets, reports, insights, savings goals, debts, bank loans, card bills, expense splitting and investments work on the device; accounts, sync and sharing are not available yet.",
+      "iconUrl": "assets/images/money-purse/icon.webp",
+      "status": "In development",
+      "statusColor": "amber",
+      "milestones": [
+        {
+          "date": "2026-12-05 00:00",
+          "title": "Project started",
+          "description": "App shell, sign-in and registration screens, icon and phased plan."
+        },
+        {
+          "date": "2026-12-05 12:00",
+          "title": "First ledger",
+          "description": "Wallets, categories, manual entry, transaction history, and import from CSV, Excel and PDF."
+        },
+        {
+          "date": "2026-12-05 23:00",
+          "title": "Statement verification",
+          "description": "Check entries against monthly or yearly statements and see which months are verified."
+        },
+        {
+          "date": "2026-12-05 23:30",
+          "title": "Complete ledger",
+          "description": "Repeating entries, attachments, people, filters, notifications, Excel export and backup."
+        },
+        {
+          "date": "2026-12-05 23:45",
+          "title": "Budgets and reports",
+          "description": "Budgets with a spending gauge and alerts, income and spending reports, and savings goals."
+        },
+        {
+          "date": "2026-12-06 00:15",
+          "title": "Debts and loans",
+          "description": "Money owed each way by person, bank loans with schedules, and card bills."
+        },
+        {
+          "date": "2026-12-06 00:34",
+          "title": "Expense splitting",
+          "description": "Friends and groups, several ways to split, balances and settling up."
+        },
+        {
+          "date": "2026-12-06 00:43",
+          "title": "Amount calculator",
+          "description": "A built-in calculator wherever an amount is entered."
+        },
+        {
+          "date": "2026-12-06 01:59",
+          "title": "Savings and investments",
+          "description": "Chit funds, deposits, PPF, stocks, mutual funds and net worth."
+        },
+        {
+          "date": "2026-12-06 02:29",
+          "title": "App lock",
+          "description": "Open with a PIN; sync between devices is ready for service set-up."
+        },
+        {
+          "date": "2026-12-06 04:21",
+          "title": "Insights",
+          "description": "Spending, earning and saving patterns, with estimates from past months."
+        },
+        {
+          "date": "2026-12-06 08:20",
+          "title": "Connections",
+          "description": "Invite codes, requests and groups, with end-to-end encrypted messages; ready for service set-up."
+        },
+        {
+          "date": "2026-12-06 08:38",
+          "title": "Wallet sharing",
+          "description": "Share a copy of a wallet with connections, who choose whether to add it."
+        },
+        {
+          "date": "2026-12-06 11:40",
+          "title": "Shared wallets",
+          "description": "Roles, changes to review, trusted people, history, and removing someone with a new key."
+        },
+        {
+          "date": "2026-12-06 12:30",
+          "title": "Share notifications",
+          "description": "A phone is nudged when something is shared or changed, with no content in the message."
+        },
+        {
+          "date": "2026-12-06 14:00",
+          "title": "Privacy, tips and themes",
+          "description": "A privacy policy, delete-all-data, first-visit tips, light and dark themes, and a wide-screen layout."
+        },
+        {
+          "date": "2026-12-06 12:00",
+          "title": "Tamil and English",
+          "description": "Choose English or Tamil under Appearance. English stays the default. The privacy policy and terms are available in both."
+        }
+      ],
+      "demoUrl": "",
+      "descriptionImages": [],
+      "features": [
+        {
+          "title": "Getting Started",
+          "subtitle": "Sign in, or just start",
+          "sections": [
+            {
+              "title": "Sign in and registration",
+              "content": "Screens for signing in and creating an account. Accounts are not connected yet.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "No account needed",
+              "content": "Continue without an account and keep your records on the device.",
+              "imageRenderer": "default",
+              "images": []
+            }
+          ]
+        },
+        {
+          "title": "Wallets and transactions",
+          "subtitle": "Every rupee in its place",
+          "sections": [
+            {
+              "title": "Wallets",
+              "content": "Cash, bank, credit card and goal wallets with their own icon, order and currency, and a combined total in rupees.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Entries",
+              "content": "Record expenses, income, debts, loans and transfers, with the person involved and attached files.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Amount calculator",
+              "content": "Work out an amount while entering it, with brackets, percentages, quick shortcuts, a live result and recent calculations.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Repeating entries",
+              "content": "Daily, weekly, monthly or yearly bills and income, created when due.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "History",
+              "content": "Browse by month with opening and ending balances and a daily calendar; search and filter across all dates.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Home",
+              "content": "Total balance you can hide, this month against your recent average, top spending and things needing attention.",
+              "imageRenderer": "default",
+              "images": []
+            }
+          ]
+        },
+        {
+          "title": "Categories",
+          "subtitle": "Organised your way",
+          "sections": [
+            {
+              "title": "Shared across wallets",
+              "content": "One list with subcategories, switched on or off per wallet.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Icons and colours",
+              "content": "Give each category its own look.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Tidy up",
+              "content": "Rename, deactivate or merge categories without losing entries.",
+              "imageRenderer": "default",
+              "images": []
+            }
+          ]
+        },
+        {
+          "title": "Import and export",
+          "subtitle": "Bring your history",
+          "sections": [
+            {
+              "title": "Import files",
+              "content": "CSV, Excel (.xlsx) and unlocked text PDF statements, with remembered columns, duplicate detection and undo.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Your own import styles",
+              "content": "Set up how any file is read, give it a nickname, and have it recognised next time or pick it by name.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Export and backup",
+              "content": "Export entries to CSV or Excel, and save or restore a full backup encrypted with your password.",
+              "imageRenderer": "default",
+              "images": []
+            }
+          ]
+        },
+        {
+          "title": "Statement verification",
+          "subtitle": "Know your records match the bank",
+          "sections": [
+            {
+              "title": "Compare",
+              "content": "Load a monthly or yearly statement and see matched, missing, mismatched and duplicate rows.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Resolve",
+              "content": "Add, link, correct or ignore each row, and check opening and closing balances.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Stay verified",
+              "content": "A year view shows verified months and gaps, and flags a month if its entries change later.",
+              "imageRenderer": "default",
+              "images": []
+            }
+          ]
+        },
+        {
+          "title": "Budgets and reports",
+          "subtitle": "Know what is left to spend",
+          "sections": [
+            {
+              "title": "Budgets",
+              "content": "Set a limit for everything, a wallet or a category with its subcategories, monthly, yearly or for your own dates, once or repeating.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Spending gauge",
+              "content": "See what is left, what is spent and the days remaining, with a marker for today.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Alerts",
+              "content": "The app flags a budget that is close to its limit or overspent, at the share you choose.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Reports",
+              "content": "Net income, spending and income by category, a trend over six months or years, and comparison with an earlier period.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Savings goals",
+              "content": "Give a goal wallet a target and date, and see the monthly amount needed and when your recent pace would get there.",
+              "imageRenderer": "default",
+              "images": []
+            }
+          ]
+        },
+        {
+          "title": "Insights",
+          "subtitle": "Your own patterns",
+          "sections": [
+            {
+              "title": "Spending nature",
+              "content": "Which categories, weekdays and parts of the month your spending falls in, and how much of it repeats.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Earning nature",
+              "content": "Where income comes from, how many months each source arrived in and how much it varied.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Saving",
+              "content": "What was left over each month and its share of income.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Estimates",
+              "content": "This month's spending carried to its end, money left over in the months ahead and savings goal dates, worked only from your past records and labelled with their basis.",
+              "imageRenderer": "default",
+              "images": []
+            }
+          ]
+        },
+        {
+          "title": "Connections",
+          "subtitle": "The people you choose",
+          "sections": [
+            {
+              "title": "Invite and decide",
+              "content": "Send a one-time code to someone, and accept or decline their request. Remove or block anyone later, and keep groups. Needs the cloud service to be set up.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Share a wallet",
+              "content": "Pick connections from a searchable list, or invite someone new by link or code. They choose whether to add the copy, which stays out of their total unless they include it.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Private by design",
+              "content": "Messages between connections are encrypted so that only the receiver can read them, with a safety code to compare and a password-protected recovery file.",
+              "imageRenderer": "default",
+              "images": []
+            }
+          ]
+        },
+        {
+          "title": "Debts and loans",
+          "subtitle": "Who owes what, and by when",
+          "sections": [
+            {
+              "title": "People",
+              "content": "See what you owe and what is owed to you by person, with part payments, interest and settled history. The borrowed and lent money stays out of spending and income; interest counts.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Bank loans",
+              "content": "Track instalments with a repayment schedule, prepayments and the principal still owed.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Cards and pay-later",
+              "content": "Follow each bill, what is left to pay on it and your available limit.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Reminders",
+              "content": "Due and overdue repayments, instalments and bills show up in the app's notifications.",
+              "imageRenderer": "default",
+              "images": []
+            }
+          ]
+        },
+        {
+          "title": "Expense splitting",
+          "subtitle": "Share costs without the sums",
+          "sections": [
+            {
+              "title": "Friends and groups",
+              "content": "Split with one friend or a group, all kept on your device.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Split any way",
+              "content": "Equally, by exact amounts, percentages, shares or adjustments, with one payer or several.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Balances and settling up",
+              "content": "See who owes whom, group totals and activity, optionally reduced to the fewest payments.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Counted once",
+              "content": "Your wallet shows what you paid, while spending and budgets count only your share.",
+              "imageRenderer": "default",
+              "images": []
+            }
+          ]
+        },
+        {
+          "title": "Savings and investments",
+          "subtitle": "What it is worth, and what is due",
+          "sections": [
+            {
+              "title": "Chit funds and deposits",
+              "content": "Chit funds, fixed, recurring and sweep-in deposits with instalments, dividends, early closing and renewal.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "PPF",
+              "content": "Yearly deposits, interest worked month by month, withdrawal and maturity dates.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Stocks and mutual funds",
+              "content": "Buys, sales, dividends, bonus and splits, SIPs, and gains at the price you enter.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Fund statement import",
+              "content": "Read a detailed mutual fund account statement saved without a password.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Returns and reminders",
+              "content": "Gain and yearly return, upcoming maturities and instalments, and documents kept with each.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Net worth",
+              "content": "Everything owned less everything owed on one page.",
+              "imageRenderer": "default",
+              "images": []
+            }
+          ]
+        },
+        {
+          "title": "Security",
+          "subtitle": "Your records stay yours",
+          "sections": [
+            {
+              "title": "App lock",
+              "content": "A six-digit PIN, with fingerprint or face where the device has it, asked on opening and after time away.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "No financial advice",
+              "content": "Facts about your own money, never advice on what to do with it.",
+              "imageRenderer": "default",
+              "images": []
+            }
+          ]
+        },
+        {
+          "title": "Roadmap",
+          "subtitle": "Planned, not yet available",
+          "sections": [
+            {
+              "title": "Sync between your devices",
+              "content": "Encrypted sync through your own Google Drive, built and awaiting service set-up.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Sharing",
+              "content": "Share with connected people, with review or trusted auto-approval.",
+              "imageRenderer": "default",
+              "images": []
+            }
+          ]
+        }
+      ],
+      "technicalDetails": [
+        {
+          "hide": true,
+          "title": "Built with Flutter",
+          "subtitle": "One codebase, five platforms",
+          "sections": [
+            {
+              "title": "Core",
+              "content": "Flutter with the NI Studio design system, targeting Android, iOS, web, Windows and Linux.",
+              "imageRenderer": "default",
+              "images": []
+            }
+          ]
+        }
+      ],
+      "screenshots": [],
+      "links": [
+        {
+          "type": "Play Store",
+          "url": ""
+        }
+      ],
+      "privacyPolicy": {
+        "url": "",
+        "lastUpdatedUtc": "2026-12-06T00:00:00Z",
+        "features": [
+          {
+            "title": "Where your records are",
+            "subtitle": "",
+            "sections": [
+              {
+                "title": "Where your records are",
+                "content": "Your wallets, entries, budgets and everything else you add are kept in a database on this device. Nothing is sent anywhere unless you turn on sync, sharing or a backup yourself.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Accounts",
+            "subtitle": "",
+            "sections": [
+              {
+                "title": "Accounts",
+                "content": "An account is optional. It is used to wake your other devices and to share with people you connect with. It holds your email address and the name you gave. Your records are never stored in it.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Sync",
+            "subtitle": "",
+            "sections": [
+              {
+                "title": "Sync",
+                "content": "If you turn on sync, your records are encrypted on this device with a password only you know, before they go to your own Google Drive. The service that wakes your devices sees that something changed, not what.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Sharing",
+            "subtitle": "",
+            "sections": [
+              {
+                "title": "Sharing",
+                "content": "When you share a wallet or entries, they are encrypted on this device for the people you chose. The service holds only encrypted data, public keys and the names you showed to connections. It cannot read what you share. Notifications say only that there is news.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Backups and exports",
+            "subtitle": "",
+            "sections": [
+              {
+                "title": "Backups and exports",
+                "content": "Backups can be encrypted with a password. Exports to CSV and Excel are not encrypted: keep those files safe.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Importing statements",
+            "subtitle": "",
+            "sections": [
+              {
+                "title": "Importing statements",
+                "content": "Files you import are read on this device. Their contents are not sent anywhere.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "No tracking",
+            "subtitle": "",
+            "sections": [
+              {
+                "title": "No tracking",
+                "content": "The app has no advertising, no analytics and no tracking of what you do.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Deleting your data",
+            "subtitle": "",
+            "sections": [
+              {
+                "title": "Deleting your data",
+                "content": "Delete all data on this device under Account, Privacy and data. To remove your account and what the service holds for it, use Account, Sync and security, Delete account. Backups and files you exported or saved elsewhere stay where you put them until you delete them.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          }
+        ]
+      },
+      "termsAndConditions": {
+        "url": "",
+        "lastUpdatedUtc": "2026-12-06T00:00:00Z",
+        "features": [
+          {
+            "title": "Using the app",
+            "subtitle": "",
+            "sections": [
+              {
+                "title": "Using the app",
+                "content": "Money Purse helps you keep and look at your own money records. You may use it for your own personal purposes. You are responsible for the records you enter and for keeping your device, PIN and passwords safe.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Not financial advice",
+            "subtitle": "",
+            "sections": [
+              {
+                "title": "Not financial advice",
+                "content": "The app shows facts and plain arithmetic about the records you give it. Estimates are labelled with what they are based on. Nothing in the app is financial, tax, legal or investment advice, and you remain responsible for your own decisions.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Accuracy",
+            "subtitle": "",
+            "sections": [
+              {
+                "title": "Accuracy",
+                "content": "Imported statements are read automatically and can be misread. Check what the app shows you before relying on it. Compare entries with your bank statements, which are the record that counts.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Your data",
+            "subtitle": "",
+            "sections": [
+              {
+                "title": "Your data",
+                "content": "Your records stay on your device unless you turn on sync, sharing or a backup. The privacy policy explains what happens then. You can delete all data on this device from within the app at any time.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Sharing with other people",
+            "subtitle": "",
+            "sections": [
+              {
+                "title": "Sharing with other people",
+                "content": "When you share records, you decide with whom, and the people you share with decide what to add to their own records. Share only what you are allowed to share. Do not use sharing to send anything unlawful or unwanted.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Backups",
+            "subtitle": "",
+            "sections": [
+              {
+                "title": "Backups",
+                "content": "If you forget the password of a backup, a sync or a recovery file, nobody, including us, can recover it for you. Keep your passwords and recovery files safe.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Availability",
+            "subtitle": "",
+            "sections": [
+              {
+                "title": "Availability",
+                "content": "The app is in development and is provided as it is. Features may change or stop, and parts that need an online service may not always be available. We do not promise that it is free of errors.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Limits of responsibility",
+            "subtitle": "",
+            "sections": [
+              {
+                "title": "Limits of responsibility",
+                "content": "As far as the law allows, we are not responsible for losses that come from using the app, from records that were wrong or missing, or from a lost device or password.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Changes",
+            "subtitle": "",
+            "sections": [
+              {
+                "title": "Changes",
+                "content": "We may update these terms. The date at the top shows the latest version. Continuing to use the app after a change means you accept it.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Contact",
+            "subtitle": "",
+            "sections": [
+              {
+                "title": "Contact",
+                "content": "For questions about these terms or your data, write to the publisher, NiStudioUs, through the contact details on its website.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          }
+        ]
+      },
+      "tags": [
+        "Flutter",
+        "Dart",
+        "Finance"
+      ],
+      "translations": {
+        "ta": {
+          "shortDescription": "உங்கள் சாதனத்திலேயே இயங்கும் பணக் கண்காணிப்பு: பணப்பைகள், அறிக்கை இறக்குமதியும் சரிபார்ப்பும், வரவு செலவுத் திட்டங்கள், அறிக்கைகள், பார்வைகள், சேமிப்பு இலக்குகள், கடன்கள், செலவுப் பகிர்வு, முதலீடுகள் இன்று உள்ளன; ஒத்திசைவும் பகிர்வும் திட்டத்தில் உள்ளன. உருவாக்கத்தில் உள்ளது.",
+          "fullDescription": "செலவுகளைக் கண்காணிக்கவும், வங்கி அறிக்கைகளை இறக்குமதி செய்து சரிபார்க்கவும், வரவு செலவுத் திட்டம் வகுக்கவும், உங்கள் செலவு, வருமான, சேமிப்பு முறைகளைப் பார்க்கவும், கடன்களை நிர்வகிக்கவும், செலவுகளைப் பகிரவும், சேமிப்பையும் முதலீடுகளையும் பின்தொடரவும், நீங்கள் நம்பும் மக்களுடன் தேர்ந்த பதிவுகளைப் பகிரவும் பணப்பையை மையமாகக் கொண்ட ஒரே இடமாக Money Purse உருவாக்கப்படுகிறது. இது தொடக்க நிலையில் உள்ளது: பணப்பைகள், கைமுறைப் பதிவு, வகைகள், கோப்பு இறக்குமதி, அறிக்கைச் சரிபார்ப்பு, வரவு செலவுத் திட்டங்கள், அறிக்கைகள், பார்வைகள், சேமிப்பு இலக்குகள், கடன்கள், வங்கிக் கடன்கள், அட்டை பில்கள், செலவுப் பகிர்வு, முதலீடுகள் சாதனத்தில் செயல்படுகின்றன; கணக்குகள், ஒத்திசைவு, பகிர்வு இன்னும் கிடைக்கவில்லை.",
+          "status": "உருவாக்கத்தில் உள்ளது",
+          "milestones": [
+            {
+              "date": "2026-12-05 00:00",
+              "title": "திட்டம் தொடங்கியது",
+              "description": "செயலிக் கட்டமைப்பு, உள்நுழைவு, பதிவுத் திரைகள், சின்னம், படிப்படியான திட்டம்."
+            },
+            {
+              "date": "2026-12-05 12:00",
+              "title": "முதல் கணக்கேடு",
+              "description": "பணப்பைகள், வகைகள், கைமுறைப் பதிவு, பரிவர்த்தனை வரலாறு, CSV, Excel, PDF இறக்குமதி."
+            },
+            {
+              "date": "2026-12-05 23:00",
+              "title": "அறிக்கைச் சரிபார்ப்பு",
+              "description": "பதிவுகளை மாத அல்லது ஆண்டு அறிக்கைகளுடன் சரிபார்த்து, எந்த மாதங்கள் சரிபார்க்கப்பட்டன எனப் பார்க்கவும்."
+            },
+            {
+              "date": "2026-12-05 23:30",
+              "title": "முழுமையான கணக்கேடு",
+              "description": "மீண்டும் நிகழும் பதிவுகள், இணைப்புகள், நபர்கள், வடிப்பான்கள், அறிவிப்புகள், Excel ஏற்றுமதி, காப்புப்பிரதி."
+            },
+            {
+              "date": "2026-12-05 23:45",
+              "title": "வரவு செலவுத் திட்டங்களும் அறிக்கைகளும்",
+              "description": "செலவு அளவீடும் எச்சரிக்கைகளும் கொண்ட வரவு செலவுத் திட்டங்கள், வருமான, செலவு அறிக்கைகள், சேமிப்பு இலக்குகள்."
+            },
+            {
+              "date": "2026-12-06 00:15",
+              "title": "கடன்களும் வழங்கிய கடன்களும்",
+              "description": "இரு திசையிலும் நபர் வாரியாகச் சேர வேண்டிய பணம், அட்டவணையுடன் வங்கிக் கடன்கள், அட்டை பில்கள்."
+            },
+            {
+              "date": "2026-12-06 00:34",
+              "title": "செலவுப் பகிர்வு",
+              "description": "நண்பர்களும் குழுக்களும், பகிரும் பல வழிகள், இருப்புகள், கணக்கைத் தீர்த்தல்."
+            },
+            {
+              "date": "2026-12-06 00:43",
+              "title": "தொகைக் கணிப்பான்",
+              "description": "தொகை உள்ளிடும் இடமெல்லாம் உள்ளமைந்த கணிப்பான்."
+            },
+            {
+              "date": "2026-12-06 01:59",
+              "title": "சேமிப்பும் முதலீடுகளும்",
+              "description": "சீட்டு நிதிகள், வைப்புகள், PPF, பங்குகள், பரஸ்பர நிதிகள், நிகர மதிப்பு."
+            },
+            {
+              "date": "2026-12-06 02:29",
+              "title": "செயலிப் பூட்டு",
+              "description": "PIN மூலம் திறக்கவும்; சாதனங்களுக்கிடையே ஒத்திசைவு சேவை அமைப்புக்குத் தயாராக உள்ளது."
+            },
+            {
+              "date": "2026-12-06 04:21",
+              "title": "பார்வைகள்",
+              "description": "செலவு, வருமான, சேமிப்பு முறைகள், கடந்த மாதங்களிலிருந்து மதிப்பீடுகளுடன்."
+            },
+            {
+              "date": "2026-12-06 08:20",
+              "title": "தொடர்புகள்",
+              "description": "அழைப்புக் குறியீடுகள், கோரிக்கைகள், குழுக்கள், முழுமையாக மறையாக்கம் செய்யப்பட்ட செய்திகளுடன்; சேவை அமைப்புக்குத் தயார்."
+            },
+            {
+              "date": "2026-12-06 08:38",
+              "title": "பணப்பைப் பகிர்வு",
+              "description": "பணப்பையின் நகலைத் தொடர்புகளுடன் பகிரவும்; சேர்ப்பதா என அவர்கள் தேர்வு செய்வார்கள்."
+            },
+            {
+              "date": "2026-12-06 11:40",
+              "title": "பகிர்ந்த பணப்பைகள்",
+              "description": "பங்குகள், பார்வையிட வேண்டிய மாற்றங்கள், நம்பகமான நபர்கள், வரலாறு, புதிய திறவுகோலுடன் ஒருவரை நீக்குதல்."
+            },
+            {
+              "date": "2026-12-06 12:30",
+              "title": "பகிர்வு அறிவிப்புகள்",
+              "description": "ஏதாவது பகிரப்பட்டால் அல்லது மாறினால் தொலைபேசிக்குத் தகவல் செல்லும்; செய்தியில் உள்ளடக்கம் இருக்காது."
+            },
+            {
+              "date": "2026-12-06 14:00",
+              "title": "தனியுரிமை, குறிப்புகள், தீம்கள்",
+              "description": "தனியுரிமைக் கொள்கை, எல்லா தரவையும் அழித்தல், முதல்வருகைக் குறிப்புகள், ஒளி-இருள் தீம்கள், அகலத்திரை அமைப்பு."
+            },
+            {
+              "date": "2026-12-06 12:00",
+              "title": "தமிழும் ஆங்கிலமும்",
+              "description": "தோற்றம் பகுதியில் ஆங்கிலம் அல்லது தமிழைத் தேர்வு செய்யலாம். ஆங்கிலமே இயல்பு. தனியுரிமைக் கொள்கையும் விதிமுறைகளும் இரு மொழிகளிலும் உள்ளன."
+            }
+          ],
+          "features": [
+            {
+              "title": "தொடங்குதல்",
+              "subtitle": "உள்நுழையுங்கள், அல்லது நேரடியாகத் தொடங்குங்கள்",
+              "sections": [
+                {
+                  "title": "உள்நுழைவும் பதிவும்",
+                  "content": "உள்நுழையவும் கணக்கை உருவாக்கவுமான திரைகள். கணக்குகள் இன்னும் இணைக்கப்படவில்லை.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "கணக்கு தேவையில்லை",
+                  "content": "கணக்கு இல்லாமல் தொடர்ந்து, பதிவுகளைச் சாதனத்திலேயே வைத்திருங்கள்.",
+                  "imageRenderer": "default",
+                  "images": []
+                }
+              ]
+            },
+            {
+              "title": "பணப்பைகளும் பரிவர்த்தனைகளும்",
+              "subtitle": "ஒவ்வொரு ரூபாயும் அதனதன் இடத்தில்",
+              "sections": [
+                {
+                  "title": "பணப்பைகள்",
+                  "content": "பணம், வங்கி, கடன் அட்டை, இலக்குப் பணப்பைகள், ஒவ்வொன்றுக்கும் தனிச் சின்னம், வரிசை, நாணயம்; ரூபாயில் ஒருங்கிணைந்த மொத்தம்.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "பதிவுகள்",
+                  "content": "செலவுகள், வருமானம், கடன்கள், மாற்றங்களை, தொடர்புடைய நபர், இணைந்த கோப்புகளுடன் பதிவு செய்யவும்.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "தொகைக் கணிப்பான்",
+                  "content": "தொகையை உள்ளிடும்போதே கணக்கிடலாம்: அடைப்புக்குறிகள், சதவீதங்கள், விரைவு குறுக்குவழிகள், உடனடி முடிவு, சமீபத்திய கணக்குகள்.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "மீண்டும் நிகழும் பதிவுகள்",
+                  "content": "தினசரி, வாராந்திர, மாதாந்திர, ஆண்டு பில்களும் வருமானமும், உரிய நேரத்தில் உருவாக்கப்படும்.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "வரலாறு",
+                  "content": "தொடக்க, இறுதி இருப்புகளுடன் மாத வாரியாகப் பார்க்கவும், தினசரி நாள்காட்டி; எல்லா தேதிகளிலும் தேடவும் வடிகட்டவும்.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "முகப்பு",
+                  "content": "மறைக்கக்கூடிய மொத்த இருப்பு, இந்த மாதம் சமீபத்திய சராசரியுடன், அதிகச் செலவு, கவனம் தேவைப்படுபவை.",
+                  "imageRenderer": "default",
+                  "images": []
+                }
+              ]
+            },
+            {
+              "title": "வகைகள்",
+              "subtitle": "உங்கள் வழியில் ஒழுங்கமைப்பு",
+              "sections": [
+                {
+                  "title": "பணப்பைகள் முழுவதும் பகிரப்படும்",
+                  "content": "துணை வகைகளுடன் ஒரே பட்டியல், ஒவ்வொரு பணப்பைக்கும் இயக்கலாம் அல்லது அணைக்கலாம்.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "சின்னங்களும் நிறங்களும்",
+                  "content": "ஒவ்வொரு வகைக்கும் தனித் தோற்றம் கொடுங்கள்.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "ஒழுங்குபடுத்து",
+                  "content": "பதிவுகளை இழக்காமல் வகைகளைப் பெயர் மாற்றலாம், செயலிழக்கச் செய்யலாம், இணைக்கலாம்.",
+                  "imageRenderer": "default",
+                  "images": []
+                }
+              ]
+            },
+            {
+              "title": "இறக்குமதியும் ஏற்றுமதியும்",
+              "subtitle": "உங்கள் வரலாற்றைக் கொண்டுவாருங்கள்",
+              "sections": [
+                {
+                  "title": "கோப்புகளை இறக்குமதி செய்",
+                  "content": "CSV, Excel (.xlsx), பூட்டில்லாத உரை PDF அறிக்கைகள்; நினைவில் வைத்த நெடுவரிசைகள், நகல் கண்டறிதல், செயல்தவிர்த்தல்.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "உங்கள் சொந்த இறக்குமதி வடிவங்கள்",
+                  "content": "எந்தக் கோப்பும் எப்படிப் படிக்கப்படும் என அமைத்து, புனைப்பெயர் கொடுங்கள்; அடுத்த முறை தானாக அடையாளம் காணப்படும் அல்லது பெயரால் தேர்வு செய்யலாம்.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "ஏற்றுமதியும் காப்புப்பிரதியும்",
+                  "content": "பதிவுகளை CSV அல்லது Excel க்கு ஏற்றுமதி செய்யவும்; உங்கள் கடவுச்சொல்லால் மறையாக்கம் செய்த முழுக் காப்புப்பிரதியைச் சேமிக்கவும் அல்லது மீட்டமைக்கவும்.",
+                  "imageRenderer": "default",
+                  "images": []
+                }
+              ]
+            },
+            {
+              "title": "அறிக்கைச் சரிபார்ப்பு",
+              "subtitle": "உங்கள் பதிவுகள் வங்கியுடன் பொருந்துகின்றன என்பதை அறியுங்கள்",
+              "sections": [
+                {
+                  "title": "ஒப்பிடு",
+                  "content": "மாத அல்லது ஆண்டு அறிக்கையை ஏற்றி, பொருந்திய, விடுபட்ட, பொருந்தாத, நகல் வரிசைகளைப் பாருங்கள்.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "தீர்வு காண்",
+                  "content": "ஒவ்வொரு வரிசையையும் சேர்க்கவும், இணைக்கவும், திருத்தவும் அல்லது தவிர்க்கவும்; தொடக்க, இறுதி இருப்புகளைச் சரிபார்க்கவும்.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "சரிபார்க்கப்பட்ட நிலையில் இருங்கள்",
+                  "content": "ஆண்டுக் காட்சி சரிபார்த்த மாதங்களையும் இடைவெளிகளையும் காட்டும்; ஒரு மாதத்தின் பதிவுகள் பின்னர் மாறினால் குறியிடும்.",
+                  "imageRenderer": "default",
+                  "images": []
+                }
+              ]
+            },
+            {
+              "title": "வரவு செலவுத் திட்டங்களும் அறிக்கைகளும்",
+              "subtitle": "செலவிட எவ்வளவு மீதம் என்பதை அறியுங்கள்",
+              "sections": [
+                {
+                  "title": "வரவு செலவுத் திட்டங்கள்",
+                  "content": "அனைத்துக்கும், ஒரு பணப்பைக்கு அல்லது துணை வகைகளுடன் ஒரு வகைக்கு, மாதம், ஆண்டு அல்லது உங்கள் தேதிகளுக்கு, ஒருமுறை அல்லது மீண்டும் நிகழும் வகையில் வரம்பு அமைக்கவும்.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "செலவு அளவீடு",
+                  "content": "மீதம் எவ்வளவு, செலவு எவ்வளவு, எத்தனை நாட்கள் உள்ளன என்பதை இன்றைய குறியுடன் பாருங்கள்.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "எச்சரிக்கைகள்",
+                  "content": "நீங்கள் தேர்வு செய்யும் சதவீதத்தில், வரம்பை நெருங்கிய அல்லது மீறிய திட்டத்தைச் செயலி குறிக்கும்.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "அறிக்கைகள்",
+                  "content": "நிகர வருமானம், வகை வாரியாகச் செலவும் வருமானமும், ஆறு மாத அல்லது ஆண்டுப் போக்கு, முந்தைய காலத்துடன் ஒப்பீடு.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "சேமிப்பு இலக்குகள்",
+                  "content": "இலக்குப் பணப்பைக்கு இலக்கையும் தேதியையும் கொடுங்கள்; தேவையான மாதத் தொகையையும் சமீபத்திய வேகத்தில் எப்போது எட்டும் என்பதையும் பாருங்கள்.",
+                  "imageRenderer": "default",
+                  "images": []
+                }
+              ]
+            },
+            {
+              "title": "பார்வைகள்",
+              "subtitle": "உங்கள் சொந்த முறைகள்",
+              "sections": [
+                {
+                  "title": "செலவின் இயல்பு",
+                  "content": "உங்கள் செலவு எந்த வகைகளில், வாரத்தின் எந்த நாட்களில், மாதத்தின் எந்தப் பகுதிகளில் அமைகிறது, எவ்வளவு மீண்டும் நிகழ்கிறது.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "வருமானத்தின் இயல்பு",
+                  "content": "வருமானம் எங்கிருந்து வருகிறது, ஒவ்வொரு மூலமும் எத்தனை மாதங்களில் வந்தது, எவ்வளவு மாறுபட்டது.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "சேமிப்பு",
+                  "content": "ஒவ்வொரு மாதமும் மீதம் இருந்தது எவ்வளவு, அது வருமானத்தில் எத்தனை சதவீதம்.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "மதிப்பீடுகள்",
+                  "content": "இந்த மாதச் செலவு மாத இறுதி வரை, வரும் மாதங்களில் மீதமாகும் பணம், சேமிப்பு இலக்குத் தேதிகள்; உங்கள் கடந்த பதிவுகளிலிருந்து மட்டுமே கணக்கிடப்பட்டு, அடிப்படையுடன் குறிக்கப்படும்.",
+                  "imageRenderer": "default",
+                  "images": []
+                }
+              ]
+            },
+            {
+              "title": "தொடர்புகள்",
+              "subtitle": "நீங்கள் தேர்வு செய்யும் மக்கள்",
+              "sections": [
+                {
+                  "title": "அழைத்து முடிவு செய்யுங்கள்",
+                  "content": "ஒருவருக்கு ஒருமுறைக் குறியீட்டை அனுப்பவும், அவர்களின் கோரிக்கையை ஏற்கவும் அல்லது மறுக்கவும். பின்னர் யாரையும் நீக்கலாம் அல்லது தடுக்கலாம்; குழுக்களை வைத்திருக்கலாம். கிளவுடு சேவை அமைக்கப்பட வேண்டும்.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "பணப்பையைப் பகிர்",
+                  "content": "தேடக்கூடிய பட்டியலிலிருந்து தொடர்புகளைத் தேர்வு செய்யவும், அல்லது இணைப்பு அல்லது குறியீட்டால் புதியவரை அழைக்கவும். நகலைச் சேர்ப்பதா என அவர்கள் தேர்வு செய்வார்கள்; அவர்கள் சேர்க்கும் வரை அது அவர்களின் மொத்தத்தில் வராது.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "வடிவமைப்பிலேயே தனிப்பட்டது",
+                  "content": "தொடர்புகளுக்கிடையேயான செய்திகள் பெறுபவர் மட்டுமே படிக்கும்படி மறையாக்கம் செய்யப்படுகின்றன; ஒப்பிடப் பாதுகாப்புக் குறியீடும், கடவுச்சொல் பாதுகாக்கும் மீட்புக் கோப்பும் உண்டு.",
+                  "imageRenderer": "default",
+                  "images": []
+                }
+              ]
+            },
+            {
+              "title": "கடன்களும் வழங்கிய கடன்களும்",
+              "subtitle": "யார் எவ்வளவு தர வேண்டும், எப்போது வரை",
+              "sections": [
+                {
+                  "title": "மக்கள்",
+                  "content": "நீங்கள் தர வேண்டியதையும் உங்களுக்குச் சேர வேண்டியதையும் நபர் வாரியாகப் பாருங்கள்; பகுதிச் செலுத்துதல்கள், வட்டி, தீர்க்கப்பட்ட வரலாறு உட்பட. வாங்கிய, கொடுத்த பணம் செலவிலும் வருமானத்திலும் சேராது; வட்டி சேரும்.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "வங்கிக் கடன்கள்",
+                  "content": "திருப்பிச் செலுத்தும் அட்டவணை, முன்கூட்டிய செலுத்துதல்கள், இன்னும் நிலுவையில் உள்ள முதல் ஆகியவற்றுடன் தவணைகளைக் கண்காணிக்கவும்.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "அட்டைகளும் பின்னர்-செலுத்துவும்",
+                  "content": "ஒவ்வொரு பில்லையும், அதில் செலுத்த மீதமுள்ளதையும், கிடைக்கும் வரம்பையும் பின்தொடருங்கள்.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "நினைவூட்டல்கள்",
+                  "content": "செலுத்த வேண்டிய, காலந்தாண்டிய திருப்பிச் செலுத்துதல்கள், தவணைகள், பில்கள் செயலியின் அறிவிப்புகளில் தோன்றும்.",
+                  "imageRenderer": "default",
+                  "images": []
+                }
+              ]
+            },
+            {
+              "title": "செலவுப் பகிர்வு",
+              "subtitle": "கணக்குப் போடாமல் செலவைப் பகிருங்கள்",
+              "sections": [
+                {
+                  "title": "நண்பர்களும் குழுக்களும்",
+                  "content": "ஒரு நண்பருடன் அல்லது குழுவுடன் பகிருங்கள்; அனைத்தும் உங்கள் சாதனத்திலேயே இருக்கும்.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "எந்த வகையிலும் பகிருங்கள்",
+                  "content": "சமமாக, சரியான தொகைகளால், சதவீதங்களால், பங்குகளால் அல்லது சரிசெய்தல்களால், ஒரு செலுத்துபவர் அல்லது பலருடன்.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "இருப்புகளும் கணக்குத் தீர்த்தலும்",
+                  "content": "யார் யாருக்குத் தர வேண்டும், குழு மொத்தங்கள், செயல்பாடு ஆகியவற்றைப் பாருங்கள்; விரும்பினால் குறைந்தபட்சச் செலுத்துதல்களாகக் குறைக்கலாம்.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "ஒரு முறை மட்டும் கணக்கிடப்படும்",
+                  "content": "உங்கள் பணப்பை நீங்கள் செலுத்தியதைக் காட்டும்; செலவும் வரவு செலவுத் திட்டங்களும் உங்கள் பங்கை மட்டுமே கணக்கிடும்.",
+                  "imageRenderer": "default",
+                  "images": []
+                }
+              ]
+            },
+            {
+              "title": "சேமிப்பும் முதலீடுகளும்",
+              "subtitle": "அதன் மதிப்பு என்ன, எது செலுத்த வேண்டும்",
+              "sections": [
+                {
+                  "title": "சீட்டு நிதிகளும் வைப்புகளும்",
+                  "content": "சீட்டு நிதிகள், நிலை, தொடர், ஸ்வீப்-இன் வைப்புகள்; தவணைகள், ஈவுத்தொகை, முன்கூட்டிய முடிப்பு, புதுப்பிப்பு.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "PPF",
+                  "content": "ஆண்டு வைப்புகள், மாதம் மாதமாகக் கணக்கிட்ட வட்டி, பணம் எடுக்கும் மற்றும் முதிர்வுத் தேதிகள்.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "பங்குகளும் பரஸ்பர நிதிகளும்",
+                  "content": "வாங்கல், விற்பனை, ஈவுத்தொகை, போனஸ், பிரிப்பு, SIP; நீங்கள் உள்ளிடும் விலையில் லாபம்.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "நிதி அறிக்கை இறக்குமதி",
+                  "content": "கடவுச்சொல் இல்லாமல் சேமித்த விரிவான பரஸ்பர நிதிக் கணக்கு அறிக்கையைப் படிக்கவும்.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "வருவாயும் நினைவூட்டல்களும்",
+                  "content": "லாபமும் ஆண்டு வருவாயும், வரவிருக்கும் முதிர்வுகளும் தவணைகளும், ஒவ்வொன்றுடனும் வைத்த ஆவணங்கள்.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "நிகர மதிப்பு",
+                  "content": "உள்ள அனைத்திலிருந்தும் கடன்களைக் கழித்தது, ஒரே பக்கத்தில்.",
+                  "imageRenderer": "default",
+                  "images": []
+                }
+              ]
+            },
+            {
+              "title": "பாதுகாப்பு",
+              "subtitle": "உங்கள் பதிவுகள் உங்களுடையவையே",
+              "sections": [
+                {
+                  "title": "செயலிப் பூட்டு",
+                  "content": "ஆறு இலக்க PIN; சாதனத்தில் இருந்தால் கைரேகை அல்லது முகம்; திறக்கும்போதும் சிறிது நேரம் விலகியிருந்த பின்னரும் கேட்கப்படும்.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "நிதி ஆலோசனை இல்லை",
+                  "content": "உங்கள் சொந்தப் பணம் பற்றிய உண்மைகள் மட்டுமே; அதை என்ன செய்வது என்ற ஆலோசனை ஒருபோதும் இல்லை.",
+                  "imageRenderer": "default",
+                  "images": []
+                }
+              ]
+            },
+            {
+              "title": "வழித்தடம்",
+              "subtitle": "திட்டத்தில் உள்ளது, இன்னும் கிடைக்கவில்லை",
+              "sections": [
+                {
+                  "title": "உங்கள் சாதனங்களுக்கிடையே ஒத்திசைவு",
+                  "content": "உங்கள் சொந்த Google Drive வழியாக மறையாக்கம் செய்த ஒத்திசைவு; உருவாக்கப்பட்டு சேவை அமைப்புக்குக் காத்திருக்கிறது.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "பகிர்வு",
+                  "content": "இணைந்த மக்களுடன் பகிருங்கள்; பார்வையிட்டு அல்லது நம்பகமான தானியங்கி ஒப்புதலுடன்.",
+                  "imageRenderer": "default",
+                  "images": []
+                }
+              ]
+            }
+          ],
+          "technicalDetails": [
+            {
+              "hide": true,
+              "title": "Flutter கொண்டு உருவாக்கப்பட்டது",
+              "subtitle": "ஒரே நிரல், ஐந்து தளங்கள்",
+              "sections": [
+                {
+                  "title": "மையம்",
+                  "content": "NI Studio வடிவமைப்பு அமைப்புடன் Flutter; Android, iOS, இணையம், Windows, Linux ஆகியவற்றுக்கு.",
+                  "imageRenderer": "default",
+                  "images": []
+                }
+              ]
+            }
+          ],
+          "privacyPolicy": {
+            "features": [
+              {
+                "title": "உங்கள் பதிவுகள் எங்கே உள்ளன",
+                "subtitle": "",
+                "sections": [
+                  {
+                    "title": "உங்கள் பதிவுகள் எங்கே உள்ளன",
+                    "content": "உங்கள் பணப்பைகள், பதிவுகள், வரவு செலவுத் திட்டங்கள், நீங்கள் சேர்க்கும் அனைத்தும் இந்தச் சாதனத்தில் உள்ள தரவுத்தளத்தில் வைக்கப்படுகின்றன. ஒத்திசைவு, பகிர்வு அல்லது காப்புப்பிரதியை நீங்களே இயக்கும் வரை எதுவும் எங்கும் அனுப்பப்படாது.",
+                    "imageRenderer": "default",
+                    "images": []
+                  }
+                ]
+              },
+              {
+                "title": "கணக்குகள்",
+                "subtitle": "",
+                "sections": [
+                  {
+                    "title": "கணக்குகள்",
+                    "content": "கணக்கு விருப்பத்துக்குரியது. உங்கள் பிற சாதனங்களை எழுப்பவும், நீங்கள் இணைந்தவர்களுடன் பகிரவும் மட்டுமே அது பயன்படுகிறது. அதில் உங்கள் மின்னஞ்சல் முகவரியும் நீங்கள் கொடுத்த பெயரும் இருக்கும். உங்கள் பதிவுகள் அதில் சேமிக்கப்படுவதில்லை.",
+                    "imageRenderer": "default",
+                    "images": []
+                  }
+                ]
+              },
+              {
+                "title": "ஒத்திசைவு",
+                "subtitle": "",
+                "sections": [
+                  {
+                    "title": "ஒத்திசைவு",
+                    "content": "ஒத்திசைவை இயக்கினால், உங்களுக்கு மட்டுமே தெரிந்த கடவுச்சொல்லால் உங்கள் பதிவுகள் இந்தச் சாதனத்திலேயே மறையாக்கம் செய்யப்பட்டு, உங்கள் சொந்த Google Drive க்குச் செல்லும். உங்கள் சாதனங்களை எழுப்பும் சேவைக்கு ஏதோ மாறியது என்று மட்டுமே தெரியும், என்ன என்பது தெரியாது.",
+                    "imageRenderer": "default",
+                    "images": []
+                  }
+                ]
+              },
+              {
+                "title": "பகிர்வு",
+                "subtitle": "",
+                "sections": [
+                  {
+                    "title": "பகிர்வு",
+                    "content": "ஒரு பணப்பையையோ பதிவுகளையோ பகிரும்போது, நீங்கள் தேர்ந்தெடுத்தவர்களுக்காக அவை இந்தச் சாதனத்திலேயே மறையாக்கம் செய்யப்படுகின்றன. சேவையில் மறையாக்கம் செய்த தரவு, பொது விசைகள், தொடர்புகளுக்கு நீங்கள் காட்டிய பெயர்கள் மட்டுமே இருக்கும். நீங்கள் பகிர்வதை அது படிக்க முடியாது. அறிவிப்புகள் புதிதாக ஏதோ உள்ளது என்று மட்டுமே கூறும்.",
+                    "imageRenderer": "default",
+                    "images": []
+                  }
+                ]
+              },
+              {
+                "title": "காப்புப்பிரதிகளும் ஏற்றுமதிகளும்",
+                "subtitle": "",
+                "sections": [
+                  {
+                    "title": "காப்புப்பிரதிகளும் ஏற்றுமதிகளும்",
+                    "content": "காப்புப்பிரதிகளைக் கடவுச்சொல்லால் மறையாக்கம் செய்யலாம். CSV, Excel ஏற்றுமதிகள் மறையாக்கம் செய்யப்படுவதில்லை; அந்தக் கோப்புகளைப் பத்திரமாக வைத்திருங்கள்.",
+                    "imageRenderer": "default",
+                    "images": []
+                  }
+                ]
+              },
+              {
+                "title": "அறிக்கைகளை இறக்குமதி செய்தல்",
+                "subtitle": "",
+                "sections": [
+                  {
+                    "title": "அறிக்கைகளை இறக்குமதி செய்தல்",
+                    "content": "நீங்கள் இறக்குமதி செய்யும் கோப்புகள் இந்தச் சாதனத்திலேயே படிக்கப்படுகின்றன. அவற்றின் உள்ளடக்கம் எங்கும் அனுப்பப்படுவதில்லை.",
+                    "imageRenderer": "default",
+                    "images": []
+                  }
+                ]
+              },
+              {
+                "title": "கண்காணிப்பு இல்லை",
+                "subtitle": "",
+                "sections": [
+                  {
+                    "title": "கண்காணிப்பு இல்லை",
+                    "content": "செயலியில் விளம்பரங்கள், பகுப்பாய்வு, நீங்கள் செய்வதைக் கண்காணித்தல் எதுவும் இல்லை.",
+                    "imageRenderer": "default",
+                    "images": []
+                  }
+                ]
+              },
+              {
+                "title": "உங்கள் தரவை அழித்தல்",
+                "subtitle": "",
+                "sections": [
+                  {
+                    "title": "உங்கள் தரவை அழித்தல்",
+                    "content": "கணக்கு → தனியுரிமையும் தரவும் என்பதில் இந்தச் சாதனத்தின் எல்லா தரவையும் அழிக்கலாம். உங்கள் கணக்கையும் சேவையில் அதற்கான தரவையும் நீக்க, கணக்கு → ஒத்திசைவும் பாதுகாப்பும் → கணக்கை அழி என்பதைப் பயன்படுத்தவும். காப்புப்பிரதிகளும் நீங்கள் வேறு இடத்தில் ஏற்றுமதி செய்த அல்லது சேமித்த கோப்புகளும் நீங்கள் அழிக்கும் வரை அங்கேயே இருக்கும்.",
+                    "imageRenderer": "default",
+                    "images": []
+                  }
+                ]
+              }
+            ],
+            "lastUpdatedUtc": "2026-12-06T00:00:00Z"
+          },
+          "termsAndConditions": {
+            "features": [
+              {
+                "title": "செயலியைப் பயன்படுத்துதல்",
+                "subtitle": "",
+                "sections": [
+                  {
+                    "title": "செயலியைப் பயன்படுத்துதல்",
+                    "content": "உங்கள் சொந்தப் பணப் பதிவுகளை வைத்திருக்கவும் பார்க்கவும் Money Purse உதவுகிறது. உங்கள் தனிப்பட்ட நோக்கங்களுக்காக இதைப் பயன்படுத்தலாம். நீங்கள் உள்ளிடும் பதிவுகளுக்கும், உங்கள் சாதனம், PIN, கடவுச்சொற்களைப் பாதுகாப்பதற்கும் நீங்களே பொறுப்பு.",
+                    "imageRenderer": "default",
+                    "images": []
+                  }
+                ]
+              },
+              {
+                "title": "நிதி ஆலோசனை அல்ல",
+                "subtitle": "",
+                "sections": [
+                  {
+                    "title": "நிதி ஆலோசனை அல்ல",
+                    "content": "நீங்கள் தரும் பதிவுகள் பற்றிய உண்மைகளையும் எளிய கணிதத்தையும் மட்டுமே செயலி காட்டுகிறது. மதிப்பீடுகள் எதன் அடிப்படையில் என்பதுடன் குறிக்கப்படும். செயலியில் உள்ள எதுவும் நிதி, வரி, சட்ட அல்லது முதலீட்டு ஆலோசனை அல்ல; உங்கள் முடிவுகளுக்கு நீங்களே பொறுப்பு.",
+                    "imageRenderer": "default",
+                    "images": []
+                  }
+                ]
+              },
+              {
+                "title": "துல்லியம்",
+                "subtitle": "",
+                "sections": [
+                  {
+                    "title": "துல்லியம்",
+                    "content": "இறக்குமதி செய்த அறிக்கைகள் தானாகப் படிக்கப்படுவதால் தவறாகப் படிக்கப்படலாம். செயலி காட்டுவதை நம்பும் முன் சரிபாருங்கள். பதிவுகளை உங்கள் வங்கி அறிக்கைகளுடன் ஒப்பிடுங்கள்; அவையே கணக்கில் கொள்ளப்படும் பதிவு.",
+                    "imageRenderer": "default",
+                    "images": []
+                  }
+                ]
+              },
+              {
+                "title": "உங்கள் தரவு",
+                "subtitle": "",
+                "sections": [
+                  {
+                    "title": "உங்கள் தரவு",
+                    "content": "ஒத்திசைவு, பகிர்வு அல்லது காப்புப்பிரதியை இயக்கும் வரை உங்கள் பதிவுகள் உங்கள் சாதனத்திலேயே இருக்கும். அப்போது என்ன நடக்கும் என்பதைத் தனியுரிமைக் கொள்கை விளக்குகிறது. இந்தச் சாதனத்தின் எல்லா தரவையும் செயலிக்குள்ளேயே எப்போது வேண்டுமானாலும் அழிக்கலாம்.",
+                    "imageRenderer": "default",
+                    "images": []
+                  }
+                ]
+              },
+              {
+                "title": "பிறருடன் பகிர்தல்",
+                "subtitle": "",
+                "sections": [
+                  {
+                    "title": "பிறருடன் பகிர்தல்",
+                    "content": "பதிவுகளைப் பகிரும்போது யாருடன் என்பதை நீங்கள் முடிவு செய்கிறீர்கள்; தங்கள் பதிவுகளில் எதைச் சேர்ப்பது என்பதைப் பகிரப்பட்டவர்கள் முடிவு செய்கிறார்கள். பகிர உங்களுக்கு அனுமதி உள்ளவற்றை மட்டுமே பகிருங்கள். சட்டவிரோதமான அல்லது விரும்பத்தகாத எதையும் அனுப்பப் பகிர்வைப் பயன்படுத்தாதீர்கள்.",
+                    "imageRenderer": "default",
+                    "images": []
+                  }
+                ]
+              },
+              {
+                "title": "காப்புப்பிரதிகள்",
+                "subtitle": "",
+                "sections": [
+                  {
+                    "title": "காப்புப்பிரதிகள்",
+                    "content": "காப்புப்பிரதி, ஒத்திசைவு அல்லது மீட்புக் கோப்பின் கடவுச்சொல்லை மறந்தால், எங்களால் உட்பட யாராலும் அதை மீட்டுத் தர முடியாது. உங்கள் கடவுச்சொற்களையும் மீட்புக் கோப்புகளையும் பத்திரமாக வைத்திருங்கள்.",
+                    "imageRenderer": "default",
+                    "images": []
+                  }
+                ]
+              },
+              {
+                "title": "கிடைக்கும் தன்மை",
+                "subtitle": "",
+                "sections": [
+                  {
+                    "title": "கிடைக்கும் தன்மை",
+                    "content": "செயலி உருவாக்கத்தில் உள்ளது; இருக்கும் நிலையிலேயே வழங்கப்படுகிறது. அம்சங்கள் மாறலாம் அல்லது நிற்கலாம்; இணையச் சேவை தேவைப்படும் பகுதிகள் எப்போதும் கிடைக்காமல் போகலாம். பிழைகள் அற்றது என்று நாங்கள் உறுதியளிக்கவில்லை.",
+                    "imageRenderer": "default",
+                    "images": []
+                  }
+                ]
+              },
+              {
+                "title": "பொறுப்பின் எல்லைகள்",
+                "subtitle": "",
+                "sections": [
+                  {
+                    "title": "பொறுப்பின் எல்லைகள்",
+                    "content": "சட்டம் அனுமதிக்கும் அளவுக்கு, செயலியைப் பயன்படுத்துவதால், தவறான அல்லது விடுபட்ட பதிவுகளால், அல்லது தொலைந்த சாதனம் அல்லது கடவுச்சொல்லால் ஏற்படும் இழப்புகளுக்கு நாங்கள் பொறுப்பல்ல.",
+                    "imageRenderer": "default",
+                    "images": []
+                  }
+                ]
+              },
+              {
+                "title": "மாற்றங்கள்",
+                "subtitle": "",
+                "sections": [
+                  {
+                    "title": "மாற்றங்கள்",
+                    "content": "இந்த விதிமுறைகளை நாங்கள் புதுப்பிக்கலாம். மேலே உள்ள தேதி சமீபத்திய பதிப்பைக் காட்டும். மாற்றத்துக்குப் பிறகும் செயலியைப் பயன்படுத்துவது அதை ஏற்பதாகும்.",
+                    "imageRenderer": "default",
+                    "images": []
+                  }
+                ]
+              },
+              {
+                "title": "தொடர்புக்கு",
+                "subtitle": "",
+                "sections": [
+                  {
+                    "title": "தொடர்புக்கு",
+                    "content": "இந்த விதிமுறைகள் அல்லது உங்கள் தரவு பற்றிய கேள்விகளுக்கு, வெளியீட்டாளரான NiStudioUs இன் இணையதளத்தில் உள்ள தொடர்பு விவரங்கள் வழியாக எழுதுங்கள்.",
+                    "imageRenderer": "default",
+                    "images": []
+                  }
+                ]
+              }
+            ],
+            "lastUpdatedUtc": "2026-12-06T00:00:00Z"
+          }
+        }
+      }
     }
   ],
   "learningProjects": [

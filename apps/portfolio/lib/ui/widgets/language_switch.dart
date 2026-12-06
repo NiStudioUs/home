@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 
-import '../../services/current_app_service.dart';
+import '../../models/data_model.dart';
 import '../../services/language_service.dart';
 import '../design_tokens.dart';
 
@@ -15,10 +16,21 @@ class LanguageSwitch extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final others =
-        languages ??
-        Provider.of<CurrentAppService>(context).currentApp?.languages ??
-        const <String>[];
+    // Follows the address, so it shows on an app's page and its legal pages.
+    final provider = GoRouter.of(context).routeInformationProvider;
+    return ListenableBuilder(
+      listenable: provider,
+      builder: (context, _) => _switch(context, provider.value.uri),
+    );
+  }
+
+  Widget _switch(BuildContext context, Uri uri) {
+    final parts = uri.pathSegments;
+    final apps = Provider.of<DataModel>(context, listen: false).apps;
+    final app = parts.length >= 2 && parts[0] == 'apps'
+        ? apps.where((a) => a.id == parts[1]).firstOrNull
+        : null;
+    final others = languages ?? app?.languages ?? const <String>[];
     if (others.isEmpty) return const SizedBox.shrink();
     final service = Provider.of<LanguageService>(context);
     final tokens = NiTokens.of(context);
