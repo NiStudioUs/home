@@ -5,6 +5,7 @@ import 'package:provider/provider.dart';
 import 'package:web/web.dart' as web;
 import 'router.dart';
 import 'services/theme_service.dart';
+import 'services/language_service.dart';
 import 'services/data_service.dart';
 import 'services/howto_service.dart';
 import 'services/current_app_service.dart';
@@ -36,6 +37,7 @@ void main() async {
       providers: [
         ChangeNotifierProvider(create: (_) => ThemeService()),
         ChangeNotifierProvider(create: (_) => CurrentAppService()),
+        ChangeNotifierProvider(create: (_) => LanguageService()),
         Provider<DataModel>.value(value: data),
         Provider<HowtoIndexModel>.value(value: howtoIndex),
       ],

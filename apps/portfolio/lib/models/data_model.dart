@@ -166,7 +166,38 @@ class AppModel {
   final String statusColor;
   final String demoUrl;
   final List<MilestoneModel> milestones;
-  
+
+  /// The entry as it was read, kept so a translation can be laid over it.
+  final Map<String, dynamic> raw;
+
+  /// Language codes this app has text for besides English.
+  List<String> get languages {
+    final t = raw['translations'];
+    return t is Map ? t.keys.map((k) => k.toString()).toList() : const [];
+  }
+
+  /// The app with its text in [code]. English, or a language the app has no
+  /// text for, gives the app as it is. Anything a translation leaves out stays
+  /// in English.
+  AppModel localized(String code) {
+    final t = raw['translations'];
+    final over = t is Map ? t[code] : null;
+    if (code == 'en' || over is! Map) return this;
+    final app = AppModel.fromJson({...raw, ...Map<String, dynamic>.from(over)});
+    // Links and scroll targets keep using the English title, so they work in
+    // every language.
+    final original = AppModel.fromJson(raw);
+    void anchor(List<AppFeature> to, List<AppFeature> from) {
+      if (to.length != from.length) return;
+      for (var i = 0; i < to.length; i++) {
+        to[i].anchor = from[i].title;
+      }
+    }
+
+    anchor(app.features, original.features);
+    return app;
+  }
+
   String get shortName {
     switch (id) {
       case 'iky':
@@ -232,10 +263,12 @@ class AppModel {
     this.statusColor = '',
     this.demoUrl = '',
     this.milestones = const [],
+    this.raw = const {},
   });
 
   factory AppModel.fromJson(Map<String, dynamic> json) {
     return AppModel(
+      raw: json,
       id: json['id'] as String,
       name: json['name'] as String,
       shortDescription: json['shortDescription'] as String,
@@ -292,6 +325,9 @@ class AppFeature {
   final bool? hide;
   final String? lastUpdatedUtc;
   final List<FeatureSection> sections;
+
+  /// The English title when this one is a translation; used for page links.
+  String? anchor;
 
   AppFeature({
     required this.title,

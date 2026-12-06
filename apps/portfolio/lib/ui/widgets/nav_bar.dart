@@ -7,9 +7,11 @@ import '../../utils/url_helper.dart';
 
 import '../../models/data_model.dart';
 import '../../services/theme_service.dart';
+import '../../services/language_service.dart';
 import '../../utils/easter_egg.dart';
 import '../../services/current_app_service.dart';
 import '../widgets/image_helper.dart';
+import 'language_switch.dart';
 
 class NavBar extends StatelessWidget {
   const NavBar({super.key});
@@ -38,7 +40,8 @@ class _DesktopNavBar extends StatelessWidget {
     final currentAppService = Provider.of<CurrentAppService>(
       context,
     );
-    final currentApp = currentAppService.currentApp;
+    final language = Provider.of<LanguageService>(context);
+    final currentApp = currentAppService.currentApp?.localized(language.code);
 
     List<AppFeature> featuresToShow = [];
     if (currentApp != null) {
@@ -186,6 +189,14 @@ class _DesktopNavBar extends StatelessWidget {
           ),
           const SizedBox(width: 16),
 
+
+          // Language (only where the app has text in another language)
+          if (currentAppService.currentApp?.languages.isNotEmpty ?? false) ...[
+            LanguageSwitch(
+              languages: currentAppService.currentApp!.languages,
+            ),
+            const SizedBox(width: 8),
+          ],
           // Theme Toggle
           IconButton(
             icon: Icon(
@@ -281,6 +292,10 @@ class _MobileNavBar extends StatelessWidget {
           icon: const Icon(Icons.person),
           onPressed: () => context.go('/profile'),
         ),
+        if (Provider.of<CurrentAppService>(context).currentApp?.languages.isNotEmpty ?? false)
+          LanguageSwitch(
+            languages: Provider.of<CurrentAppService>(context).currentApp!.languages,
+          ),
         IconButton(
           icon: Icon(
             themeService.isDarkMode ? Icons.light_mode : Icons.dark_mode,

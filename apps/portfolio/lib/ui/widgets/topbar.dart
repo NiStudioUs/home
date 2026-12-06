@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 import '../../utils/scroll_keys.dart';
 import 'package:provider/provider.dart';
 import '../design_tokens.dart';
+import 'language_switch.dart';
 import '../../services/theme_service.dart';
 import '../../models/data_model.dart';
 import 'package:url_launcher/url_launcher.dart';
@@ -217,6 +218,8 @@ class _TopbarState extends State<Topbar> {
                       }),
                       const SizedBox(width: 12),
                     ],
+
+                    const LanguageSwitch(),
 
                     // Theme Toggle
                     _ThemeToggleButton(),

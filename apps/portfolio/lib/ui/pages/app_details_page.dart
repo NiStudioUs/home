@@ -16,6 +16,7 @@ import '../widgets/milestone_card.dart';
 import '../widgets/cycling_app_icon.dart';
 import '../../utils/url_helper.dart';
 import '../../utils/scroll_keys.dart';
+import '../../services/language_service.dart';
 
 class AppDetailsPage extends StatefulWidget {
   final String appId;
@@ -60,6 +61,7 @@ class _AppDetailsPageState extends State<AppDetailsPage> {
   @override
   Widget build(BuildContext context) {
     final dataModel = Provider.of<DataModel>(context);
+    final language = Provider.of<LanguageService>(context).code;
     final app = dataModel.apps.firstWhere(
       (a) => a.id == widget.appId,
       orElse: () => AppModel(
@@ -67,7 +69,7 @@ class _AppDetailsPageState extends State<AppDetailsPage> {
         iconUrl: '', tags: [], features: [], technicalDetails: [], screenshots: [],
         links: [], privacyPolicy: AppPolicy(url: '', features: []), termsAndConditions: AppPolicy(url: '', features: []),
       ),
-    );
+    ).localized(language);
 
     final visibleStats = app.technicalDetails.toList();
 
@@ -518,7 +520,7 @@ class _AppFeaturesState extends State<_AppFeatures> {
     final visibleFeatures = widget.app.features.where((f) => f.hide != true).toList();
     _keys = List.generate(visibleFeatures.length, (_) => GlobalKey());
     for(int i = 0; i < visibleFeatures.length; i++) {
-       AppScrollKeys.featureKeys['${widget.app.id}-${_slugify(visibleFeatures[i].title)}'] = _keys[i];
+       AppScrollKeys.featureKeys['${widget.app.id}-${_slugify(visibleFeatures[i].anchor ?? visibleFeatures[i].title)}'] = _keys[i];
     }
     widget.scrollController.addListener(_onScroll);
 

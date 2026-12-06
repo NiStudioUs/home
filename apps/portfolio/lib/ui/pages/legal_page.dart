@@ -2,7 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter_markdown_plus/flutter_markdown_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../../models/data_model.dart';
+import 'package:provider/provider.dart';
 import '../../services/current_app_service.dart';
+import '../../services/language_service.dart';
 import '../design_tokens.dart';
 import '../widgets/doc_layout.dart';
 import '../widgets/contact_card.dart';
@@ -12,6 +14,11 @@ class LegalPage extends StatelessWidget {
   final PageType pageType;
   final String title;
   final List<AppFeature> features;
+
+  static const _titles = {
+    PageType.privacy: 'தனியுரிமைக் கொள்கை',
+    PageType.terms: 'விதிமுறைகளும் நிபந்தனைகளும்',
+  };
 
   const LegalPage({
     super.key,
@@ -23,13 +30,21 @@ class LegalPage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final code = Provider.of<LanguageService>(context).code;
+    final shown = app.localized(code);
+    // Falls back to English where there is no translation of this page.
+    final translated = pageType == PageType.privacy
+        ? shown.privacyPolicy.features
+        : shown.termsAndConditions.features;
+    final tamil = shown != app && translated.isNotEmpty;
     return NiApp(
       appId: app.id,
       child: _LegalPageContent(
-        title: title,
-        features: features,
-        app: app,
+        title: tamil ? _titles[pageType] ?? title : title,
+        features: tamil ? translated : features,
+        app: tamil ? shown : app,
         pageType: pageType,
+        tamil: tamil,
       ),
     );
   }
@@ -40,12 +55,14 @@ class _LegalPageContent extends StatelessWidget {
   final List<AppFeature> features;
   final AppModel app;
   final PageType pageType;
+  final bool tamil;
 
   const _LegalPageContent({
     required this.title,
     required this.features,
     required this.app,
     required this.pageType,
+    this.tamil = false,
   });
 
   @override
@@ -57,12 +74,14 @@ class _LegalPageContent extends StatelessWidget {
       lastUpdated = app.termsAndConditions.lastUpdatedUtc;
     }
     
-    String subtitle = 'For ${app.name} · Published by NiStudioUs';
+    String subtitle = tamil
+        ? '${app.name} க்கானது · வெளியீடு NiStudioUs'
+        : 'For ${app.name} · Published by NiStudioUs';
     if (lastUpdated != null && lastUpdated.isNotEmpty) {
       try {
         final d = DateTime.parse(lastUpdated);
         final months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-        subtitle += ' · Last updated: ${months[d.month - 1]} ${d.day}, ${d.year}';
+        subtitle += ' · ${tamil ? 'கடைசியாகப் புதுப்பிக்கப்பட்டது' : 'Last updated'}: ${months[d.month - 1]} ${d.day}, ${d.year}';
       } catch (_) {
         subtitle += ' · Last updated: $lastUpdated';
       }
