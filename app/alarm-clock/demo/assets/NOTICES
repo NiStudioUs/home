@@ -6452,7 +6452,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 flutter_bloc
 
 The MIT License (MIT)
-Copyright (c) 2025 Felix Angelov
+Copyright (c) 2026 Felix Angelov
 
 Permission is hereby granted, free of charge, to any person
 obtaining a copy of this software and associated documentation
@@ -6663,7 +6663,7 @@ flutter_map
 
 BSD 3-Clause License
 
-Copyright (c) 2018-2026, the 'flutter_map' authors and maintainers
+Copyright (c) 2018-present, the 'flutter_map' authors and maintainers
 
 All rights reserved.
 
