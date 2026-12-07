@@ -18,7 +18,8 @@
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="A new Flutter project.">
+  <meta name="description" content="Money Purse: your own record of money.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <!-- iOS meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
@@ -31,8 +32,30 @@
 
   <title>Money Purse</title>
   <link rel="manifest" href="manifest.json">
+  <style>
+    /* Shown until the app paints its first frame. */
+    body { margin: 0; background: #f2f4f2; }
+    #loading { max-width: 560px; margin: 0 auto; padding: 24px 16px; }
+    #loading i { display: block; height: 72px; margin-bottom: 12px;
+      border-radius: 16px; background: #e2e6e3;
+      animation: pulse 1.2s ease-in-out infinite alternate; }
+    #loading i:first-child { height: 176px; }
+    @keyframes pulse { to { opacity: .5; } }
+    @media (prefers-color-scheme: dark) {
+      body { background: #111413; }
+      #loading i { background: #252a28; }
+    }
+    @media (prefers-reduced-motion: reduce) { #loading i { animation: none; } }
+  </style>
 </head>
 <body>
+  <div id="loading" aria-label="Loading"><i></i><i></i><i></i><i></i></div>
+  <script>
+    addEventListener('flutter-first-frame', function () {
+      var l = document.getElementById('loading');
+      if (l) l.remove();
+    });
+  </script>
   <!--
     You can customize the "flutter_bootstrap.js" script.
     This is useful to provide a custom configuration to the Flutter loader
