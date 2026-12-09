@@ -3640,6 +3640,21 @@
           "date": "2026-12-06 12:00",
           "title": "Tamil and English",
           "description": "Choose English or Tamil under Appearance. English stays the default. The privacy policy and terms are available in both."
+        },
+        {
+          "date": "2026-12-07 18:00",
+          "title": "Refined screens",
+          "description": "An Investments tab, calmer empty screens, short screen demos and import rows that arrive with a suggested type and category."
+        },
+        {
+          "date": "2026-12-08 12:00",
+          "title": "Colour and cards",
+          "description": "Money in and out in green and red, a choice of card and balance card styles, an add button that follows the page and reports by day, week, month, quarter or year."
+        },
+        {
+          "date": "2026-12-08 18:00",
+          "title": "Nested wallets, hidden vault & focused trackers",
+          "description": "Wallet templates, parent-child wallet nesting, a hidden wallet vault with PIN/pattern/password/biometric lock, customizable group pools, focused habit tracker calendars with stacked icons, streamlined transactions & world-currency entry form with camera attachments, and an Accessibility & Demo Animations gallery."
         }
       ],
       "demoUrl": "",
@@ -3669,7 +3684,7 @@
           "sections": [
             {
               "title": "Wallets",
-              "content": "Cash, bank, credit card and goal wallets with their own icon, order and currency, and a combined total in rupees.",
+              "content": "Basic wallets, bank accounts (savings, current, loan or cash), credit cards and pay-later accounts, each with its own icon, order and currency, and a combined total in rupees. Cards take a credit limit and your own spending limit per bill cycle, with bill and due dates picked on a calendar.",
               "imageRenderer": "default",
               "images": []
             },
@@ -3702,6 +3717,30 @@
               "content": "Total balance you can hide, this month against your recent average, top spending and things needing attention.",
               "imageRenderer": "default",
               "images": []
+            },
+            {
+              "title": "A new Home",
+              "content": "Home, Transactions, Budgets and Reports sit in a floating bar; the back button returns to Home first. Search your wallets and recent entries, hide every amount with the eye while the layout stays put, and see this month's spending against receipts. Top spending lists subcategories or your biggest single expenses. A category you choose is remembered: look-alike transactions can be updated or kept with a swipe. A switcher compares the period so far with the same stretch of the one before: day, week, month, quarter or year. Figures only, taken from your own records.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Search and arrange transactions",
+              "content": "Pick a wallet or Everything, then a day, week, month, quarter, year or all. Search with words and filters such as date = last month or amount >= 5k. Group by transaction, category, sub category or credit and debit. Money from or to a person can be recorded as a transfer, kept out of your income and spending until you switch it in.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Short screen demos",
+              "content": "The first visit to a screen shows two or three animated steps, replayable from the help button. Empty screens show the shape of what will appear there.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Investments tab",
+              "content": "Chit funds, deposits, mutual funds and stocks have their own tab next to Reports.",
+              "imageRenderer": "default",
+              "images": []
             }
           ]
         },
@@ -3726,6 +3765,12 @@
               "content": "Rename, deactivate or merge categories without losing entries.",
               "imageRenderer": "default",
               "images": []
+            },
+            {
+              "title": "Drag to arrange",
+              "content": "One shared category tree, shown by what it is for: expense, income, debt or investment. Press and hold to drag; drag right to nest up to three levels, left to move out. Account groups settings in panes, and Appearance offers gradient colours and a text-size slider.",
+              "imageRenderer": "default",
+              "images": []
             }
           ]
         },
@@ -3748,6 +3793,12 @@
             {
               "title": "Export and backup",
               "content": "Export entries to CSV or Excel, and save or restore a full backup encrypted with your password.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Check before adding",
+              "content": "Each row shows a type and category, guessed from your earlier choices and common words. Change one and use it for similar rows. Rows nothing matches go to Other and are marked.",
               "imageRenderer": "default",
               "images": []
             }
@@ -3795,19 +3846,43 @@
             },
             {
               "title": "Alerts",
-              "content": "The app flags a budget that is close to its limit or overspent, at the share you choose.",
+              "content": "The app flags a budget that is close to its limit or overspent, at the share you choose, and shows whether your spending and inflow pace is early to reach with room to save more, on track, or behind. Budgets can use a start date, an end date, or both (including backfilled dates), allow positive or negative overfill, and lock finished budgets against new entries until you extend the end date.",
               "imageRenderer": "default",
               "images": []
             },
             {
               "title": "Reports",
-              "content": "Net income, spending and income by category, a trend over six months or years, and comparison with an earlier period.",
+              "content": "Opening and closing balance with the net for the period, spending and income by category, a trend over six months or years, and comparison with an earlier period.",
               "imageRenderer": "default",
               "images": []
             },
             {
               "title": "Savings goals",
-              "content": "Give a goal wallet a target and date, and see the monthly amount needed and when your recent pace would get there.",
+              "content": "Give a goal a target amount and date, measured by the wallet you save in, and see the monthly amount needed and when your recent pace would get there.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Goals in a budget and a swipeable card",
+              "content": "Swipe the budget card for the limit used, what is left and what that works out to per remaining day. Put goals inside a budget; if they add up to more than the budget you are asked whether to raise it. Repeating entries can follow days you choose, like an alarm: certain weekdays or the second Tuesday of a month.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Contacts, Everything and report options",
+              "content": "People you name in entries are suggested as you type and listed under Contacts. Everything on the transactions page can include or leave out wallets kept out of your total, and Reports lets you choose what to compare with.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Chit pot winners and loan interest split",
+              "content": "Note who won the pot in a chit each month, as written. For a bank loan payment you can enter the interest the bank charged; the rest is principal, shown for each payment. Left empty, the split is worked out from the loan terms.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Clearer Home, transactions and reports",
+              "content": "Swipe along a strip of days, weeks, months, quarters or years, or pick from a calendar. The wallet and its balance share one card, and the balance shows in full when there is room. The balance card shows the net, the opening and closing balances, and money in and out, as a statement, a bridge or a compact card picked under Appearance, and reports list the entries of the period.",
               "imageRenderer": "default",
               "images": []
             }
