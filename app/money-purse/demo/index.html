@@ -33,27 +33,89 @@
   <title>Money Purse</title>
   <link rel="manifest" href="manifest.json">
   <style>
-    /* Shown until the app paints its first frame. */
-    body { margin: 0; background: #f2f4f2; }
-    #loading { max-width: 560px; margin: 0 auto; padding: 24px 16px; }
-    #loading i { display: block; height: 72px; margin-bottom: 12px;
-      border-radius: 16px; background: #e2e6e3;
-      animation: pulse 1.2s ease-in-out infinite alternate; }
-    #loading i:first-child { height: 176px; }
-    @keyframes pulse { to { opacity: .5; } }
-    @media (prefers-color-scheme: dark) {
-      body { background: #111413; }
-      #loading i { background: #252a28; }
+    /* The loading screen: the app's own skeleton (lib/features/home/shell_skeleton.dart)
+       in HTML and CSS, so something real shows before Flutter has started.
+       Sizes, gutters, breakpoints (600, 840, 900, 1024), colours and the shimmer
+       match it: change them together. */
+    :root {
+      color-scheme: light dark;
+      --page: #ecefe6; --base: #ccd5c8; --hi: #ebeee9; --card: #ecf2e6;
+      --line: #c2c9bd; --pill: #e6e9e0; --g: 16px;
     }
-    @media (prefers-reduced-motion: reduce) { #loading i { animation: none; } }
+    @media (prefers-color-scheme: dark) {
+      :root { --page: #1d211b; --base: #3f493d; --hi: #4f574c; --card: #2e352c;
+        --line: #424940; --pill: #272b25; }
+    }
+    @media (min-width: 600px) { :root { --g: 24px; } }
+    @media (min-width: 1024px) { :root { --g: 32px; } }
+    html, body { margin: 0; background: var(--page); }
+    #sk { position: fixed; inset: 0; z-index: 1; overflow: hidden;
+      background: var(--page); transition: opacity .2s ease-out; }
+    #sk.done { opacity: 0; }
+    /* One shimmer for the whole screen, as in the app: every shape paints its
+       slice of a single gradient sweeping across the window. */
+    #sk i { display: block; flex: none; background-color: var(--base);
+      background-image: linear-gradient(
+        calc(90deg + atan2(30vh, 100vw)),
+        var(--base) calc(50% + -.4 * hypot(100vw, 30vh)),
+        var(--hi) calc(50% + -.2 * hypot(100vw, 30vh)),
+        var(--base) calc(50% - .05 * hypot(100vw, 30vh)));
+      background-size: 100vw 100vh; background-repeat: no-repeat;
+      background-attachment: fixed;
+      animation: sk 1.4s linear infinite; }
+    @keyframes sk { from { background-position-x: -50vw; }
+      to { background-position-x: 150vw; } }
+    @media (prefers-reduced-motion: reduce) {
+      #sk i { animation: none; background-image: none; } }
+    #sk .bar { position: relative; height: 56px; max-width: 1080px; margin: 0 auto; }
+    #sk .bar .t { position: absolute; top: 19px; left: 50%; width: 150px; height: 18px;
+      margin-left: -75px; border-radius: 6px; }
+    #sk .bar .c { position: absolute; top: 16px; width: 24px; height: 24px;
+      border-radius: 50%; }
+    #sk .bar .c1 { right: 48px; } #sk .bar .c2 { right: 12px; }
+    #sk .pg { box-sizing: border-box; max-width: 1080px; margin: 0 auto; padding: 16px var(--g) 0; }
+    #sk .cols { display: block; }
+    @media (min-width: 900px) {
+      #sk .cols { display: flex; gap: 16px; align-items: flex-start; }
+      #sk .p { flex: 3; min-width: 0; } #sk .q { flex: 2; min-width: 0; } }
+    #sk .k { margin-bottom: 12px; padding: 16px; border-radius: 16px;
+      background: var(--card); box-shadow: inset 0 0 0 1px var(--line); }
+    #sk .h { height: 16px; margin-bottom: 12px; border-radius: 6px; }
+    #sk .blk { border-radius: 8px; }
+    #sk .r { display: flex; align-items: center; padding: 8px 0; }
+    #sk .a { width: 36px; height: 36px; border-radius: 50%; }
+    #sk .m { flex: 1; margin: 0 12px; }
+    #sk .l1 { width: 120px; height: 12px; border-radius: 6px; }
+    #sk .l2 { width: 72px; height: 8px; margin-top: 6px; border-radius: 6px; }
+    #sk .v { width: 56px; height: 12px; border-radius: 6px; }
+    #sk .nav { position: absolute; left: 0; right: 0; box-sizing: border-box;
+      bottom: calc(24px + env(safe-area-inset-bottom)); padding: 0 16px;
+      display: flex; justify-content: center; align-items: center; }
+    #sk .pill { box-sizing: border-box; height: 64px; padding: 0 14px;
+      display: flex; align-items: center; gap: 8px; border-radius: 32px;
+      background: var(--pill); border: 1px solid var(--line); }
+    #sk .pill i { width: 36px; height: 36px; border-radius: 50%; }
+    /* The app scales the pill and button down when the window is narrower. */
+    @media (max-width: 345px) { #sk .nav { zoom: .9; } }
+    #sk .fab { width: 56px; height: 56px; margin-left: 16px; border-radius: 50%; }
   </style>
 </head>
 <body>
-  <div id="loading" aria-label="Loading"><i></i><i></i><i></i><i></i></div>
+  <div id="sk" role="status" aria-label="Loading">
+    <div class="bar"><i class="t"></i><i class="c c1"></i><i class="c c2"></i></div>
+    <div class="pg"><div class="cols">
+      <div class="p"><div class="k"><i class="h" style="width:140px"></i><div class="r"><i class="a"></i><div class="m"><i class="l1"></i><i class="l2"></i></div><i class="v"></i></div><div class="r"><i class="a"></i><div class="m"><i class="l1"></i><i class="l2"></i></div><i class="v"></i></div><div class="r"><i class="a"></i><div class="m"><i class="l1"></i><i class="l2"></i></div><i class="v"></i></div></div><div class="k"><i class="h" style="width:90px"></i><div class="r"><i class="a"></i><div class="m"><i class="l1"></i><i class="l2"></i></div><i class="v"></i></div><div class="r"><i class="a"></i><div class="m"><i class="l1"></i><i class="l2"></i></div><i class="v"></i></div><div class="r"><i class="a"></i><div class="m"><i class="l1"></i><i class="l2"></i></div><i class="v"></i></div><div class="r"><i class="a"></i><div class="m"><i class="l1"></i><i class="l2"></i></div><i class="v"></i></div></div></div>
+      <div class="q"><div class="k"><i class="h" style="width:110px"></i><i class="blk" style="height:90px"></i></div><div class="k"><i class="h" style="width:120px"></i><div class="r"><i class="a"></i><div class="m"><i class="l1"></i><i class="l2"></i></div><i class="v"></i></div><div class="r"><i class="a"></i><div class="m"><i class="l1"></i><i class="l2"></i></div><i class="v"></i></div><div class="r"><i class="a"></i><div class="m"><i class="l1"></i><i class="l2"></i></div><i class="v"></i></div></div></div>
+    </div></div>
+    <div class="nav"><div class="pill"><i></i><i></i><i></i><i></i><i></i></div><i class="fab"></i></div>
+  </div>
   <script>
+    // Hand over once the app has painted its first frame.
     addEventListener('flutter-first-frame', function () {
-      var l = document.getElementById('loading');
-      if (l) l.remove();
+      var l = document.getElementById('sk');
+      if (!l) return;
+      l.classList.add('done');
+      setTimeout(function () { l.remove(); }, 250);
     });
   </script>
   <!--
