@@ -308,6 +308,36 @@
               ]
             }
           ]
+        },
+        {
+          "id": "tv-household-profiles",
+          "title": "Set up profiles on Android TV",
+          "intro": "Give each person their own Edgewise Home layout, app suggestions, and connections. The owner manages profiles using the TV remote.",
+          "topics": [
+            {
+              "id": "set-up-tv-owner",
+              "title": "Set up the TV owner",
+              "steps": [
+                "During TV onboarding, choose **Set up TV profiles**. On an existing setup, open **Profiles** in Launcher settings.",
+                "Choose **Set up owner**. Use the D-pad to enter and confirm a PIN. Save the recovery code somewhere safe."
+              ],
+              "images": [
+                {
+                  "url": "assets/images/edgewise-launcher/howto-03-tv-owner-keypad.webp",
+                  "caption": "Use the on-screen number pad to set the owner PIN with the remote."
+                }
+              ]
+            },
+            {
+              "id": "switch-tv-profile",
+              "title": "Add or switch a profile",
+              "steps": [
+                "On Home, use **Switch profile** beside **Themes & Config**.",
+                "Select the **Add profile** avatar to create a profile. The owner confirms the change with the admin PIN.",
+                "Select a profile to open its Home. Edgewise asks for its PIN if the profile is protected. In Ask on wake mode, the default opens after ten seconds unless someone navigates the picker."
+              ]
+            }
+          ]
         }
       ]
     }
