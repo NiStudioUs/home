@@ -3001,7 +3001,7 @@
             },
             {
               "title": "Clock styles",
-              "content": "Glass, Serif, Analog, Stacked, Flip, Orbit, Pulse and Terminal — and the clock can sit at the top left, clear of the wallpaper.",
+              "content": "Auto (a depth clock on layered scenes), Serif, Analog, Stacked, Flip, Orbit, Pulse and Terminal — and the clock can sit at the top left, clear of the wallpaper.",
               "imageRenderer": "default",
               "images": [
                 "assets/images/edgewise-launcher/promo-clock-styles.gif"
@@ -3428,6 +3428,12 @@
                 "images": []
               },
               {
+                "title": "Optional phone search",
+                "content": "You can separately enable Contacts and Calendar search under App Drawer &\nStyle → Privacy → Include Apps in search. Edgewise reads matching contact names or calendar event\ntitles and dates from Android when You search. Queries and matches are\nprocessed on Your Device and are never uploaded, logged, or saved in a search\nindex. You can also enable search for Android settings screens and widgets\navailable to add to Home. Turning a source off stops Edgewise from querying\nit. You can also revoke Contacts and Calendar permissions in Android Settings.",
+                "imageRenderer": "default",
+                "images": []
+              },
+              {
                 "title": "Data collected automatically",
                 "content": "We do not operate any analytics or telemetry pipeline, so We do not\nautomatically collect usage data, device identifiers, or diagnostic logs\nabout how You use the app.",
                 "imageRenderer": "default",
@@ -3435,7 +3441,7 @@
               },
               {
                 "title": "Permissions the app requests, and why",
-                "content": "| Permission | Purpose |\n|---|---|\n| **Internet / Network State** (`INTERNET`, `ACCESS_NETWORK_STATE`) | Used only if You turn on Immich photo streaming (§4), to reach the server address You entered, and to check whether a connection is available before trying. |\n| **Set Wallpaper** (`SET_WALLPAPER`) | To apply Your chosen scene, photo, or color as the system wallpaper. |\n| **Usage Access** (`PACKAGE_USAGE_STATS`) | Optional, granted separately in Android Settings (never at install time). Powers the optional Recent Apps sheet, which reads recently-used app names from Your Device to list them — this list is read on-device and never leaves it. |\n| **Biometric** (`USE_BIOMETRIC`) | Used only if You turn on a biometric lock for Hidden Apps. Authentication is performed entirely by Your Device's own OS; the app never receives or stores Your fingerprint, face data, or any other biometric data. |\n| **Bind App Widget** (`BIND_APPWIDGET`) | Lets You place standard Android home-screen widgets on Edgewise's Home screen, the same as any other launcher. |\n| **Expand Status Bar** | Lets the status bar/notification shade open the normal way from Edgewise's Home screen, the same as any other launcher. |\n| **Query installed apps** | As Your Device's launcher, the app reads the list of installed apps and their icons so it can display Your App Drawer, dock, and Home screen — the core purpose of a launcher app. This list is read on-device and never leaves it. |",
+                "content": "| Permission | Purpose |\n|---|---|\n| **Internet / Network State** (`INTERNET`, `ACCESS_NETWORK_STATE`) | Used only if You turn on Immich photo streaming (§4), to reach the server address You entered, and to check whether a connection is available before trying. |\n| **Contacts** (`READ_CONTACTS`) | Requested only when You enable Contacts search, to find matching contact names on Your Device. |\n| **Calendar** (`READ_CALENDAR`) | Requested only when You enable Calendar search, to find matching event titles and dates on Your Device. |\n| **Set Wallpaper** (`SET_WALLPAPER`) | To apply Your chosen scene, photo, or color as the system wallpaper. |\n| **Usage Access** (`PACKAGE_USAGE_STATS`) | Optional, granted separately in Android Settings (never at install time). Powers the optional Recent Apps sheet, which reads recently-used app names from Your Device to list them — this list is read on-device and never leaves it. |\n| **Biometric** (`USE_BIOMETRIC`) | Used only if You turn on a biometric lock for Hidden Apps. Authentication is performed entirely by Your Device's own OS; the app never receives or stores Your fingerprint, face data, or any other biometric data. |\n| **Bind App Widget** (`BIND_APPWIDGET`) | Lets You place standard Android home-screen widgets on Edgewise's Home screen, the same as any other launcher. |\n| **Expand Status Bar** | Lets the status bar/notification shade open the normal way from Edgewise's Home screen, the same as any other launcher. |\n| **Query installed apps** | As Your Device's launcher, the app reads the list of installed apps and their icons so it can display Your App Drawer, dock, and Home screen — the core purpose of a launcher app. This list is read on-device and never leaves it. |",
                 "imageRenderer": "default",
                 "images": []
               }
@@ -3535,8 +3541,165 @@
       },
       "termsAndConditions": {
         "url": "",
-        "lastUpdatedUtc": "",
-        "features": []
+        "lastUpdatedUtc": "2026-12-06T00:00:00Z",
+        "features": [
+          {
+            "title": "Interpretation and Definitions",
+            "subtitle": "Key terms used throughout",
+            "sections": [
+              {
+                "title": "Interpretation and Definitions",
+                "content": "- **Application** means the Edgewise Launcher software program provided by\n  the Company.\n- **Application Store** means the Google Play Store (or any other\n  distribution platform through which You obtained the Application).\n- **Company** (\"the Company\", \"We\", \"Us\", \"Our\") refers to Ni Studio Us.\n- **Country** refers to: Tamil Nadu, India.\n- **Your Immich Server** means a self-hosted [Immich](https://immich.app/)\n  instance that You personally set up, configure, and control — see Our\n  Privacy Policy §4.\n- **Service** refers to the Application.\n- **You** means the individual using the Service.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Acknowledgment",
+            "subtitle": "Using the app means accepting these Terms",
+            "sections": [
+              {
+                "title": "Acknowledgment",
+                "content": "By downloading, installing, or using the Service, You agree to be bound by\nthese Terms. If You disagree with any part of these Terms, You must not use\nthe Service.\n\nYour use of the Service is also conditioned on Your acceptance of Our\n[Privacy Policy](privacy-policy.md), which describes how the Service handles\ninformation. Please read it before using the Service.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Important: Setting the Default Launcher",
+            "subtitle": "What changing your Home screen app means",
+            "sections": [
+              {
+                "title": "Important: Setting the Default Launcher",
+                "content": "Edgewise Launcher replaces Your Device's Home screen and app drawer when You\nset it as the default launcher through Android's own system prompt.\n\n- You can switch back to Your previous launcher, or any other launcher, at\n  any time from Your Device's Settings — the Application does not prevent\n  or restrict this.\n- We are not responsible for how another launcher app (including the one You\n  switch back to, or had before) handles Your Device, data, or settings; that\n  is governed by that app's own terms.\n- Uninstalling the Application returns Your Device to whichever launcher\n  Android falls back to by default (typically the one that shipped with Your\n  Device, or another installed launcher), the same as uninstalling any other\n  launcher app would.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "License and Acceptable Use",
+            "subtitle": "What you can and can't do with the app",
+            "sections": [
+              {
+                "title": "License and Acceptable Use",
+                "content": "Subject to Your compliance with these Terms, the Company grants You a\nlimited, non-exclusive, non-transferable, revocable license to use the\nApplication on a Device You own or control, for Your personal,\nnon-commercial use. You agree not to:\n\n- Reverse-engineer, decompile, or attempt to extract the source code of the\n  Application, except to the extent such restriction is prohibited by\n  applicable law.\n- Modify, re-sign, redistribute, or resell the Application or any part of it.\n- Use the Application in any way that violates applicable local, national, or\n  international law, or to access, stream, or display content (including\n  through a connected Immich Server or a Device folder) that You do not have\n  the right to possess or display.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Intellectual Property",
+            "subtitle": "Ownership of the app and its code",
+            "sections": [
+              {
+                "title": "Intellectual Property",
+                "content": "The Application, including its original source code, design, and branding\n(excluding open-source components it depends on, each governed by their own\nlicenses), is and remains the exclusive property of the Company. Any photo,\nscene, or other content You stream, upload, or display through the\nApplication — including from Your own photo library, a Device folder, or\nYour Immich Server — remains Your property (or that of its original\nrights-holder); We claim no ownership over it.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Third-Party / Self-Hosted Service: Immich",
+            "subtitle": "A server you choose to run, not one we operate",
+            "sections": [
+              {
+                "title": "Third-Party / Self-Hosted Service: Immich",
+                "content": "The optional Immich photo-streaming feature connects the Application\ndirectly to a server **You** choose to run and configure — not one owned,\noperated, or controlled by the Company. As described in Our Privacy Policy\n§4:\n\n- We have no control over, and assume no responsibility for, the\n  availability, accuracy, content, configuration, or security of Your Immich\n  Server, or of Immich itself as open-source software.\n- Any data, photo, or credential exchanged with Your Immich Server travels\n  directly between Your Device and that server; We are not a party to that\n  exchange and cannot access, recover, or be held responsible for its\n  contents.\n- You use this feature, and configure Your own server for it, entirely at\n  Your own risk and discretion.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Disclaimers & Limitation of Liability",
+            "subtitle": "Security and liability, spelled out",
+            "sections": [
+              {
+                "title": "\"AS IS\" and \"AS AVAILABLE\"",
+                "content": "The Service is provided \"AS IS\" and \"AS AVAILABLE,\" with all faults, and\nwithout warranty of any kind, whether express, implied, or statutory,\nincluding but not limited to implied warranties of merchantability, fitness\nfor a particular purpose, and non-infringement. The Company does not warrant\nthat the Service will be uninterrupted, error-free, or free of harmful\ncomponents, or that it will meet Your requirements.",
+                "imageRenderer": "default",
+                "images": []
+              },
+              {
+                "title": "Security disclaimer",
+                "content": "As set out in Our Privacy Policy, no method of electronic storage or\ntransmission is 100% secure, and the Company is not responsible for the\nsecurity of Your Device, Your operating system, or any self-hosted server\n(including Your Immich Server) the Application connects to at Your\ndirection. Security incidents arising from circumstances outside the\nCompany's direct control (Device compromise, loss or theft of Your Device,\na breach of Your own self-hosted server, etc.) are expressly outside the\nCompany's responsibility.",
+                "imageRenderer": "default",
+                "images": []
+              },
+              {
+                "title": "Limitation of liability",
+                "content": "To the maximum extent permitted by applicable law, in no event shall the\nCompany or its suppliers be liable for any special, incidental, indirect, or\nconsequential damages whatsoever (including, without limitation, damages for\nloss of data, lost photos, or business interruption), arising out of or in\nany way related to Your use of or inability to use the Service, even if the\nCompany has been advised of the possibility of such damages. The Company's\ntotal liability for any claim arising from these Terms or Your use of the\nService shall not exceed 100 USD, or a full refund of any amount You actually\npaid the Company through the Service in the 12 months preceding the claim\n(which, for this free application, is zero), whichever is greater.\n\nSome jurisdictions do not allow the exclusion or limitation of certain\nwarranties or liabilities; in such jurisdictions, the above limitations apply\nonly to the extent permitted by law.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Termination",
+            "subtitle": "When access can end",
+            "sections": [
+              {
+                "title": "Termination",
+                "content": "We may suspend or terminate Your access to the Service at any time, without\nprior notice, if You breach these Terms. Upon termination, Your right to use\nthe Service ceases immediately; this does not affect data already stored\nlocally on Your Device, or on Your own Immich Server, which remains Yours to\nmanage or delete by uninstalling the Application or administering Your own\nserver.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Governing Law",
+            "subtitle": "Tamil Nadu, India",
+            "sections": [
+              {
+                "title": "Governing Law",
+                "content": "These Terms are governed by the laws of Tamil Nadu, India, excluding its\nconflict-of-law rules, without prejudice to any mandatory consumer-protection\nprovisions of the law of the country in which You reside.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Dispute Resolution",
+            "subtitle": "Talk to us first",
+            "sections": [
+              {
+                "title": "Dispute Resolution",
+                "content": "If You have a dispute about the Service, You agree to first contact Us\ninformally (see §12) so We can attempt to resolve it directly before any\nformal proceeding.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Changes to These Terms",
+            "subtitle": "How updates take effect",
+            "sections": [
+              {
+                "title": "Changes to These Terms",
+                "content": "We may modify these Terms at any time. For material changes, We will make\nreasonable efforts to give at least 30 days' notice before the new Terms take\neffect (e.g. via an in-app notice or an updated \"Last updated\" date).\nContinued use of the Service after changes take effect constitutes\nacceptance of the revised Terms.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Contact Us",
+            "subtitle": "Questions about these Terms",
+            "sections": [
+              {
+                "title": "Contact Us",
+                "content": "Questions about these Terms can be sent to:\n**ni.studio.us@outlook.com**",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          }
+        ]
       },
       "tags": [
         "Flutter",
