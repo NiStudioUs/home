@@ -82,22 +82,26 @@
       background: var(--card); box-shadow: inset 0 0 0 1px var(--line); }
     #sk .h { height: 16px; margin-bottom: 12px; border-radius: 6px; }
     #sk .blk { border-radius: 8px; }
-    #sk .r { display: flex; align-items: center; padding: 8px 0; }
-    #sk .a { width: 36px; height: 36px; border-radius: 50%; }
-    #sk .m { flex: 1; margin: 0 12px; }
-    #sk .l1 { width: 120px; height: 12px; border-radius: 6px; }
-    #sk .l2 { width: 72px; height: 8px; margin-top: 6px; border-radius: 6px; }
-    #sk .v { width: 56px; height: 12px; border-radius: 6px; }
+    /* Flat NiLedgerRow loading geometry at the default text scale. */
+    #sk .r { display: flex; align-items: center; min-height: 40px; padding: 8px 0; }
+    #sk .a { width: 40px; height: 40px; margin-right: 12px; border-radius: 50%; }
+    #sk .q .a { display: none; }
+    #sk .m { flex: 1; min-width: 0; margin-right: 12px; }
+    #sk .l1 { width: min(120px, 100%); height: 11.2px; border-radius: 6px; }
+    #sk .l2 { width: min(80px, 100%); height: 8.4px; margin-top: 7px; border-radius: 6px; }
+    #sk .v { width: 64px; height: 11.2px; border-radius: 6px; }
     #sk .nav { position: absolute; left: 0; right: 0; box-sizing: border-box;
       bottom: calc(24px + env(safe-area-inset-bottom)); padding: 0 16px;
       display: flex; justify-content: center; align-items: center; }
-    #sk .pill { box-sizing: border-box; height: 64px; padding: 0 14px;
-      display: flex; align-items: center; gap: 8px; border-radius: 32px;
-      background: var(--pill); border: 1px solid var(--line); }
-    #sk .pill i { width: 36px; height: 36px; border-radius: 50%; }
-    /* The app scales the pill and button down when the window is narrower. */
-    @media (max-width: 345px) { #sk .nav { zoom: .9; } }
-    #sk .fab { width: 56px; height: 56px; margin-left: 16px; border-radius: 50%; }
+    /* NiFloatingNavBarSkeleton scales the pill while leaving the FAB at 64px. */
+    #sk .pill { box-sizing: border-box; width: min(286.4px, calc(100vw - 112px));
+      aspect-ratio: 286.4 / 64; padding-inline: min(8px, calc((100vw - 112px) * .02793));
+      display: flex; align-items: center; justify-content: space-between; border-radius: 999px;
+      background: color-mix(in srgb, var(--pill) 65%, transparent);
+      border: 1.2px solid color-mix(in srgb, var(--line) 30%, transparent); }
+    #sk .pill i { width: 11.91%; aspect-ratio: 1; border-radius: 50%; }
+    #sk .pill i:first-child { width: 37.43%; aspect-ratio: 2.2; border-radius: 999px; }
+    #sk .fab { width: 64px; height: 64px; margin-left: 16px; border-radius: 50%; }
   </style>
 </head>
 <body>
