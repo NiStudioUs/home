@@ -5,7 +5,7 @@
     "display": "standalone",
     "background_color": "#0F5C4A",
     "theme_color": "#0F5C4A",
-    "description": "A new Flutter project.",
+    "description": "Your own record of money: wallets, budgets, debts and shared expenses.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
