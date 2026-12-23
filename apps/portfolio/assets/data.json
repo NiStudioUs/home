@@ -3551,7 +3551,7 @@
       "id": "money-purse",
       "name": "Money Purse",
       "shortDescription": "A local-first money tracker: wallets, statement import and verification, budgets, reports, insights, savings goals, debts, loans, expense splitting and investments today; sync and sharing planned. In development.",
-      "fullDescription": "Money Purse is being built as one wallet-first place to track spending, import and verify bank statements, plan budgets, see your own spending, earning and saving patterns, manage debts and loans, split expenses, follow savings and investments, and share chosen records with people you trust. It is in early development: wallets, manual entry, categories, file import, statement verification, budgets, reports, insights, savings goals, debts, bank loans, card bills, expense splitting and investments work on the device; accounts, sync and sharing are not available yet.",
+      "fullDescription": "Money Purse is being built as one wallet-first place to track spending, import and verify bank statements, plan budgets, see your own spending, earning and saving patterns, manage debts and loans, split expenses, follow savings and investments, and share chosen records with people you trust. Invite someone by email while saving a wallet. It is in early development: wallets, manual entry, categories, file import, statement verification, budgets, reports, insights, savings goals, debts, bank loans, card bills, expense splitting and investments work on the device; accounts, sync and sharing are not available yet.",
       "iconUrl": "assets/images/money-purse/icon.webp",
       "status": "In development",
       "statusColor": "amber",
@@ -3594,7 +3594,7 @@
         {
           "date": "2026-12-06 00:43",
           "title": "Amount calculator",
-          "description": "A built-in calculator wherever an amount is entered."
+          "description": "A built-in calculator wherever an amount is entered, with K, L and Cr for thousands, lakhs and crores. The short form, such as ₹1.65L, shows beside the full number."
         },
         {
           "date": "2026-12-06 01:59",
@@ -3624,7 +3624,7 @@
         {
           "date": "2026-12-06 11:40",
           "title": "Shared wallets",
-          "description": "Roles, changes to review, trusted people, history, and removing someone with a new key."
+          "description": "Roles, changes to review, trusted people, history, and removing someone with a new key. Transfers, entries moved away and the opening balance reach everyone's copy, and stopping removes the share from the cloud."
         },
         {
           "date": "2026-12-06 12:30",
@@ -3639,7 +3639,42 @@
         {
           "date": "2026-12-06 12:00",
           "title": "Tamil and English",
-          "description": "Choose English or Tamil under Appearance. English stays the default. The privacy policy and terms are available in both."
+          "description": "Choose English or Tamil under Appearance, Language and currency. English stays the default. The privacy policy and terms are available in both."
+        },
+        {
+          "date": "2026-12-07 18:00",
+          "title": "Refined screens",
+          "description": "An Investments tab, calmer empty screens, short screen demos and import rows that arrive with a suggested type and category."
+        },
+        {
+          "date": "2026-12-08 12:00",
+          "title": "Colour and cards",
+          "description": "Money in and out in green and red, a choice of card and balance card styles, an add button that follows the page and reports by day, week, month, quarter or year."
+        },
+        {
+          "date": "2026-12-08 18:00",
+          "title": "Nested wallets, hidden vault & focused trackers",
+          "description": "Wallet templates, parent-child wallet nesting, a hidden wallet vault with PIN/pattern/password/biometric lock, customizable group pools, focused habit tracker calendars with stacked icons, streamlined transactions & world-currency entry form with camera attachments, and an Accessibility & Demo Animations gallery."
+        },
+        {
+          "date": "2026-12-22 18:00",
+          "title": "Card layouts and animations",
+          "description": "A Home made of cards as an added choice, daily spending bars by week, a receipt-style transaction page, moving money into a goal from its own page, and animated drawings for categories."
+        },
+        {
+          "date": "2026-12-23 22:00",
+          "title": "Theme colours, text sizes and a new import",
+          "description": "Every card, chart and page now takes its colour from the theme you pick. Text comes in small, medium or large, with a bold option. Budgets are easier to read, and importing a statement starts with one clear step and ends with a tidy list to check."
+        },
+        {
+          "date": "2026-12-23 23:00",
+          "title": "Budgets day by day, and shared wallets at once",
+          "description": "Budgets show the money left running down over the period. Changes to a shared wallet arrive while the app is open. Settings are grouped under clear headings, and loading screens are drawn in the shape of your Home."
+        },
+        {
+          "date": "2026-12-23 23:30",
+          "title": "Reminders, a fuller Home and clearer statement checks",
+          "description": "Every reminder and repeat is on one page. Home shows all wallets, cards, loans and savings, in the order you choose. A statement is compared side by side with filters."
         }
       ],
       "demoUrl": "",
@@ -3651,13 +3686,37 @@
           "sections": [
             {
               "title": "Sign in and registration",
-              "content": "Screens for signing in and creating an account. Accounts are not connected yet.",
+              "content": "Switch between sign-in and account creation on one screen. Continue with Google on the phone and the web, or use your email. Registration asks you to confirm your password. You can reset a forgotten password or continue without an account. The account page shows your photo, name and email.",
               "imageRenderer": "default",
               "images": []
             },
             {
               "title": "No account needed",
               "content": "Continue without an account and keep your records on the device.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Guided onboarding and transaction reminders",
+              "content": "Set your name for Home greetings, choose a daily or weekly reminder schedule and time to log transactions, and create your first wallet by picking a bank account, credit card or cash from a moving drawing — or skip any step and adjust it later in Account.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Entry from a bank message",
+              "content": "Paste bank SMS or UPI messages, or share one or several to the app on Android. The amount, direction, date and name are read on the device; check each message and add or skip it. Requests, dues, declined payments and possible duplicates are pointed out. The text is not kept, and the app has no permission to read your messages.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Say or type your entries",
+              "content": "Write or dictate several at once in English, as in \"dinner 850, cafe 250, salary 50000 yesterday\", with or without commas. Amounts in digits or words, the day, wallet, person and category are read on the device as you go, with your own earlier choices first. Each entry waits in a list until you save it, correct it in the entry form or delete it, and Notifications points it out from today or a day you pick. What is unclear, such as a missing amount, is asked and not guessed. Speaking uses your keyboard's own microphone, so the app needs no microphone permission.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Receipt queue with approval",
+              "content": "Scan or pick several receipt photos at once and crop each. Your own OCR server reads them one by one while the app is open, and each becomes a proposed expense with the amount, date, shop, wallet and category from your own earlier entries, plus a warning when the same amount was recorded within three days. Check and correct each one, then approve it to add it with the photo attached, or dismiss it. On Android, photos can also be shared to the app. Nothing is read until you enter your server's address, and queued photos stay on this device.",
               "imageRenderer": "default",
               "images": []
             }
@@ -3669,13 +3728,13 @@
           "sections": [
             {
               "title": "Wallets",
-              "content": "Cash, bank, credit card and goal wallets with their own icon, order and currency, and a combined total in rupees.",
+              "content": "Basic wallets, bank accounts (savings, current, loan or cash), credit cards and pay-later accounts, each with its own icon, order and currency, and a combined total in the main currency you choose (rupees to start with; nothing is converted). Amounts are grouped the way each currency is written, without decimals for currencies like the yen. Cards take a credit limit and your own spending limit per bill cycle, with bill and due dates picked on a calendar. The wallet form uses flat design-system switches for settings.",
               "imageRenderer": "default",
               "images": []
             },
             {
               "title": "Entries",
-              "content": "Record expenses, income, debts, loans and transfers, with the person involved and attached files.",
+              "content": "Record expenses, income, debts, loans and transfers, with the person involved and attached files. Scan several receipt photos with the camera or pick them from the gallery, crop each to the receipt, and see them as thumbnails on the entry. Optionally read a receipt with an OCR server you run yourself on this device or your own network: nothing is sent anywhere unless you enter its address. Use the Debt | Loan tab to record money owed or lent.",
               "imageRenderer": "default",
               "images": []
             },
@@ -3687,7 +3746,13 @@
             },
             {
               "title": "Repeating entries",
-              "content": "Daily, weekly, monthly or yearly bills and income, created when due.",
+              "content": "Daily, weekly, monthly or yearly bills and income, created when due. Payments that already come back at an even rhythm in your own entries are listed with their usual amount and last date, and can be set up as repeating from there.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Reminders in one place",
+              "content": "Ask to be reminded on the day, or some days before, of a repeating entry or one still to come. One page lists everything with a date, by date, kind or how often: repeats, planned entries, money due to and from people, loan instalments, card bills and investments. Tap one to open it.",
               "imageRenderer": "default",
               "images": []
             },
@@ -3699,7 +3764,43 @@
             },
             {
               "title": "Home",
-              "content": "Total balance you can hide, this month against your recent average, top spending and things needing attention.",
+              "content": "Total balance you can hide, this month against your recent average, top spending with the entries behind each type, and things needing attention.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "A new Home",
+              "content": "Home, Transactions, Budgets and Reports sit in a floating bar; the back button returns to Home first. Search your wallets and recent entries, hide every amount from the menu under your total while the layout stays put, and see this month's net, spending and receipts with a trend for the month so far. Top spending lists subcategories or your biggest single expenses. A category you choose is remembered: look-alike transactions can be updated or kept with a swipe. A switcher compares the period so far with the same stretch of the one before: day, week, month, quarter or year. Figures only, taken from your own records.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Everything you have on Home",
+              "content": "Wallets are grouped into bank accounts, cash, and cards. A group shows its total and opens to each wallet, and a wallet opens its own transactions. Savings goals, what is coming up, loans and the people behind each debt are there too.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Arrange Home",
+              "content": "Drag the parts of Home into your own order and switch off those you do not need. The order serves every Home layout and is kept in your backup.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Search and arrange transactions",
+              "content": "Pick a wallet or Everything, then a day, week, month, quarter, year or all. Search with words and filters such as date = last month or amount >= 5k. Group by transaction, category, sub category or credit and debit. Tap a saved transaction to see its details, then tap a detail field or Edit to make changes. Tapping a field gives ripple feedback that follows its rounded edges. Add and edit transactions in grouped fields for the amount, wallet, category, date, person and note. Type a date directly or use the calendar icon to pick one. Money from or to a person can be recorded as a transfer, kept out of your income and spending until you switch it in. Any expense or income can be excluded from your totals and still change its wallet.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Short screen demos",
+              "content": "The first visit to a screen shows two or three animated steps, replayable from the help button. Empty screens show the shape of what will appear there.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Investments tab",
+              "content": "Chit funds, deposits, mutual funds and stocks have their own tab next to Reports. Tap an empty investment preview to add an investment of that kind. Quick add shows the five most-used kinds and opens a form with a searchable Kind picker that lists every kind and shows the selected icon.",
               "imageRenderer": "default",
               "images": []
             }
@@ -3711,7 +3812,7 @@
           "sections": [
             {
               "title": "Shared across wallets",
-              "content": "One list with subcategories, switched on or off per wallet.",
+              "content": "One list with up to four category levels, switched on or off per wallet. Transportation groups Petrol, Diesel, CNG, LPG, and EV Charging under Fuel & Charging. Search in any Category field, with each parent and its subcategories as one group. Collapse the groups you do not need and they stay that way, in every list of categories. The list keeps clear of the on-screen keyboard. Category fields show the selected icon, and the entry form offers a scrollable row of recent names and a compact date control.",
               "imageRenderer": "default",
               "images": []
             },
@@ -3726,6 +3827,12 @@
               "content": "Rename, deactivate or merge categories without losing entries.",
               "imageRenderer": "default",
               "images": []
+            },
+            {
+              "title": "Drag to arrange",
+              "content": "One shared category tree, shown by what it is for: expense, income, debt or investment. Press and hold to drag; drag right to nest up to three levels, left to move out. Account groups settings in panes. Appearance puts System, Light and Dark above the shared colour picker, with colour families, presets, gradients, wallpapers and custom colours. App bars pick up the selected theme’s tint.",
+              "imageRenderer": "default",
+              "images": []
             }
           ]
         },
@@ -3735,7 +3842,7 @@
           "sections": [
             {
               "title": "Import files",
-              "content": "CSV, Excel (.xlsx) and unlocked text PDF statements, with remembered columns, duplicate detection and undo.",
+              "content": "CSV, Excel (.xlsx) and text PDF statements (including password-protected PDFs, prompted in memory only, plus an in-app PDF viewer with search, go-to-page, and zoom), with duplicate detection and undo. CSV and Excel imports show sample values alongside suggested column matches and a live preview. Confirmed layouts can be remembered for the next export. Reconciled statements can prefill the initial balance for a new wallet. Supported split-column PDFs are checked against statement totals, and UPI is shown as a payment method on recognised entries. Bank imports keep clear from/to names and flag unclear names for review.",
               "imageRenderer": "default",
               "images": []
             },
@@ -3747,7 +3854,13 @@
             },
             {
               "title": "Export and backup",
-              "content": "Export entries to CSV or Excel, and save or restore a full backup encrypted with your password.",
+              "content": "Export entries to CSV or Excel, and save or restore a full backup encrypted with your password. If you set an app lock, it is asked first.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Check before adding",
+              "content": "Each row shows a type and category, guessed from your earlier choices and common words. Change one and use it for similar rows. Rows nothing matches go to Other and are marked.",
               "imageRenderer": "default",
               "images": []
             }
@@ -3759,13 +3872,13 @@
           "sections": [
             {
               "title": "Compare",
-              "content": "Load a monthly or yearly statement and see matched, missing, mismatched and duplicate rows.",
+              "content": "Start from a wallet, from a month, or straight after importing a file, even if you imported only some of its rows. The statement and the app stand side by side, with opening and closing balances, money in and money out, and what differs marked. Filters with counts show what is missing in the app, not in the statement, different, repeated or matched.",
               "imageRenderer": "default",
               "images": []
             },
             {
               "title": "Resolve",
-              "content": "Add, link, correct or ignore each row, and check opening and closing balances.",
+              "content": "Add, link, correct or ignore each row. What you confirm is remembered, so the next statement or import knows the category of the same payee.",
               "imageRenderer": "default",
               "images": []
             },
@@ -3783,31 +3896,55 @@
           "sections": [
             {
               "title": "Budgets",
-              "content": "Set a limit for everything, a wallet or a category with its subcategories, monthly, yearly or for your own dates, once or repeating.",
+              "content": "Set a limit for everything, a wallet or a category with its subcategories, monthly, yearly or for your own dates, once or repeating. Tap the empty budget or savings goal preview to create one.",
               "imageRenderer": "default",
               "images": []
             },
             {
-              "title": "Spending gauge",
-              "content": "See what is left, what is spent and the days remaining, with a marker for today.",
+              "title": "Money left, day by day",
+              "content": "See what is left as a line running down over the period, beside a dashed line for using the same amount each day, with what is spent, the days remaining and what that leaves for each. Every budget shows the share used around its picture. The half circle of before can be picked under Appearance, Styles.",
               "imageRenderer": "default",
               "images": []
             },
             {
               "title": "Alerts",
-              "content": "The app flags a budget that is close to its limit or overspent, at the share you choose.",
+              "content": "The app flags a budget that is close to its limit or overspent, at the share you choose, and shows whether your spending and inflow pace is early to reach with room to save more, on track, or behind. Budgets can use a start date, an end date, or both (including backfilled dates), allow positive or negative overfill, and lock finished budgets against new entries until you extend the end date.",
               "imageRenderer": "default",
               "images": []
             },
             {
               "title": "Reports",
-              "content": "Net income, spending and income by category, a trend over six months or years, and comparison with an earlier period.",
+              "content": "Opening and closing balances, a running-net chart for the period, spending and income by category, and comparison with an earlier period. The six-period trend shows an empty state when there is no recorded income or spending. Tap it to choose a period, or tap an empty category preview to add an entry.",
               "imageRenderer": "default",
               "images": []
             },
             {
               "title": "Savings goals",
-              "content": "Give a goal wallet a target and date, and see the monthly amount needed and when your recent pace would get there.",
+              "content": "Give a goal a target amount and date, measured by the wallet you save in, and see the monthly amount needed and when your recent pace would get there.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Goals in a budget and a swipeable card",
+              "content": "Swipe the budget card for the limit used, what is left and what that works out to per remaining day. Put goals inside a budget; if they add up to more than the budget you are asked whether to raise it. Repeating entries can follow days you choose, like an alarm: certain weekdays or the second Tuesday of a month.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Contacts, Everything and report options",
+              "content": "People you name in entries are suggested as you type and listed under Contacts. Everything on the transactions page can include or leave out wallets kept out of your total, and Reports lets you choose what to compare with.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Chit pot winners and loan interest split",
+              "content": "Note who won the pot in a chit each month, as written. For a bank loan payment you can enter the interest the bank charged; the rest is principal, shown for each payment. Left empty, the split is worked out from the loan terms.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Clearer Home, transactions and reports",
+              "content": "Pick day, week, month, quarter or year and swipe along the strip beside it, or use the calendar. The total at the top is also the wallet picker: tap it to see one wallet. Tap the compact Net card in Transactions for its trend and breakdown, or open Reports to see the full card straight away. Income and spending changes show which period they compare with. Home comes in three layouts: Sections, Cards and Illustrated. Appearance offers Statement, Bridge and Compact breakdown layouts, plus Bar and Dial savings goal card styles. Reports list the entries of the period. Track dated events and trips across selected wallets. In Firebase-enabled builds, share events through in-app invitations, split shared costs, and turn on simplified settlements when you want fewer payments. Compare recorded savings and income left after spending, and swipe through favorite category reports for rolling periods.",
               "imageRenderer": "default",
               "images": []
             }
@@ -3819,7 +3956,7 @@
           "sections": [
             {
               "title": "Spending nature",
-              "content": "Which categories, weekdays and parts of the month your spending falls in, and how much of it repeats.",
+              "content": "Which categories, weekdays and parts of the month your spending falls in, and how much of it repeats. Write #tags in your notes and Reports totals them for the period too.",
               "imageRenderer": "default",
               "images": []
             },
@@ -3832,6 +3969,12 @@
             {
               "title": "Saving",
               "content": "What was left over each month and its share of income.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
+              "title": "Year in review",
+              "content": "A calendar year on one page: income, spending, months, categories, people and tags, beside the year before. Save it as a page to print or keep as a PDF.",
               "imageRenderer": "default",
               "images": []
             },
@@ -3861,7 +4004,7 @@
             },
             {
               "title": "Private by design",
-              "content": "Messages between connections are encrypted so that only the receiver can read them, with a safety code to compare and a password-protected recovery file.",
+              "content": "Messages between connections are encrypted so that only the receiver can read them, with a safety code to compare and a password-protected recovery file. Budgets, loans, debts, investments, chit funds, categories and split groups can be shared as a copy too. With sync on, your other devices get the same connections through your own encrypted sync. When two people change the same shared entry, the later change is kept and its author is told.",
               "imageRenderer": "default",
               "images": []
             }
@@ -3891,7 +4034,7 @@
             },
             {
               "title": "Reminders",
-              "content": "Due and overdue repayments, instalments and bills show up in the app's notifications.",
+              "content": "Due and overdue repayments, instalments and bills show up in the app's notifications. Turn on phone notifications to get them on the day, along with budgets near or over their limit; amounts and hidden wallets are never shown.",
               "imageRenderer": "default",
               "images": []
             }
@@ -3903,7 +4046,7 @@
           "sections": [
             {
               "title": "Friends and groups",
-              "content": "Split with one friend or a group, all kept on your device.",
+              "content": "Split with one friend or a group, all kept on your device. When a friend pays you back, or you pay them, exclude that income or expense from your totals, even an imported one, and choose whose balance it settles.",
               "imageRenderer": "default",
               "images": []
             },
@@ -3944,6 +4087,12 @@
               "images": []
             },
             {
+              "title": "Post office, APY and insurance",
+              "content": "Post office schemes that grow at the rate you enter, APY contributions, and insurance premiums with the next date due.",
+              "imageRenderer": "default",
+              "images": []
+            },
+            {
               "title": "Stocks and mutual funds",
               "content": "Buys, sales, dividends, bonus and splits, SIPs, and gains at the price you enter.",
               "imageRenderer": "default",
@@ -3951,7 +4100,7 @@
             },
             {
               "title": "Fund statement import",
-              "content": "Read a detailed mutual fund account statement saved without a password.",
+              "content": "Read a detailed mutual fund account statement (including password-protected CAS PDFs).",
               "imageRenderer": "default",
               "images": []
             },
@@ -3975,7 +4124,7 @@
           "sections": [
             {
               "title": "App lock",
-              "content": "A six-digit PIN, with fingerprint or face where the device has it, asked on opening and after time away.",
+              "content": "Open with a six-digit PIN, a pattern, your fingerprint or face, or your account's email and password. Asked on opening and after the time away you choose: at once, 1 minute or 5 minutes. Wrong tries bring a wait that grows. Amounts stay out of the phone's recent apps screen. A PIN or pattern stays as the backup.",
               "imageRenderer": "default",
               "images": []
             },
@@ -3993,13 +4142,13 @@
           "sections": [
             {
               "title": "Sync between your devices",
-              "content": "Encrypted sync through your own Google Drive, built and awaiting service set-up.",
+              "content": "Encrypted sync through your own Google Drive, with live progress, the last sync and what it exchanged. Built and awaiting service set-up.",
               "imageRenderer": "default",
               "images": []
             },
             {
               "title": "Sharing",
-              "content": "Share with connected people, with review or trusted auto-approval.",
+              "content": "Share with connected people, with review or trusted auto-approval. While the app is open, a change is sent about a second after you make it and arrives by itself.",
               "imageRenderer": "default",
               "images": []
             }
@@ -4014,7 +4163,7 @@
           "sections": [
             {
               "title": "Core",
-              "content": "Flutter with the NI Studio design system, targeting Android, iOS, web, Windows and Linux.",
+              "content": "Built with Flutter and NI Studio Design System 1.15, with shared styles for menus, cards, navigation and form controls. Targets Android, iOS, web, Windows and Linux.",
               "imageRenderer": "default",
               "images": []
             }
@@ -4030,7 +4179,7 @@
       ],
       "privacyPolicy": {
         "url": "",
-        "lastUpdatedUtc": "2026-12-06T00:00:00Z",
+        "lastUpdatedUtc": "2026-12-21T00:00:00Z",
         "features": [
           {
             "title": "Where your records are",
@@ -4050,7 +4199,7 @@
             "sections": [
               {
                 "title": "Accounts",
-                "content": "An account is optional. It is used to wake your other devices and to share with people you connect with. It holds your email address and the name you gave. Your records are never stored in it.",
+                "content": "An account is optional. It is used to wake your other devices and to share with people you connect with. It holds your email address and the name you gave. If you sign in with Google, Google also gives it the name, email address and profile picture link of that Google account; this does not open your Drive. The app loads that picture from Google to show it on your account page. Your records are never stored in it.",
                 "imageRenderer": "default",
                 "images": []
               }
@@ -4062,7 +4211,7 @@
             "sections": [
               {
                 "title": "Sync",
-                "content": "If you turn on sync, your records are encrypted on this device with a password only you know, before they go to your own Google Drive. The service that wakes your devices sees that something changed, not what.",
+                "content": "If you turn on sync, your records and sharing keys are encrypted on this device with a password only you know, before they go to your own Google Drive. The service that wakes your devices sees that something changed, not what.",
                 "imageRenderer": "default",
                 "images": []
               }
@@ -4086,7 +4235,19 @@
             "sections": [
               {
                 "title": "Backups and exports",
-                "content": "Backups can be encrypted with a password. Exports to CSV and Excel are not encrypted: keep those files safe.",
+                "content": "Backups are always encrypted with a password you choose; it is not kept and cannot be recovered. Exports to CSV and Excel are not encrypted: keep those files safe. The phone's own backup and its transfer to a new phone do not copy Money Purse data: use a backup made in the app to move it.",
+                "imageRenderer": "default",
+                "images": []
+              }
+            ]
+          },
+          {
+            "title": "Reading receipts",
+            "subtitle": "",
+            "sections": [
+              {
+                "title": "Reading receipts",
+                "content": "The camera is used only when you open it to photograph a receipt or a file for an entry; the app records no sound or video. Photos are kept on this device. Reading text from a photo is off unless you type the address of an OCR server you run yourself, on this device or your own network. Only then are photos sent to that address: the one photo when you tap Read text, and the photos you put in the receipt queue with Scan receipts or by sharing them to the app. Queued photos wait on this device, are never synced or put in a backup, and become an entry only when you approve them; a dismissed photo is not kept. The app has no server of its own for this and never accepts a public address.",
                 "imageRenderer": "default",
                 "images": []
               }
@@ -4098,7 +4259,7 @@
             "sections": [
               {
                 "title": "Importing statements",
-                "content": "Files you import are read on this device. Their contents are not sent anywhere.",
+                "content": "Files you import are read on this device. Their contents are not sent anywhere. A bank SMS or UPI message you paste or share to the app is read the same way, and its text is not kept; the app has no permission to read your messages. What you type or dictate under Say or type is read on this device and waits there, never synced or put in a backup, until you save or delete it; its words are then removed. The app does not use the microphone: when you speak, your keyboard turns it into text under its own privacy policy.",
                 "imageRenderer": "default",
                 "images": []
               }
@@ -4122,7 +4283,7 @@
             "sections": [
               {
                 "title": "Deleting your data",
-                "content": "Delete all data on this device under Account, Privacy and data. To remove your account and what the service holds for it, use Account, Sync and security, Delete account. Backups and files you exported or saved elsewhere stay where you put them until you delete them.",
+                "content": "Delete all data on this device under Account, Privacy and data. To remove your account and what the service holds for it, use Account, Cloud sync, Delete account. Backups and files you exported or saved elsewhere stay where you put them until you delete them.",
                 "imageRenderer": "default",
                 "images": []
               }
@@ -4360,13 +4521,25 @@
               "sections": [
                 {
                   "title": "உள்நுழைவும் பதிவும்",
-                  "content": "உள்நுழையவும் கணக்கை உருவாக்கவுமான திரைகள். கணக்குகள் இன்னும் இணைக்கப்படவில்லை.",
+                  "content": "ஒரே திரையில் உள்நுழையவும் கணக்கை உருவாக்கவும். கைபேசியிலும் இணையத்திலும் Google மூலம் தொடரலாம், அல்லது மின்னஞ்சலைப் பயன்படுத்தலாம். மறந்த கடவுச்சொல்லை மீட்டமைக்கலாம், அல்லது கணக்கு இல்லாமல் தொடரலாம். கணக்குப் பக்கம் உங்கள் படம், பெயர், மின்னஞ்சலைக் காட்டும்.",
                   "imageRenderer": "default",
                   "images": []
                 },
                 {
                   "title": "கணக்கு தேவையில்லை",
                   "content": "கணக்கு இல்லாமல் தொடர்ந்து, பதிவுகளைச் சாதனத்திலேயே வைத்திருங்கள்.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "வழிகாட்டப்பட்ட தொடக்கமும் நினைவூட்டல்களும்",
+                  "content": "முகப்பு வாழ்த்துக்கு உங்கள் பெயரை அமைக்கவும், பரிவர்த்தனைகளைப் பதிவு செய்ய தினசரி அல்லது வாராந்திர நினைவூட்டல் நேரத்தைத் தேர்ந்தெடுக்கவும், உங்கள் முதல் பணப்பையை உருவாக்கவும் — அல்லது எதையும் தவிர்த்துப் பிறகு கணக்கில் மாற்றவும்.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "ஒப்புதலுடன் ரசீது வரிசை",
+                  "content": "பல ரசீதுப் படங்களை ஒரே நேரத்தில் ஸ்கேன் செய்யவும் அல்லது தேர்ந்தெடுக்கவும்; ஒவ்வொன்றையும் செதுக்கவும். செயலி திறந்திருக்கும்போது உங்கள் சொந்த OCR சேவையகம் அவற்றை ஒவ்வொன்றாகப் படிக்கும்; ஒவ்வொன்றும் தொகை, தேதி, கடை, உங்கள் முந்தைய பதிவுகளிலிருந்து பணப்பை, வகை ஆகியவற்றுடன் முன்மொழியப்பட்ட செலவாகும்; அதே தொகை மூன்று நாட்களுக்குள் பதிவாகியிருந்தால் எச்சரிக்கையும் வரும். ஒவ்வொன்றையும் சரிபார்த்துத் திருத்தி, படத்துடன் சேர்க்க ஒப்புதல் அளிக்கவும், அல்லது நிராகரிக்கவும். சேவையக முகவரியை உள்ளிடும் வரை எதுவும் படிக்கப்படாது; வரிசையில் உள்ள படங்கள் இந்தச் சாதனத்திலேயே இருக்கும்.",
                   "imageRenderer": "default",
                   "images": []
                 }
@@ -4444,7 +4617,7 @@
               "sections": [
                 {
                   "title": "கோப்புகளை இறக்குமதி செய்",
-                  "content": "CSV, Excel (.xlsx), பூட்டில்லாத உரை PDF அறிக்கைகள்; நினைவில் வைத்த நெடுவரிசைகள், நகல் கண்டறிதல், செயல்தவிர்த்தல்.",
+                  "content": "CSV, Excel (.xlsx), உரை PDF அறிக்கைகள் (கடவுச்சொல் பூட்டப்பட்ட PDF உட்பட); நினைவில் வைத்த நெடுவரிசைகள், நகல் கண்டறிதல், செயல்தவிர்த்தல்.",
                   "imageRenderer": "default",
                   "images": []
                 },
@@ -4541,6 +4714,12 @@
                 {
                   "title": "சேமிப்பு",
                   "content": "ஒவ்வொரு மாதமும் மீதம் இருந்தது எவ்வளவு, அது வருமானத்தில் எத்தனை சதவீதம்.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
+                  "title": "ஆண்டுப் பார்வை",
+                  "content": "ஒரு ஆண்டு ஒரே பக்கத்தில்: வருமானம், செலவு, மாதங்கள், வகைகள், நபர்கள், குறிச்சொற்கள், முந்தைய ஆண்டுடன். அச்சிட அல்லது PDF ஆக வைக்க ஒரு பக்கமாகச் சேமிக்கலாம்.",
                   "imageRenderer": "default",
                   "images": []
                 },
@@ -4653,6 +4832,12 @@
                   "images": []
                 },
                 {
+                  "title": "அஞ்சலகம், APY, காப்பீடு",
+                  "content": "நீங்கள் உள்ளிடும் வட்டியில் வளரும் அஞ்சலகத் திட்டங்கள், APY பங்களிப்புகள், அடுத்த தேதியுடன் காப்பீட்டு பிரீமியங்கள்.",
+                  "imageRenderer": "default",
+                  "images": []
+                },
+                {
                   "title": "பங்குகளும் பரஸ்பர நிதிகளும்",
                   "content": "வாங்கல், விற்பனை, ஈவுத்தொகை, போனஸ், பிரிப்பு, SIP; நீங்கள் உள்ளிடும் விலையில் லாபம்.",
                   "imageRenderer": "default",
@@ -4684,7 +4869,7 @@
               "sections": [
                 {
                   "title": "செயலிப் பூட்டு",
-                  "content": "ஆறு இலக்க PIN; சாதனத்தில் இருந்தால் கைரேகை அல்லது முகம்; திறக்கும்போதும் சிறிது நேரம் விலகியிருந்த பின்னரும் கேட்கப்படும்.",
+                  "content": "ஆறு இலக்க PIN, வடிவம், கைரேகை அல்லது முகம், அல்லது உங்கள் கணக்கின் மின்னஞ்சலும் கடவுச்சொல்லும் கொண்டு திறக்கலாம். திறக்கும்போதும் சிறிது நேரம் விலகியிருந்த பின்னரும் கேட்கும். PIN அல்லது வடிவம் மாற்று வழியாக இருக்கும்.",
                   "imageRenderer": "default",
                   "images": []
                 },
@@ -4702,7 +4887,7 @@
               "sections": [
                 {
                   "title": "உங்கள் சாதனங்களுக்கிடையே ஒத்திசைவு",
-                  "content": "உங்கள் சொந்த Google Drive வழியாக மறையாக்கம் செய்த ஒத்திசைவு; உருவாக்கப்பட்டு சேவை அமைப்புக்குக் காத்திருக்கிறது.",
+                  "content": "உங்கள் சொந்த Google Drive வழியாக மறையாக்கம் செய்த ஒத்திசைவு; நேரடி முன்னேற்றம், கடைசி ஒத்திசைவு, பரிமாறிய மாற்றங்களுடன். உருவாக்கப்பட்டு சேவை அமைப்புக்குக் காத்திருக்கிறது.",
                   "imageRenderer": "default",
                   "images": []
                 },
@@ -4750,7 +4935,7 @@
                 "sections": [
                   {
                     "title": "கணக்குகள்",
-                    "content": "கணக்கு விருப்பத்துக்குரியது. உங்கள் பிற சாதனங்களை எழுப்பவும், நீங்கள் இணைந்தவர்களுடன் பகிரவும் மட்டுமே அது பயன்படுகிறது. அதில் உங்கள் மின்னஞ்சல் முகவரியும் நீங்கள் கொடுத்த பெயரும் இருக்கும். உங்கள் பதிவுகள் அதில் சேமிக்கப்படுவதில்லை.",
+                    "content": "கணக்கு விருப்பத்துக்குரியது. உங்கள் பிற சாதனங்களை எழுப்பவும், நீங்கள் இணைந்தவர்களுடன் பகிரவும் மட்டுமே அது பயன்படுகிறது. அதில் உங்கள் மின்னஞ்சல் முகவரியும் நீங்கள் கொடுத்த பெயரும் இருக்கும். Google மூலம் உள்நுழைந்தால், அந்த Google கணக்கின் பெயர், மின்னஞ்சல் முகவரி, சுயவிவரப் பட இணைப்பு ஆகியவற்றையும் Google அதற்கு அளிக்கும்; இது உங்கள் Drive ஐத் திறக்காது. உங்கள் கணக்குப் பக்கத்தில் காட்ட, செயலி அந்தப் படத்தை Google இலிருந்து பெறுகிறது. உங்கள் பதிவுகள் அதில் சேமிக்கப்படுவதில்லை.",
                     "imageRenderer": "default",
                     "images": []
                   }
@@ -4786,7 +4971,19 @@
                 "sections": [
                   {
                     "title": "காப்புப்பிரதிகளும் ஏற்றுமதிகளும்",
-                    "content": "காப்புப்பிரதிகளைக் கடவுச்சொல்லால் மறையாக்கம் செய்யலாம். CSV, Excel ஏற்றுமதிகள் மறையாக்கம் செய்யப்படுவதில்லை; அந்தக் கோப்புகளைப் பத்திரமாக வைத்திருங்கள்.",
+                    "content": "காப்புப்பிரதிகள் எப்போதும் நீங்கள் தேர்வு செய்யும் கடவுச்சொல்லால் மறையாக்கம் செய்யப்படுகின்றன; அது சேமிக்கப்படுவதில்லை, மீட்டெடுக்கவும் முடியாது. CSV, Excel ஏற்றுமதிகள் மறையாக்கம் செய்யப்படுவதில்லை; அந்தக் கோப்புகளைப் பத்திரமாக வைத்திருங்கள். தொலைபேசியின் சொந்தக் காப்புப்பிரதியும் புதிய தொலைபேசிக்கு மாற்றுவதும் Money Purse தரவை நகலெடுக்காது; தரவை நகர்த்த செயலியில் உருவாக்கிய காப்புப்பிரதியைப் பயன்படுத்தவும்.",
+                    "imageRenderer": "default",
+                    "images": []
+                  }
+                ]
+              },
+              {
+                "title": "ரசீதுகளைப் படித்தல்",
+                "subtitle": "",
+                "sections": [
+                  {
+                    "title": "ரசீதுகளைப் படித்தல்",
+                    "content": "ரசீதையோ ஒரு பதிவுக்கான கோப்பையோ படமெடுக்க நீங்கள் திறக்கும்போது மட்டுமே கேமரா பயன்படுத்தப்படுகிறது; செயலி ஒலியையோ காணொளியையோ பதிவு செய்வதில்லை. படங்கள் இந்தச் சாதனத்திலேயே வைக்கப்படுகின்றன. இந்தச் சாதனத்தில் அல்லது உங்கள் சொந்த நெட்வொர்க்கில் நீங்களே இயக்கும் OCR சேவையகத்தின் முகவரியை உள்ளிடாதவரை, படத்திலிருந்து உரை படித்தல் அணைக்கப்பட்டிருக்கும். அப்போது மட்டுமே படங்கள் அந்த முகவரிக்கு அனுப்பப்படும்: உரையைப் படி என்பதைத் தட்டும்போது அந்த ஒரு படம், ரசீதுகளை ஸ்கேன் செய் மூலமோ செயலிக்குப் பகிர்ந்தோ ரசீது வரிசையில் சேர்க்கும் படங்கள். வரிசையில் உள்ள படங்கள் இந்தச் சாதனத்திலேயே காத்திருக்கும்; ஒருபோதும் ஒத்திசைக்கப்படாது, காப்புப்பிரதியில் சேர்க்கப்படாது; நீங்கள் ஒப்புதல் அளிக்கும்போது மட்டுமே பதிவாக மாறும்; நிராகரித்த படம் வைக்கப்படாது. இதற்குச் செயலிக்குச் சொந்தச் சேவையகம் இல்லை; பொது முகவரியை ஒருபோதும் ஏற்காது.",
                     "imageRenderer": "default",
                     "images": []
                   }
@@ -4798,7 +4995,7 @@
                 "sections": [
                   {
                     "title": "அறிக்கைகளை இறக்குமதி செய்தல்",
-                    "content": "நீங்கள் இறக்குமதி செய்யும் கோப்புகள் இந்தச் சாதனத்திலேயே படிக்கப்படுகின்றன. அவற்றின் உள்ளடக்கம் எங்கும் அனுப்பப்படுவதில்லை.",
+                    "content": "நீங்கள் இறக்குமதி செய்யும் கோப்புகள் இந்தச் சாதனத்திலேயே படிக்கப்படுகின்றன. அவற்றின் உள்ளடக்கம் எங்கும் அனுப்பப்படுவதில்லை. நீங்கள் ஒட்டும் அல்லது செயலிக்குப் பகிரும் வங்கி SMS அல்லது UPI செய்தியும் அதே போலப் படிக்கப்படும்; அதன் உரை வைக்கப்படாது; உங்கள் செய்திகளைப் படிக்கச் செயலிக்கு அனுமதி இல்லை. சொல்லுங்கள் அல்லது தட்டச்சிடுங்கள் பக்கத்தில் நீங்கள் எழுதுவது அல்லது சொல்வது இந்தச் சாதனத்திலேயே படிக்கப்படும். நீங்கள் சேமிக்கும் அல்லது நீக்கும் வரை அது அங்கே காத்திருக்கும்; ஒத்திசைக்கப்படாது, காப்புப்பிரதியிலும் சேராது; பின்னர் அந்தச் சொற்கள் நீக்கப்படும். செயலி மைக்ரோஃபோனைப் பயன்படுத்தாது: நீங்கள் பேசும்போது, உங்கள் விசைப்பலகை அதன் சொந்தத் தனியுரிமைக் கொள்கையின்படி அதை உரையாக மாற்றுகிறது.",
                     "imageRenderer": "default",
                     "images": []
                   }
@@ -4822,14 +5019,14 @@
                 "sections": [
                   {
                     "title": "உங்கள் தரவை அழித்தல்",
-                    "content": "கணக்கு → தனியுரிமையும் தரவும் என்பதில் இந்தச் சாதனத்தின் எல்லா தரவையும் அழிக்கலாம். உங்கள் கணக்கையும் சேவையில் அதற்கான தரவையும் நீக்க, கணக்கு → ஒத்திசைவும் பாதுகாப்பும் → கணக்கை அழி என்பதைப் பயன்படுத்தவும். காப்புப்பிரதிகளும் நீங்கள் வேறு இடத்தில் ஏற்றுமதி செய்த அல்லது சேமித்த கோப்புகளும் நீங்கள் அழிக்கும் வரை அங்கேயே இருக்கும்.",
+                    "content": "கணக்கு → தனியுரிமையும் தரவும் என்பதில் இந்தச் சாதனத்தின் எல்லா தரவையும் அழிக்கலாம். உங்கள் கணக்கையும் சேவையில் அதற்கான தரவையும் நீக்க, கணக்கு → மேகக்கணி ஒத்திசைவு → கணக்கை அழி என்பதைப் பயன்படுத்தவும். காப்புப்பிரதிகளும் நீங்கள் வேறு இடத்தில் ஏற்றுமதி செய்த அல்லது சேமித்த கோப்புகளும் நீங்கள் அழிக்கும் வரை அங்கேயே இருக்கும்.",
                     "imageRenderer": "default",
                     "images": []
                   }
                 ]
               }
             ],
-            "lastUpdatedUtc": "2026-12-06T00:00:00Z"
+            "lastUpdatedUtc": "2026-12-21T00:00:00Z"
           },
           "termsAndConditions": {
             "features": [
