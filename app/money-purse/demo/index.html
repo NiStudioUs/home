@@ -35,16 +35,17 @@
   <style>
     /* The loading screen: the app's own skeleton (lib/features/home/shell_skeleton.dart)
        in HTML and CSS, so something real shows before Flutter has started.
-       Sizes, gutters, breakpoints (600, 840, 900, 1024), colours and the shimmer
-       match it: change them together. */
+       Sizes, gutters, breakpoints (600, 840, 900, 1024), colours, the drawings
+       (lib/core/widgets/drawn_bones.dart) and the shimmer match it: change them
+       together. */
     :root {
       color-scheme: light dark;
-      --page: #ecefe6; --base: #ccd5c8; --hi: #ebeee9; --card: #ecf2e6;
-      --line: #c2c9bd; --pill: #e6e9e0; --g: 16px;
+      --page: #f1f5eb; --base: #c7d5c3; --hi: #e8eee7; --card: #ffffff;
+      --line: #bfcaba; --pill: #e5eadf; --g: 16px;
     }
     @media (prefers-color-scheme: dark) {
-      :root { --page: #1d211b; --base: #3f493d; --hi: #4f574c; --card: #2e352c;
-        --line: #424940; --pill: #272b25; }
+      :root { --page: #10150f; --base: #3b4a39; --hi: #4b5849; --card: #1c211b;
+        --line: #40493d; --pill: #262b25; }
     }
     @media (min-width: 600px) { :root { --g: 24px; } }
     @media (min-width: 1024px) { :root { --g: 32px; } }
@@ -68,8 +69,9 @@
     @media (prefers-reduced-motion: reduce) {
       #sk i { animation: none; background-image: none; } }
     #sk .bar { position: relative; height: 56px; max-width: 1080px; margin: 0 auto; }
-    #sk .bar .t { position: absolute; top: 19px; left: 50%; width: 150px; height: 18px;
-      margin-left: -75px; border-radius: 6px; }
+    #sk .bar .t { position: absolute; top: 11px; left: 16px; width: 80px; height: 10px;
+      border-radius: 6px; }
+    #sk .bar .u { top: 27px; width: 120px; height: 18px; }
     #sk .bar .c { position: absolute; top: 16px; width: 24px; height: 24px;
       border-radius: 50%; }
     #sk .bar .c1 { right: 48px; } #sk .bar .c2 { right: 12px; }
@@ -78,38 +80,51 @@
     @media (min-width: 900px) {
       #sk .cols { display: flex; gap: 16px; align-items: flex-start; }
       #sk .p { flex: 3; min-width: 0; } #sk .q { flex: 2; min-width: 0; } }
-    #sk .k { margin-bottom: 12px; padding: 16px; border-radius: 16px;
-      background: var(--card); box-shadow: inset 0 0 0 1px var(--line); }
-    #sk .h { height: 16px; margin-bottom: 12px; border-radius: 6px; }
-    #sk .blk { border-radius: 8px; }
-    /* Flat NiLedgerRow loading geometry at the default text scale. */
-    #sk .r { display: flex; align-items: center; min-height: 40px; padding: 8px 0; }
-    #sk .a { width: 40px; height: 40px; margin-right: 12px; border-radius: 50%; }
-    #sk .q .a { display: none; }
+    /* A card, whole or as the segments of a list. */
+    #sk .k { box-sizing: border-box; margin-bottom: 16px; padding: 16px; border-radius: 20px;
+      background: var(--card);
+      box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--line) 45%, transparent); }
+    #sk .s { margin-bottom: 16px; }
+    #sk .s > div { box-sizing: border-box; display: flex; align-items: center; height: 64px;
+      margin-bottom: 3px; padding: 0 16px; border-radius: 6px; background: var(--card); }
+    #sk .s > div:first-child { border-radius: 20px 20px 6px 6px; justify-content: space-between; }
+    #sk .s > div:last-child { border-radius: 6px 6px 20px 20px; }
+    #sk .h { height: 16px; border-radius: 6px; }
+    /* The drawings, cut out of the shimmer. */
+    #sk .a, #sk .line { -webkit-mask: var(--m) 0 0 / 100% 100% no-repeat;
+      mask: var(--m) 0 0 / 100% 100% no-repeat; }
+    #sk .a { width: 40px; height: 40px; margin-right: 12px; }
+    #sk .purse { --m: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill-rule='evenodd' d='M20 0h0a20 20 0 0 1 20 20v0a20 20 0 0 1-20 20h-0a20 20 0 0 1-20-20v-0a20 20 0 0 1 20-20zM13.5 13h13a3.5 3.5 0 0 1 3.5 3.5v8a3.5 3.5 0 0 1-3.5 3.5h-13a3.5 3.5 0 0 1-3.5-3.5v-8a3.5 3.5 0 0 1 3.5-3.5zM25 18.5h3a2 2 0 0 1 2 2v0a2 2 0 0 1-2 2h-3a2 2 0 0 1-2-2v-0a2 2 0 0 1 2-2z'/%3E%3C/svg%3E"); }
+    #sk .cup { --m: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill-rule='evenodd' d='M11.5 0h17a11.5 11.5 0 0 1 11.5 11.5v17a11.5 11.5 0 0 1-11.5 11.5h-17a11.5 11.5 0 0 1-11.5-11.5v-17a11.5 11.5 0 0 1 11.5-11.5zM15 11h6a4 4 0 0 1 4 4v7a4 4 0 0 1-4 4h-6a4 4 0 0 1-4-4v-7a4 4 0 0 1 4-4zM28 14h0a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-0a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2zM11 28h15a1 1 0 0 1 1 1v0a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1v-0a1 1 0 0 1 1-1z'/%3E%3C/svg%3E"); }
+    #sk .bag { --m: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill-rule='evenodd' d='M11.5 0h17a11.5 11.5 0 0 1 11.5 11.5v17a11.5 11.5 0 0 1-11.5 11.5h-17a11.5 11.5 0 0 1-11.5-11.5v-17a11.5 11.5 0 0 1 11.5-11.5zM14 16h12a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-12a3 3 0 0 1-3-3v-8a3 3 0 0 1 3-3zM18 9h4a3 3 0 0 1 3 3v0a3 3 0 0 1-3 3h-4a3 3 0 0 1-3-3v-0a3 3 0 0 1 3-3zM18.5 11h3a1.5 1.5 0 0 1 1.5 1.5v1a1.5 1.5 0 0 1-1.5 1.5h-3a1.5 1.5 0 0 1-1.5-1.5v-1a1.5 1.5 0 0 1 1.5-1.5z'/%3E%3C/svg%3E"); }
+    #sk .bill { --m: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill-rule='evenodd' d='M11.5 0h17a11.5 11.5 0 0 1 11.5 11.5v17a11.5 11.5 0 0 1-11.5 11.5h-17a11.5 11.5 0 0 1-11.5-11.5v-17a11.5 11.5 0 0 1 11.5-11.5zM15.5 10h9a2.5 2.5 0 0 1 2.5 2.5v15a2.5 2.5 0 0 1-2.5 2.5h-9a2.5 2.5 0 0 1-2.5-2.5v-15a2.5 2.5 0 0 1 2.5-2.5zM17 14h6a1 1 0 0 1 1 1v0a1 1 0 0 1-1 1h-6a1 1 0 0 1-1-1v-0a1 1 0 0 1 1-1zM17 18h6a1 1 0 0 1 1 1v0a1 1 0 0 1-1 1h-6a1 1 0 0 1-1-1v-0a1 1 0 0 1 1-1zM17 22h3a1 1 0 0 1 1 1v0a1 1 0 0 1-1 1h-3a1 1 0 0 1-1-1v-0a1 1 0 0 1 1-1z'/%3E%3C/svg%3E"); }
+    #sk .bus { --m: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill-rule='evenodd' d='M11.5 0h17a11.5 11.5 0 0 1 11.5 11.5v17a11.5 11.5 0 0 1-11.5 11.5h-17a11.5 11.5 0 0 1-11.5-11.5v-17a11.5 11.5 0 0 1 11.5-11.5zM13.5 11h13a3.5 3.5 0 0 1 3.5 3.5v8a3.5 3.5 0 0 1-3.5 3.5h-13a3.5 3.5 0 0 1-3.5-3.5v-8a3.5 3.5 0 0 1 3.5-3.5zM14 14h4a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1zM22 14h4a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1zM14.5 27h1a1.5 1.5 0 0 1 1.5 1.5v0a1.5 1.5 0 0 1-1.5 1.5h-1a1.5 1.5 0 0 1-1.5-1.5v-0a1.5 1.5 0 0 1 1.5-1.5zM24.5 27h1a1.5 1.5 0 0 1 1.5 1.5v0a1.5 1.5 0 0 1-1.5 1.5h-1a1.5 1.5 0 0 1-1.5-1.5v-0a1.5 1.5 0 0 1 1.5-1.5z'/%3E%3C/svg%3E"); }
+    #sk .line { --m: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 48' preserveAspectRatio='none'%3E%3Cpolygon fill-opacity='.35' points='2,6 22,12 42,10 62,24 82,28 100,26 118,40 118,48 2,48'/%3E%3Cpolyline fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' vector-effect='non-scaling-stroke' points='2,6 22,12 42,10 62,24 82,28 100,26 118,40'/%3E%3C/svg%3E");
+      height: 72px; margin-top: 16px; }
     #sk .m { flex: 1; min-width: 0; margin-right: 12px; }
-    #sk .l1 { width: min(120px, 100%); height: 11.2px; border-radius: 6px; }
-    #sk .l2 { width: min(80px, 100%); height: 8.4px; margin-top: 7px; border-radius: 6px; }
-    #sk .v { width: 64px; height: 11.2px; border-radius: 6px; }
+    #sk .l1 { width: min(120px, 100%); height: 12px; border-radius: 6px; }
+    #sk .l2 { width: min(80px, 100%); height: 9px; margin-top: 8px; border-radius: 6px; }
+    #sk .v { width: 64px; height: 12px; border-radius: 6px; }
     #sk .nav { position: absolute; left: 0; right: 0; box-sizing: border-box;
       bottom: calc(24px + env(safe-area-inset-bottom)); padding: 0 16px;
       display: flex; justify-content: center; align-items: center; }
-    /* NiFloatingNavBarSkeleton scales the pill while leaving the FAB at 64px. */
-    #sk .pill { box-sizing: border-box; width: min(286.4px, calc(100vw - 112px));
-      aspect-ratio: 286.4 / 64; padding-inline: min(8px, calc((100vw - 112px) * .02793));
+    /* NiFloatingNavBarSkeleton scales the pill while leaving the FAB at 56px. */
+    #sk .pill { box-sizing: border-box; width: min(286.4px, calc(100vw - 104px));
+      aspect-ratio: 286.4 / 64; padding-inline: min(8px, calc((100vw - 104px) * .02793));
       display: flex; align-items: center; justify-content: space-between; border-radius: 999px;
       background: color-mix(in srgb, var(--pill) 65%, transparent);
       border: 1.2px solid color-mix(in srgb, var(--line) 30%, transparent); }
     #sk .pill i { width: 11.91%; aspect-ratio: 1; border-radius: 50%; }
     #sk .pill i:first-child { width: 37.43%; aspect-ratio: 2.2; border-radius: 999px; }
-    #sk .fab { width: 64px; height: 64px; margin-left: 16px; border-radius: 50%; }
+    #sk .fab { width: 56px; height: 56px; margin-left: 16px; border-radius: 16px; }
   </style>
 </head>
 <body>
   <div id="sk" role="status" aria-label="Loading">
-    <div class="bar"><i class="t"></i><i class="c c1"></i><i class="c c2"></i></div>
+    <div class="bar"><i class="t"></i><i class="t u"></i><i class="c c1"></i><i class="c c2"></i></div>
     <div class="pg"><div class="cols">
-      <div class="p"><div class="k"><i class="h" style="width:140px"></i><div class="r"><i class="a"></i><div class="m"><i class="l1"></i><i class="l2"></i></div><i class="v"></i></div><div class="r"><i class="a"></i><div class="m"><i class="l1"></i><i class="l2"></i></div><i class="v"></i></div><div class="r"><i class="a"></i><div class="m"><i class="l1"></i><i class="l2"></i></div><i class="v"></i></div></div><div class="k"><i class="h" style="width:90px"></i><div class="r"><i class="a"></i><div class="m"><i class="l1"></i><i class="l2"></i></div><i class="v"></i></div><div class="r"><i class="a"></i><div class="m"><i class="l1"></i><i class="l2"></i></div><i class="v"></i></div><div class="r"><i class="a"></i><div class="m"><i class="l1"></i><i class="l2"></i></div><i class="v"></i></div><div class="r"><i class="a"></i><div class="m"><i class="l1"></i><i class="l2"></i></div><i class="v"></i></div></div></div>
-      <div class="q"><div class="k"><i class="h" style="width:110px"></i><i class="blk" style="height:90px"></i></div><div class="k"><i class="h" style="width:120px"></i><div class="r"><i class="a"></i><div class="m"><i class="l1"></i><i class="l2"></i></div><i class="v"></i></div><div class="r"><i class="a"></i><div class="m"><i class="l1"></i><i class="l2"></i></div><i class="v"></i></div><div class="r"><i class="a"></i><div class="m"><i class="l1"></i><i class="l2"></i></div><i class="v"></i></div></div></div>
+      <div class="p"><div class="s"><div><i class="h" style="width:90px"></i><i class="v"></i></div><div><i class="a purse"></i><div class="m"><i class="l1"></i><i class="l2"></i></div><i class="v"></i></div></div><div class="k"><i class="h" style="width:90px"></i><i style="width:200px;height:32px;margin-top:16px;border-radius:8px"></i><i class="v" style="width:160px;margin-top:12px"></i><i class="line"></i></div></div>
+      <div class="q"><div class="s"><div><i class="h" style="width:120px"></i><i class="v"></i></div><div><i class="a cup"></i><div class="m"><i class="l1"></i><i class="l2"></i></div><i class="v"></i></div><div><i class="a bag"></i><div class="m"><i class="l1"></i><i class="l2"></i></div><i class="v"></i></div><div><i class="a bill"></i><div class="m"><i class="l1"></i><i class="l2"></i></div><i class="v"></i></div><div><i class="a bus"></i><div class="m"><i class="l1"></i><i class="l2"></i></div><i class="v"></i></div></div></div>
     </div></div>
     <div class="nav"><div class="pill"><i></i><i></i><i></i><i></i><i></i></div><i class="fab"></i></div>
   </div>
