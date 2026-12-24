@@ -6,7 +6,7 @@
   "background_color": "#110F2F",
   "theme_color": "#110F2F",
   "description": "IKY family connections",
-  "orientation": "portrait-primary",
+  "orientation": "any",
   "prefer_related_applications": false,
   "icons": [
     {
