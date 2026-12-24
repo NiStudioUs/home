@@ -1834,15 +1834,15 @@
       "id": "alarm-clock",
       "name": "Alarm Clock",
       "shortDescription": "Alarms, timers, reminders & routines — with widgets and voice shortcuts.",
-      "fullDescription": "Alarm Clock brings every time-based tool into one fast, local-first app: reliable alarms with a bright full-screen ring screen, timers, a stopwatch, reminders, and location-aware work routines. Home-screen widgets stay in sync with your device's wallpaper colors (Material You), and a voice shortcut bar lets you create alarms, timers and reminders just by talking. No account, no cloud sync, no ads — everything lives on your device.",
+      "fullDescription": "Alarm Clock brings every time-based tool into one fast, local-first app: reliable alarms with a bright full-screen ring screen, timers, a stopwatch, reminders, and location-aware work routines. Home-screen widgets stay in sync with your device's wallpaper colors (Material You), and a voice shortcut bar lets you create alarms, timers and reminders just by talking. no account needed, no ads — everything lives on your device.",
       "iconUrl": "assets/images/alarm-clock/icon.webp",
       "status": "Internal testing",
       "statusColor": "blue",
       "milestones": [
         {
           "date": "2026-10-29 18:19",
-          "title": "Alarm Clock v0.1.0 • Published to Internal Testing",
-          "description": "Alarm Clock v0.1.0 is now available on Google Play's Internal Testing track, ahead of a wider public release."
+          "title": "Published to Internal Testing",
+          "description": "Alarm Clock is now available on Google Play's Internal Testing track, ahead of a wider public release."
         }
       ],
       "demoUrl": "/home/app/alarm-clock/demo/",
@@ -2058,7 +2058,7 @@
       ],
       "privacyPolicy": {
         "url": "",
-        "lastUpdatedUtc": "2026-10-21T00:00:00Z",
+        "lastUpdatedUtc": "2026-12-23T00:00:00Z",
         "features": [
           {
             "title": "Interpretation and Definitions",
@@ -2080,11 +2080,11 @@
           },
           {
             "title": "Summary — what this app does and does not do",
-            "subtitle": "No account, no cloud, no ads",
+            "subtitle": "Your data stays with you, no ads",
             "sections": [
               {
                 "title": "Summary — what this app does and does not do",
-                "content": "Alarm Clock is built to work entirely on Your device:\n\n- **No account, no sign-in.** The app never asks You to create an account or\n  sign in with Google, Apple, email, or any other identity provider.\n- **No cloud backup or sync.** All alarms, timers, reminders, routines, and\n  settings are stored only in a local database on Your device\n  (`android:allowBackup=\"false\"` — Android's own automatic cloud backup of\n  app data is explicitly disabled). Nothing is uploaded to servers We\n  operate, because We do not operate any servers that store Your data.\n- **No analytics, advertising, or crash-reporting SDKs.** The app does not\n  embed Firebase, Google Analytics, any ad network, or any third-party\n  analytics/crash SDK. We do not track Your usage of the app.\n- **One limited, anonymous network call** (reverse geocoding — see §4) and\n  **Google Play Billing** (for Premium purchases — see §5) are the only two\n  ways the app talks to anything outside Your device.",
+                "content": "Alarm Clock keeps Your data on Your Device. It leaves Your Device only\nthrough features You choose to use:\n\n- **No account needed.** The app works fully without signing in to anything.\n  Connecting a Google account is optional and only used for backups (see §4).\n- **No servers of Ours.** Alarms, timers, reminders, events, routines, photos\n  and settings are stored in a local database on Your Device. We do not\n  operate any servers that store Your data. Android's own automatic cloud\n  backup is disabled for this app (`android:allowBackup=\"false\"`).\n- **Optional backup to Your own Google Drive.** Off until You connect it.\n- **No analytics, advertising, or crash-reporting SDKs.** The app does not\n  embed Firebase, Google Analytics, any ad network, or any third-party\n  analytics/crash SDK. We do not track Your usage of the app.\n- **The outside services the app can contact** are Google Drive (backup),\n  OpenStreetMap (maps and place names), a text-recognition server that You\n  set up Yourself, and Google Play (purchases). Each is described in §4 and\n  §5.",
                 "imageRenderer": "default",
                 "images": []
               }
@@ -2096,7 +2096,7 @@
             "sections": [
               {
                 "title": "Data You provide directly",
-                "content": "Everything You type into the app — alarm labels, reminder text, routine\nnames, the location You pick for a work routine — is Personal Data You\ncreate, and it stays in the app's local database on Your Device. We (Ni\nStudio Us) never receive a copy of it.",
+                "content": "Everything You type into the app — alarm labels, reminder text, routine\nnames, the location You pick for a work routine — is Personal Data You\ncreate, and it stays in the app's local storage on Your Device unless You use\none of the optional features in §4. The same is true of photos You attach and\ncustom sounds You add. We (Ni Studio Us) never receive a copy of it.",
                 "imageRenderer": "default",
                 "images": []
               },
@@ -2108,19 +2108,31 @@
               },
               {
                 "title": "Permissions the app requests, and why",
-                "content": "The Application requests the following Device permissions. Each is used only\nfor the stated purpose, and each can be reviewed or revoked at any time in\nYour Device's App Settings:\n\n| Permission | Purpose |\n|---|---|\n| **Exact Alarms** (`SCHEDULE_EXACT_ALARM`, `USE_EXACT_ALARM`) | To ring alarms, timers, and reminders at the exact time You set. |\n| **Notifications** (`POST_NOTIFICATIONS`) | To show alarm, timer, and reminder notifications. |\n| **Full-Screen Intent** (`USE_FULL_SCREEN_INTENT`) | To show the full-screen ring/snooze/stop screen when an alarm fires, including over the lock screen. |\n| **Wake Lock / Foreground Service (+ Media Playback)** | To keep the ringtone playing reliably while an alarm or timer is going off, even if the screen turns off. |\n| **Ignore Battery Optimizations** | Requested optionally, so Android's battery-saving features don't delay or silently skip a scheduled alarm. |\n| **Boot Completed** (`RECEIVE_BOOT_COMPLETED`) | To reschedule Your alarms after the Device restarts (Android clears all pending alarms on reboot). |\n| **Vibrate** | For alarm/timer vibration. |\n| **Microphone** (`RECORD_AUDIO`) | Only when You actively use the voice-command feature (the NLP mic button, or the voice-command practice/help page). Speech is recognized using Your Device's own on-device/system speech-recognition service; We do not record, store, or transmit Your voice audio to any server We operate. |\n| **Location** (fine, coarse, background) | Only used for the optional, Premium \"work routine\" (geofence) feature, so a routine can trigger when You arrive at or leave a place You chose (e.g. \"Work\"). Location is read on-device to evaluate the geofence and is stored only in Your local routines database. It is **never** collected if You do not set up a location-based routine, and background location is only requested when a routine actually needs to run while the app isn't open. |\n| **Internet** | Used only for the two purposes described in §4 and §5 below — never for tracking or advertising. |",
+                "content": "The Application requests the following Device permissions. Each is used only\nfor the stated purpose, and each can be reviewed or revoked at any time in\nYour Device's App Settings:\n\n| Permission | Purpose |\n|---|---|\n| **Exact Alarms** (`SCHEDULE_EXACT_ALARM`, `USE_EXACT_ALARM`) | To ring alarms, timers, and reminders at the exact time You set. |\n| **Notifications** (`POST_NOTIFICATIONS`) | To show alarm, timer, and reminder notifications. |\n| **Full-Screen Intent** (`USE_FULL_SCREEN_INTENT`) | To show the full-screen ring/snooze/stop screen when an alarm fires, including over the lock screen. |\n| **Wake Lock / Foreground Service (+ Media Playback)** | To keep the ringtone playing reliably while an alarm or timer is going off, even if the screen turns off. |\n| **Ignore Battery Optimizations** | Requested optionally, so Android's battery-saving features don't delay or silently skip a scheduled alarm. |\n| **Boot Completed** (`RECEIVE_BOOT_COMPLETED`) | To reschedule Your alarms after the Device restarts (Android clears all pending alarms on reboot). |\n| **Vibrate** | For alarm/timer vibration. |\n| **Microphone** (`RECORD_AUDIO`) | Only while You use voice commands. Speech is turned into text by Your Device's speech-recognition service, which may process audio online under its provider's own privacy policy. We do not record or store Your voice, and never receive it. |\n| **Camera** (`CAMERA`) | Only when You take a photo or scan a code in the app. |\n| **Calendar** (`READ_CALENDAR`, `WRITE_CALENDAR`) | Only if You connect a calendar in Settings, to keep the app's events and the calendar You chose in step. If that calendar is synced by its provider (such as Google Calendar), events added to it are synced by that provider. |\n| **Location** (fine, coarse, background) | Only for features You set up that use a place, such as the work routine, or an alarm, reminder or event with a location. Location is evaluated on Your Device. Background location is only requested when a routine needs to run while the app isn't open. |\n| **Local Network** (`ACCESS_LOCAL_NETWORK`) | Only to reach a text-recognition server on Your own network, if You set one up. |\n| **Internet** | Only for the services described in §4 and §5, never for tracking or advertising. |",
                 "imageRenderer": "default",
                 "images": []
               }
             ]
           },
           {
-            "title": "Third-Party Service: Location Name Lookup (OpenStreetMap Nominatim)",
-            "subtitle": "The one external lookup this app makes",
+            "title": "Services the App Can Contact",
+            "subtitle": "Each one is used only by the feature described",
             "sections": [
               {
-                "title": "Third-Party Service: Location Name Lookup (OpenStreetMap Nominatim)",
-                "content": "When You pick a location for a work routine, the app shows You a\nhuman-readable place name (e.g. \"Koramangala, Bengaluru\") instead of raw\ncoordinates. To do this, it sends the latitude/longitude You selected to\n**OpenStreetMap's Nominatim API** (`nominatim.openstreetmap.org`), a\nthird-party, independently-operated service not owned by Us.\n\n- Only the coordinates are sent — no name, email, account identifier, or\n  other Personal Data accompanies the request.\n- This happens only when You are actively setting up or editing a\n  location-based routine; it is not a background or periodic call.\n- If the request fails (e.g. You are offline), the app simply shows the raw\n  coordinates instead — this lookup is best-effort and never blocks the\n  feature from working.\n- This exchange is governed by\n  [OpenStreetMap's own privacy policy](https://wiki.osmfoundation.org/wiki/Privacy_Policy),\n  not this one. We do not control, and are not responsible for, how\n  OpenStreetMap/Nominatim itself handles that request on its servers.",
+                "title": "Google Drive (optional backup)",
+                "content": "If You choose **Connect Google Drive** in Settings, You sign in on Google's\nown screen and allow the app to use its private app folder in Your Drive.\n\n- **What is uploaded:** a copy of the app's data: alarms, reminders, events,\n  profiles, routines, work logs, saved places, text extracted from photos,\n  attached photos, custom sounds and settings. Uploads happen when You press\n  **Back up now**, and once a day if You turn on daily backup.\n- **What the app can see:** only the backups it made itself. It cannot see,\n  change or delete any other file in Your Drive.\n- **What the app keeps:** the email address of the connected account, on Your\n  Device, to show You which account is used. It never sees Your password.\n- **Who can access it:** the backups are in Your Google account, governed by\n  [Google's Privacy Policy](https://policies.google.com/privacy). They are\n  sent over an encrypted connection straight to Google. We have no access to\n  them, and data received from Google is used only to provide backup and\n  restore. The use of information received from Google APIs adheres to the\n  [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy),\n  including the Limited Use requirements.\n- **Your control:** You can delete any backup in the app, and **Disconnect**\n  withdraws the app's access. Disconnecting or uninstalling does not delete\n  backups. Delete them in the app first, or in Google Drive under\n  Settings, Manage apps.",
+                "imageRenderer": "default",
+                "images": []
+              },
+              {
+                "title": "OpenStreetMap (maps and place names)",
+                "content": "When You open a map in the app, the map pictures for the area shown are\nloaded from `tile.openstreetmap.org`. When You pick a place, its coordinates\nare sent to `nominatim.openstreetmap.org` to look up a readable name. As with\nany internet request, the service also sees Your IP address. No name, email\nor account identifier is sent. This is governed by\n[OpenStreetMap's own privacy policy](https://wiki.osmfoundation.org/wiki/Privacy_Policy).",
+                "imageRenderer": "default",
+                "images": []
+              },
+              {
+                "title": "Your own text-recognition server (optional)",
+                "content": "Text in photos can be read by a server that You run and whose address You\nenter in Settings. If You do, and agree when asked, the photos You choose to\nscan are sent to that server along with a random identifier for Your Device.\nIf You allow it, photos attached to Your alarms, reminders and events are\nalso sent in the background. We do not provide or have access to this server.\nIf the address starts with `http://`, photos are sent without encryption, so\nuse this only on a network You trust.",
                 "imageRenderer": "default",
                 "images": []
               }
@@ -2144,7 +2156,7 @@
             "sections": [
               {
                 "title": "Sharing of Data",
-                "content": "We do not sell Your data. We do not share Your Personal Data with\nadvertisers, data brokers, or any other third party. The only two parties\nthe app ever communicates with are the two named above (OpenStreetMap\nNominatim, and Google Play Billing), each strictly for the purpose described,\nand never with any Personal Data beyond what each specific feature requires.",
+                "content": "We do not sell Your data, and We do not share it with advertisers or data\nbrokers. The app contacts only the services named in §4 and §5, each strictly\nfor the feature described. If You export a bundle of alarms or events, it goes\nonly to the app or person You share it with.",
                 "imageRenderer": "default",
                 "images": []
               }
@@ -2156,7 +2168,7 @@
             "sections": [
               {
                 "title": "Data Retention and Your Right to Delete",
-                "content": "Because almost everything is stored only on Your Device:\n\n- **Uninstalling the app** permanently deletes Your local alarms, timers,\n  reminders, routines, settings, and logs — there is nothing left on any\n  server for Us to delete, because We never held a copy.\n- You can also delete individual items (an alarm, a reminder, a routine) at\n  any time from within the app itself.\n- If You ever contact Us directly (e.g. by email, for support), any Personal\n  Data You share that way (such as Your email address) is retained only as\n  long as needed to resolve Your request, and You may ask Us to delete it at\n  any time by contacting Us at the address in §10.",
+                "content": "Because Your data is stored on Your Device and, if You choose, in Your own\nGoogle Drive:\n\n- **Uninstalling the app** permanently deletes Your local alarms, timers,\n  reminders, routines, settings, and logs. We never held a copy.\n- **Google Drive backups** stay in Your Google account after uninstalling, so\n  that You can restore them. See §4 for how to delete them.\n- You can also delete individual items (an alarm, a reminder, a routine) at\n  any time from within the app itself.\n- If You ever contact Us directly (e.g. by email, for support), any Personal\n  Data You share that way (such as Your email address) is retained only as\n  long as needed to resolve Your request, and You may ask Us to delete it at\n  any time by contacting Us at the address in §11.",
                 "imageRenderer": "default",
                 "images": []
               }
@@ -2168,13 +2180,13 @@
             "sections": [
               {
                 "title": "What We do",
-                "content": "We use reasonable, industry-standard practices appropriate to a fully\non-device application: Your data is stored in Your Device's app-private\nstorage (not accessible to other apps without root/jailbreak access), and the\napp does not transmit Your alarms, reminders, or routines anywhere.",
+                "content": "Your data is stored in Your Device's app-private storage, which other apps\ncannot access without root/jailbreak access. It is transmitted only by the\nfeatures described in §4.",
                 "imageRenderer": "default",
                 "images": []
               },
               {
                 "title": "What We cannot guarantee, and are not responsible for",
-                "content": "**No method of storage or transmission is 100% secure, and security of Your\nDevice itself is Your responsibility, not Ours.** In particular:\n\n- We are not responsible for the security of Your Device, Your Device's\n  operating system, Your Google account, or any other software installed on\n  Your Device. If Your Device is lost, stolen, rooted/jailbroken, infected\n  with malware, or otherwise compromised by a third party, any local data\n  stored by this app may be exposed — that risk sits with You and Your\n  Device, not with Us.\n- We are not responsible for the security practices of third-party services\n  this app relies on but does not control, including Google Play (billing,\n  distribution) and OpenStreetMap/Nominatim (location name lookup). Any\n  security incident on those services' infrastructure is governed by their\n  own policies, not this one.\n- To the maximum extent permitted by law, We disclaim all liability for any\n  loss, damage, or unauthorized access arising from circumstances outside Our\n  direct control, including Device-level compromise, third-party service\n  outages or breaches, and Your own handling of Your Device or Google\n  account.",
+                "content": "**No method of storage or transmission is 100% secure, and security of Your\nDevice itself is Your responsibility, not Ours.** In particular:\n\n- We are not responsible for the security of Your Device, Your Device's\n  operating system, Your Google account, or any other software installed on\n  Your Device. If Your Device is lost, stolen, rooted/jailbroken, infected\n  with malware, or otherwise compromised by a third party, any local data\n  stored by this app may be exposed — that risk sits with You and Your\n  Device, not with Us.\n- We are not responsible for the security practices of third-party services\n  this app relies on but does not control, including Google Play (billing,\n  distribution), Google Drive (backup) and OpenStreetMap (maps, place names). Any\n  security incident on those services' infrastructure is governed by their\n  own policies, not this one.\n- To the maximum extent permitted by law, We disclaim all liability for any\n  loss, damage, or unauthorized access arising from circumstances outside Our\n  direct control, including Device-level compromise, third-party service\n  outages or breaches, and Your own handling of Your Device or Google\n  account.",
                 "imageRenderer": "default",
                 "images": []
               }
@@ -2220,7 +2232,7 @@
       },
       "termsAndConditions": {
         "url": "",
-        "lastUpdatedUtc": "2026-10-21T00:00:00Z",
+        "lastUpdatedUtc": "2026-12-23T00:00:00Z",
         "features": [
           {
             "title": "Interpretation and Definitions",
@@ -2271,12 +2283,12 @@
             ]
           },
           {
-            "title": "Premium Subscription / Purchases",
-            "subtitle": "Billing is handled entirely by Google Play",
+            "title": "Premium Purchase and Refunds",
+            "subtitle": "Paid once through Google Play",
             "sections": [
               {
-                "title": "Premium Subscription / Purchases",
-                "content": "The Application offers an optional, paid \"Premium\" tier via Google Play\nBilling (e.g. unlimited alarms, unlimited profiles, the work-geofence\nfeature, unlimited reminders).\n\n- All purchases are processed by Google Play. Billing, refunds, cancellations\n  and payment disputes are handled under\n  [Google Play's own Terms of Service](https://play.google.com/intl/en-us/about/play-terms/),\n  not directly by Us.\n- Premium entitlement is tied to the Google account/Device purchase record as\n  recognized by Google Play Billing. If Google revokes, refunds, or\n  invalidates a purchase, Your Premium features may be disabled accordingly.\n- Prices, where shown, are set and displayed by Google Play in Your local\n  currency and are subject to Google Play's own pricing and tax rules.",
+                "title": "Premium Purchase and Refunds",
+                "content": "The Application offers an optional \"Premium\" tier via Google Play Billing. It\nis a one-time purchase, not a subscription: it does not renew, and there are\nno recurring charges to cancel. It includes extra features (e.g. unlimited\nalarms, unlimited profiles, the work-geofence feature, unlimited reminders).\n\n- Payments are processed by Google Play under\n  [Google Play's own Terms of Service](https://play.google.com/intl/en-us/about/play-terms/).\n  We never receive Your card or bank details.\n- **Refunds:** You can request a refund from Google Play, or contact Us at the\n  address in §13 with Your Google Play order number. Google may decide a\n  request under its own refund policy. We review the requests sent to Us, and\n  any refund We approve is issued through Google Play.\n- Nothing in these Terms limits any refund or cancellation right You have\n  under the consumer-protection law that applies to You.\n- Premium entitlement is tied to the Google account/Device purchase record as\n  recognized by Google Play Billing. If Google revokes, refunds, or\n  invalidates a purchase, Your Premium features may be disabled accordingly.\n- Prices, where shown, are set and displayed by Google Play in Your local\n  currency and are subject to Google Play's own pricing and tax rules.",
                 "imageRenderer": "default",
                 "images": []
               }
