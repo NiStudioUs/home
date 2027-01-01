@@ -137,6 +137,34 @@
       setTimeout(function () { l.remove(); }, 250);
     });
   </script>
+  <script>
+    // Opening without a connection (offline.js). A version fetched last time
+    // takes over now, before the app has started.
+    if ('serviceWorker' in navigator) (async function () {
+      var workers = navigator.serviceWorker;
+      var found = await workers.getRegistration();
+      if (found && found.waiting && found.scope === document.baseURI) {
+        workers.addEventListener('controllerchange', function () {
+          location.reload();
+        }, { once: true });
+        found.waiting.postMessage('take over');
+      }
+      if (document.readyState !== 'complete') {
+        await new Promise(function (done) { addEventListener('load', done); });
+      }
+      await workers.register('offline.js', { updateViaCache: 'none' });
+      var ready = await workers.ready;
+      ready.active.postMessage({
+        used: performance.getEntriesByType('resource').map(function (r) {
+          return r.name;
+        })
+      });
+      // Asks the browser not to clear the records when space is short.
+      if (matchMedia('(display-mode: standalone)').matches && navigator.storage) {
+        await navigator.storage.persist();
+      }
+    })().catch(function (e) { console.warn('Offline:', e); });
+  </script>
   <!--
     You can customize the "flutter_bootstrap.js" script.
     This is useful to provide a custom configuration to the Flutter loader
