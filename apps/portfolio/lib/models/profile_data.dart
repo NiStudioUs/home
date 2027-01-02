@@ -17,7 +17,7 @@ class ProfileData {
 
   static const List<Map<String, String>> socials = [
     {'platform': 'LinkedIn', 'url': 'https://www.linkedin.com/in/karthik-s-b3552995', 'icon': 'UserCircle'},
-    {'platform': 'Play Store', 'url': 'https://play.google.com/store/apps/developer?id=Ni+Studios', 'icon': 'Smartphone'},
+    {'platform': 'Play Store', 'url': 'https://play.google.com/store/apps/developer?id=Ni+Studio+Us', 'icon': 'Smartphone'},
     {'platform': 'Portfolio', 'url': 'https://nistudious.github.io/home/', 'icon': 'Globe'},
   ];
 
@@ -246,7 +246,7 @@ class ProfileData {
       'version': '2.2026.7+25',
       'packageCount': 0,
       'demoUrl': '',
-      'liveUrl': 'None',
+      'liveUrl': 'https://play.google.com/store/apps/details?id=com.ni.studio.scribble_notes',
       'tags': [
         'Flutter',
         'Mobile App',
@@ -261,7 +261,7 @@ class ProfileData {
       'version': '1.2026.1-pre.7+9',
       'packageCount': 0,
       'demoUrl': '',
-      'liveUrl': 'https://play.google.com/store/apps/developer?id=Ni+Studios',
+      'liveUrl': 'https://play.google.com/store/apps/details?id=com.ni.studio.sms_stack_manager',
       'tags': [
         'Flutter',
         'Utility',
