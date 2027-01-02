@@ -23,7 +23,7 @@
       },
       {
         "platform": "Play Store",
-        "url": "https://play.google.com/store/apps/developer?id=Ni+Studios"
+        "url": "https://play.google.com/store/apps/developer?id=Ni+Studio+Us"
       }
     ]
   },
@@ -250,7 +250,7 @@
         },
         {
           "type": "Play Store",
-          "url": "https://play.google.com/store/apps/developer?id=Ni+Studios"
+          "url": "https://play.google.com/store/apps/details?id=com.ni.studio.scribble_notes"
         }
       ],
       "privacyPolicy": {
@@ -992,7 +992,7 @@
       "links": [
         {
           "type": "Play Store",
-          "url": "https://play.google.com/store/apps/developer?id=Ni+Studios"
+          "url": "https://play.google.com/store/apps/details?id=com.ni.studio.sms_stack_manager"
         }
       ],
       "privacyPolicy": {
@@ -1006,7 +1006,7 @@
             "sections": [
               {
                 "title": "Identity & Scope",
-                "content": "This Privacy Policy applies to the mobile application **SMS Stack** (Package Name: `com.ni.studio.sms_stack_manager`), published on the Google Play Store.\n\n* **Application Name**: SMS Stack\n* **Package Name**: com.ni.studio.sms_stack_manager\n* **Developer / Publisher**: Ni Studios Us (also operating as NiStudioUs)\n* **Developer Profile**: [Ni Studios Us on Google Play](https://play.google.com/store/apps/developer?id=Ni+Studios)\n* **Contact Email**: ni.studio.us@outlook.com\n* **Website**: [https://nistudious.github.io/home/](https://nistudious.github.io/home/)\n* **Country**: India\n\nThis policy explains how Ni Studios Us collects, uses, stores, and protects user data when you use the SMS Stack application.",
+                "content": "This Privacy Policy applies to the mobile application **SMS Stack** (Package Name: `com.ni.studio.sms_stack_manager`), published on the Google Play Store.\n\n* **Application Name**: SMS Stack\n* **Package Name**: com.ni.studio.sms_stack_manager\n* **Developer / Publisher**: Ni Studios Us (also operating as NiStudioUs)\n* **Developer Profile**: [Ni Studios Us on Google Play](https://play.google.com/store/apps/developer?id=Ni+Studio+Us)\n* **Contact Email**: ni.studio.us@outlook.com\n* **Website**: [https://nistudious.github.io/home/](https://nistudious.github.io/home/)\n* **Country**: India\n\nThis policy explains how Ni Studios Us collects, uses, stores, and protects user data when you use the SMS Stack application.",
                 "imageRenderer": "default",
                 "images": []
               }
@@ -2981,8 +2981,8 @@
       "shortDescription": "A castle-themed Android & Android TV launcher — depth-effect wallpapers, a bookshelf app drawer, and full D-pad navigation.",
       "fullDescription": "Edgewise Launcher replaces your Home screen and app drawer on both phone and Android TV with a cohesive, castle-themed experience. Pick from curated scenes or your own photo, and turn on a depth effect that cuts the wallpaper's foreground out in front of the clock for a parallax look. The App Drawer renders as a leather-bound bookshelf on TV, with full D-pad navigation throughout: Home, the drawer, and Launcher Config all respond to a remote the same way they respond to touch. On TV, the remote's dedicated shortcut button can be remapped to any installed app instead of the stock launcher it ships pointed at.",
       "iconUrl": "assets/images/edgewise-launcher/icon.webp",
-      "status": "In development",
-      "statusColor": "amber",
+      "status": "Live on Play Store",
+      "statusColor": "green",
       "milestones": [],
       "demoUrl": "",
       "descriptionImages": [],
@@ -3374,7 +3374,7 @@
       "links": [
         {
           "type": "Play Store",
-          "url": ""
+          "url": "https://play.google.com/store/apps/details?id=com.ni.studio.edgewise_launcher"
         }
       ],
       "privacyPolicy": {
@@ -3642,7 +3642,7 @@
           "description": "Choose English or Tamil under Appearance. English stays the default. The privacy policy and terms are available in both."
         }
       ],
-      "demoUrl": "",
+      "demoUrl": "/home/app/money-purse/demo/",
       "descriptionImages": [],
       "features": [
         {
@@ -4023,6 +4023,10 @@
       ],
       "screenshots": [],
       "links": [
+        {
+          "type": "Live Demo",
+          "url": "/home/app/money-purse/demo/"
+        },
         {
           "type": "Play Store",
           "url": ""

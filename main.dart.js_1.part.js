@@ -191,12 +191,12 @@ D(d){var x=null,w=this.d,v=this.c
 return A.aHp(A.au(x,x,C.n,x,x,new A.am(A.aV(C.e.aO(255*this.e),v.G()>>>16&255,v.G()>>>8&255,v.G()&255),x,x,x,x,x,x,C.bt),x,w,x,x,x,x,x,w),new A.j1(90,90,x))}}
 B.Ko.prototype={
 l(){var x=this,w=x.b7$
-if(w!=null)w.L(x.geA())
+if(w!=null)w.L(x.geB())
 x.b7$=null
 x.az()},
 bz(){this.ck()
 this.cc()
-this.eB()}}
+this.eC()}}
 B.CU.prototype={
 a6(){return new B.Y7(null,null)}}
 B.Y7.prototype={
@@ -225,12 +225,12 @@ v=A.N(new A.H(x,new B.awO(d,v),w),w.i("a3.E"))
 return A.bg(v,C.y,null,C.h,C.j,null)}}
 B.Kq.prototype={
 l(){var x=this,w=x.b7$
-if(w!=null)w.L(x.geA())
+if(w!=null)w.L(x.geB())
 x.b7$=null
 x.az()},
 bz(){this.ck()
 this.cc()
-this.eB()}}
+this.eC()}}
 B.nV.prototype={
 a6(){return new B.WU()}}
 B.WU.prototype={
@@ -454,12 +454,12 @@ s=this.a.c
 return A.iR(w,new B.aut(this),A.au(r,A.i9(t,A.jV(s.length!==0?s:"assets/placeholders/screenshot.webp",C.bB,r,C.aQ,C.cB,r,r,r,r,r)),C.n,r,r,new A.am(q.d,r,u,v,q.at,r,r,C.t),r,x*2.111111111111111,r,r,C.ks,r,r,x))}}
 B.Kl.prototype={
 l(){var x=this,w=x.b7$
-if(w!=null)w.L(x.geA())
+if(w!=null)w.L(x.geB())
 x.b7$=null
 x.az()},
 bz(){this.ck()
 this.cc()
-this.eB()}}
+this.eC()}}
 B.Ov.prototype={
 D(d){var x=null
 return A.c6(new A.bJ(C.a9,new A.ae(C.aG,A.an(A.a([new B.a_q("Learning lab","Web experiments, chapter by chapter","Side projects where new web stacks get stress-tested.",x),C.fH,A.ad4(new B.abc(A.d2(d,!0,y.E)))],y.p),C.p,C.h,C.j),x),x),x,x)}}
@@ -543,7 +543,7 @@ $1(d){var x=this.a
 x.a4(new B.axE(x))
 x=x.d
 x===$&&A.b()
-x.ey()},
+x.ez()},
 $S:10}
 B.axE.prototype={
 $0(){return!0},
@@ -813,4 +813,4 @@ D.V9=new A.bB(null,30,null,null)
 D.Vx=new B.SQ(null)})();(function lazyInitializers(){var x=a.lazyFinal
 x($,"b7h","aG0",()=>A.Oe(null,A.a_("a2<Y>")))
 x($,"b7j","aS2",()=>A.Oe(null,A.a_("a2<Y>")))})()};
-(a=>{a["76ntv0y9DFX9/aCngxKz+VhweSE="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["gsY5qglJfylK5jHK3iwmQ3WyZRA="]=a.current})($__dart_deferred_initializers__);
